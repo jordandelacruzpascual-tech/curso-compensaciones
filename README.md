@@ -11,7 +11,8 @@ Las personas, empresas y sueldos son ficticios. No subas datos reales de planill
 | --- | --- |
 | 1. Total Rewards y filosofía de pago | Listo: 5 lecciones, 15 casos |
 | 2. Costo laboral y norma peruana | Listo: 7 lecciones, 21 casos |
-| 3 a 23 | Pendientes |
+| 3. Estadística salarial esencial | Listo: 5 lecciones, 15 casos |
+| 4 a 23 | En construcción |
 
 ## Verlo en tu computadora
 
@@ -40,7 +41,7 @@ El sitio será público: cualquiera con la dirección podrá verlo.
 2. Ejecuta `python construir.py`.
 3. Abre `index.html` para revisar y vuelve a subirlo.
 
-Para agregar un módulo, crea `src/modulo-3.js` con la misma estructura y regístralo en `MODS`, dentro de `src/app.js`.
+Para agregar un módulo, sigue `CONTINUAR.md`.
 
 ## Avance
 

@@ -8,7 +8,7 @@ with sync_playwright() as p:
     b=p.chromium.launch(); c=b.new_context(viewport={'width':1280,'height':860},reduced_motion='reduce'); c.route('**/fonts.g*',lambda r:r.abort()); g=c.new_page(); err=[]
     g.on('pageerror',lambda e:err.append(g.url.split('#')[-1]+': '+str(e)[:200]))
     g.goto(U); g.wait_for_selector('.hero')
-    D=g.evaluate("""s=>{const [L,Z,Mo]=new Function(s+';return [LECCIONES,QUIZ,MODS]')();return {m:Mo.map(m=>({n:m.n,L:m.L,t:m.t,ent:(m.ent||[]).length,lab:(m.lab||[]).length})),z:Z,c:L.map(l=>({t:l.t,teo:(l.teo||[]).map(x=>x.join(' ')).join(' ').replace(/<[^>]+>/g,'').split(/\\s+/).length,dia:!!l.dia,k:l.casos.map(k=>k.vars.map(p=>{try{const bar=k.bar?JSON.stringify(k.bar(p)):'';return{a:k.ans(p),pct:!!k.pct,u:k.u||'',st:k.st(p).map(x=>x.join(' ')).join(' | '),n:k.st(p).length,tr:k.trap(p).map(t=>t[0]),q:k.q(p)+k.fin(p)+JSON.stringify(k.d(p))+bar}}catch(e){return{e:String(e)}}}))}))}}""",src)
+    D=g.evaluate("""s=>{const [L,Z,Mo]=new Function(s+';return [LECCIONES,QUIZ,MODS]')();return {m:Mo.map(m=>({n:m.n,L:m.L,t:m.t,ent:(m.ent||[]).length,lab:(m.lab||[]).length})),z:Z,c:L.map(l=>({t:l.t,teo:(l.con||[]).map(x=>[x]).concat(l.teo||[]).map(x=>x.join(' ')).join(' ').replace(/<[^>]+>/g,'').split(/\\s+/).length,dia:!!l.dia,k:l.casos.map(k=>k.vars.map(p=>{try{const bar=k.bar?JSON.stringify(k.bar(p)):'';return{a:k.ans(p),pct:!!k.pct,u:k.u||'',st:k.st(p).map(x=>x.join(' ')).join(' | '),n:k.st(p).length,tr:k.trap(p).map(t=>t[0]),q:k.q(p)+k.fin(p)+JSON.stringify(k.d(p))+bar}}catch(e){return{e:String(e)}}}))}))}}""",src)
     bad=[];ok=0
     def rd(x): 
         import math; return math.floor(x+.5+1e-6)
@@ -16,7 +16,7 @@ with sync_playwright() as p:
         if mo['n']<A0: continue
         for l in mo['L']:
             i=D['c'][l-1]
-            if i['teo']<200 or not i['dia']: bad.append((l,'teoria corta',i['teo']))
+            if i['teo']<235 or not i['dia']: bad.append((l,'teoria corta',i['teo']))
             qs=[q for q in D['z'] if q['l']==l]
             if len(qs)<4: bad.append((l,'pocas preguntas',len(qs)))
             for q in qs:
