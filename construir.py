@@ -9,9 +9,9 @@ app = (lee("src/app.js")
        .replace("/*LAB*/{}", lee("datos/lab.json"))
        .replace("'data/users/'+id+'/avance/modulos'.replace('/avance/modulos','/avance')",
                 "'data/users/'+id+'/avance'"))
-contenido = "".join(lee(p.relative_to(RAIZ))
-                    for p in sorted((RAIZ / "src").glob("modulo-*.js"),
-                                    key=lambda p: int(p.stem.split("-")[1])))
+modulos = sorted((RAIZ / "src").glob("modulo-*.js"), key=lambda p: int(p.stem.split("-")[1]))
+orden = modulos[:2] + [RAIZ / "src/teoria.js", RAIZ / "src/registro.js"] + modulos[2:]
+contenido = "".join(lee(p.relative_to(RAIZ)) for p in orden)
 html = (lee("src/pagina.html")
         .replace("/*ESTILO*/", lee("src/estilo.css"))
         .replace("/*CONTENIDO*/", contenido)
