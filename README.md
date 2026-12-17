@@ -24,7 +24,8 @@ Las personas, empresas y sueldos son ficticios. No subas datos reales de planill
 | 13. Beneficios, salud y previsión | Listo: 4 lecciones, 12 casos |
 | 14. Bienestar y reconocimiento | Listo: 3 lecciones, 9 casos |
 | 15. Comunicación y transparencia | Listo: 3 lecciones, 9 casos |
-| 16 a 23 | En construcción |
+| 16. Sindicatos, regímenes y ceses | Listo: 5 lecciones, 15 casos |
+| 17 a 23 | En construcción |
 
 ## Verlo en tu computadora
 
