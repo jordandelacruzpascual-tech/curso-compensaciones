@@ -18,7 +18,8 @@ Las personas, empresas y sueldos son ficticios. No subas datos reales de planill
 | 7. Mercado y encuestas salariales | Listo: 5 lecciones, 15 casos |
 | 8. Grados, bandas y compa-ratio | Listo: 4 lecciones, 12 casos |
 | 9. Revisión salarial e incrementos | Listo: 4 lecciones, 12 casos |
-| 10 a 23 | En construcción |
+| 10. Bonos anuales y de productividad | Listo: 4 lecciones, 12 casos |
+| 11 a 23 | En construcción |
 
 ## Verlo en tu computadora
 
