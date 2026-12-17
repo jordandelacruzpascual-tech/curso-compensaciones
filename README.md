@@ -1,2 +1,52 @@
-# curso-compensaciones
-Curso de compensaciones
+# Compensaciones de cero a experto
+
+Curso interactivo en español sobre compensaciones y Total Rewards, con enfoque peruano.
+Es una sola página HTML: no necesita servidor, claves ni base de datos.
+
+Las personas, empresas y sueldos son ficticios. No subas datos reales de planilla a este repositorio.
+
+## Contenido
+
+| Módulo | Estado |
+| --- | --- |
+| 1. Total Rewards y filosofía de pago | Listo: 5 lecciones, 15 casos |
+| 2. Costo laboral y norma peruana | Listo: 7 lecciones, 21 casos |
+| 3 a 23 | Pendientes |
+
+## Verlo en tu computadora
+
+Abre `index.html` con doble clic.
+
+## Publicarlo gratis en GitHub Pages
+
+1. Crea un repositorio público en GitHub.
+2. Sube todos los archivos de esta carpeta, con `index.html` en la raíz.
+3. Entra a **Settings > Pages**.
+4. En **Source** elige **Deploy from a branch**, la rama `main` y la carpeta `/ (root)`. Guarda.
+5. Espera unos minutos. La dirección será `https://TU-USUARIO.github.io/NOMBRE-DEL-REPOSITORIO/`.
+
+El sitio será público: cualquiera con la dirección podrá verlo.
+
+## Carpetas
+
+- `index.html`: la web lista para publicar.
+- `src/`: diseño, programa y contenido de cada módulo.
+- `datos/`: base ficticia de 60 personas y resultados del laboratorio.
+- `construir.py`: une todo en `index.html`.
+
+## Cambiar algo
+
+1. Edita el archivo en `src/`.
+2. Ejecuta `python construir.py`.
+3. Abre `index.html` para revisar y vuelve a subirlo.
+
+Para agregar un módulo, crea `src/modulo-3.js` con la misma estructura y regístralo en `MODS`, dentro de `src/app.js`.
+
+## Avance
+
+En GitHub Pages el avance se guarda solo en el navegador que uses. Para pasarlo a otro equipo, usa el código de la sección "Mi avance".
+
+## Vigencia
+
+Las cifras legales corresponden a diciembre de 2026. Revisa la UIT cada enero y la remuneración mínima cuando cambie.
+Los temas legales son de aprendizaje y no reemplazan una revisión legal.

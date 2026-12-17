@@ -1,0 +1,957 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><title>Compensaciones de cero a experto</title>
+<meta name="claude:search" content="Curso interactivo en español para aprender compensaciones y Total Rewards con enfoque peruano. Incluye lecciones con gráficos, casos resueltos paso a paso, cuestionarios, tarjetas, calculadora, laboratorio de datos ficticios y glosario. Portada con un edificio en construcción de siete pisos que muestra el avance.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500&display=swap">
+<style>:root{color-scheme:light dark;--bg:light-dark(#dff1f7,#06222e);--ink:light-dark(#06222e,#e3f3f8);--pa:light-dark(#fff,#0d3344);--mid:light-dark(#b5dce9,#174a5f);--sub:light-dark(#3a5763,#a9cad6);--pk:#ff2e7e;--pt:light-dark(#b80a4f,#ff8fb8);--ok:light-dark(#0b6b4f,#7be0bd);--deep:#06222e}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;font-weight:500;line-height:1.1;margin:0 0 .5em;text-wrap:balance}
+h1{font-size:clamp(34px,5.2vw,52px)}h2{font-size:clamp(25px,3.2vw,34px)}h3{font-size:20px;line-height:1.25}
+p{margin:0 0 1em;max-width:68ch}a{color:inherit;text-underline-offset:3px}
+button,input,select,textarea{font:inherit;color:inherit;font-size:16px}
+button{min-height:44px;padding:8px 18px;border:1.5px solid var(--ink);background:none;border-radius:6px;cursor:pointer;font-weight:500}
+button.p,a.p{background:var(--ink);color:var(--bg);border:1.5px solid var(--ink)}
+a.p{display:inline-block;min-height:44px;padding:9px 20px;border-radius:6px;text-decoration:none;font-weight:500}
+button.l{border:0;padding:8px 4px;text-decoration:underline}
+button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+:focus-visible{outline:3px solid var(--pk);outline-offset:2px}
+input[type=text],input[type=number],textarea,select{background:var(--bg);border:1.5px solid var(--sub);border-radius:6px;padding:9px 12px;min-height:44px;width:100%}
+input[type=range]{width:100%;accent-color:var(--pk);min-height:32px}
+.w{max-width:1120px;margin:0 auto;padding:0 20px}
+pre,.scroll{overflow-x:auto}pre{background:var(--deep);color:#e3f3f8;padding:16px;border-radius:6px;font-size:14px;line-height:1.5;margin:0 0 12px}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}.sm{font-size:15px;color:var(--sub)}
+.pane{background:var(--pa);border-radius:10px;padding:clamp(18px,3vw,30px);margin:0 0 22px}
+section{margin:0 0 44px}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+header{background:var(--deep);color:#e3f3f8}header .w{display:flex;gap:6px 22px;align-items:center;flex-wrap:wrap;padding-top:8px;padding-bottom:8px}
+header .mar{text-decoration:none;font:500 18px "Space Grotesk",sans-serif}#nav{display:flex;gap:4px;flex:1;scrollbar-width:none}#nav a{flex:none;padding:10px 11px;text-decoration:none;font-size:15px;border-radius:6px;white-space:nowrap}
+#nav a[aria-current]{background:#e3f3f8;color:#06222e}
+@media(min-width:900px){header{position:sticky;top:0;z-index:5}}@media(max-width:899px){#nav{flex-basis:100%}}
+main{padding:clamp(24px,4vw,52px) 0 40px;min-height:80vh}
+</style>
+<header><div class="w"><a class="mar" href="#inicio">Compensaciones</a><nav id="nav" class="scroll" aria-label="Secciones"></nav></div></header>
+<main><div class="w" id="vista"><h1>Compensaciones, de cero a experto</h1><p>Cargando el curso…</p></div></main>
+<style>
+footer{background:var(--deep);color:#a9cad6;font-size:14px;padding:22px 0}footer p{margin:0 0 6px;max-width:none}
+.hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,4vw,56px);align-items:end}
+.obra{display:grid;gap:4px;position:relative}.obra svg{display:block;width:100%;height:auto;margin-bottom:-4px}
+.piso{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px 14px;align-items:center;background:var(--mid);padding:9px 14px;border:1.5px dashed var(--sub)}
+.piso.on{background:var(--deep);color:#e3f3f8;border:1.5px solid light-dark(#06222e,#e3f3f8)}.piso span{font-size:15px;line-height:1.25}
+.ven{display:flex;gap:5px}.ven button{min-height:40px;width:36px;padding:0;border-radius:2px;font-size:14px;border-color:var(--sub);background:var(--bg);color:var(--ink)}
+.ven button.abre{background:var(--pk);color:#06222e;border-color:var(--pk);font-weight:600}.ven button.fin{background:#7be0bd;color:#06222e;border-color:#7be0bd}.ven button[aria-pressed=true]{outline:3px solid var(--ink);outline-offset:1px}.piso.on .ven button[aria-pressed=true]{outline-color:#e3f3f8}
+#minfo{min-height:112px;margin-top:30px}
+@media(max-width:760px){.hero{grid-template-columns:1fr}.ven button{width:31px}.piso{padding:8px 10px}}
+.lec{display:grid;gap:10px}.lec a{display:grid;grid-template-columns:44px minmax(0,1fr) auto;gap:14px;align-items:center;background:var(--pa);padding:14px 18px;border-radius:8px;text-decoration:none}.lec a>b{font:500 26px "Space Grotesk",sans-serif;color:var(--pt)}.lec small{display:block;color:var(--sub);font-size:15px}.lec i{font-style:normal;font-size:14px;color:var(--sub)}
+.chips{display:flex;gap:8px;margin:0 0 26px}.chips a{flex:none;padding:9px 14px;border-radius:6px;background:var(--mid);text-decoration:none;font-size:15px}.chips a[aria-current]{background:var(--ink);color:var(--bg)}
+.preg{background:var(--pk);color:#06222e;padding:clamp(20px,3.4vw,36px);border-radius:10px;margin:0 0 22px}.preg p{font:500 clamp(22px,3vw,31px)/1.22 "Space Grotesk",sans-serif;margin:0;max-width:30em}
+.wf{display:grid;gap:8px;margin:14px 0}.wf div{display:grid;grid-template-columns:minmax(0,10.5em) minmax(0,1fr) 6.6em;gap:12px;align-items:center;font-size:15px}.wf u{display:block;height:24px;background:var(--bg);text-decoration:none;position:relative}.wf u::after{content:"";position:absolute;inset:0 auto 0 var(--x,0%);width:var(--w);min-width:2px;background:var(--c,var(--ink));transition:width .25s,left .25s}.wf strong{text-align:right;font-weight:600;font-variant-numeric:tabular-nums}
+@media(max-width:600px){.wf div{grid-template-columns:minmax(0,1fr) auto;gap:3px 10px}.wf u{grid-column:1/-1;grid-row:2;height:18px}}
+.ctl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:14px 26px;margin:0 0 16px}.ctl label{font-size:15px}.ctl output{font-weight:600;float:right}
+.saca{font:500 clamp(19px,2.3vw,23px)/1.3 "Space Grotesk",sans-serif;margin:14px 0 0}
+svg.g{display:block;width:100%;height:270px;overflow:visible}svg.g text{fill:var(--ink);font:14px Inter,sans-serif}svg.g .q{fill:var(--sub)}
+.form{background:var(--deep);color:#e3f3f8;font:500 clamp(17px,2.2vw,21px)/1.6 "Space Grotesk",sans-serif;padding:18px 22px;border-radius:8px;white-space:pre-line;margin:18px 0 0}
+.dos{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:22px}.dos ul{margin:0;padding-left:1.1em}.dos li{margin:0 0 .6em}
+.caso{border-top:3px solid var(--ink);padding:20px 0 26px}.caso:first-of-type{margin-top:8px}.niv{font-size:14px;font-weight:600;color:var(--pt);margin:0 0 4px}
+.datos{display:flex;flex-wrap:wrap;gap:8px 30px;margin:0 0 16px}.datos div{display:grid}.datos dt{font-size:14px;color:var(--sub)}.datos dd{margin:0;font-weight:600;font-size:18px}
+.resp{display:grid;grid-template-columns:minmax(0,260px) auto;gap:10px;align-items:end;justify-content:start}.resp label{font-size:15px}
+.msg{margin:12px 0;font-weight:500;min-height:1.6em}.msg.si{color:var(--ok)}.msg.no{color:var(--pt)}
+.res{background:var(--bg);border-radius:8px;padding:18px 20px;margin:14px 0 0}.res ol{margin:0 0 12px;padding-left:1.3em}.res li{margin:0 0 12px}.res li span{display:block}
+.qq{border-top:1.5px solid var(--mid);padding:18px 0}.qq>p{font-weight:600;margin-bottom:12px}.op{display:grid;gap:8px}.op button{text-align:left;font-weight:400;border-color:var(--sub);line-height:1.4;padding:10px 14px}.op button small{display:block;font-size:15px;margin-top:4px}.op .si{border:2.5px solid var(--ok)}.op .mal{border:2.5px solid var(--pt)}.op .sel{background:var(--ink);color:var(--bg)}.op button:disabled{cursor:default;opacity:1;color:inherit}
+.min{border-left:0;background:var(--mid);border-radius:10px;padding:clamp(18px,3vw,30px)}.min p{font-size:19px;margin:0}
+.carta{background:var(--deep);color:#e3f3f8;border:0;width:100%;min-height:250px;border-radius:12px;display:grid;place-content:center;text-align:center;padding:26px;gap:8px;font-weight:400}.carta b{font:500 28px/1.15 "Space Grotesk",sans-serif}
+table{border-collapse:collapse;width:100%;font-size:15px}th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--mid);vertical-align:top}th{font-weight:600}.num{text-align:right;font-variant-numeric:tabular-nums}
+.med{height:14px;background:var(--bg);position:relative}.med::after{content:"";position:absolute;inset:0 auto 0 0;width:var(--w);background:var(--pk)}
+.gl{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:4px 24px;padding:14px 0;border-bottom:1px solid var(--mid)}.gl b{display:block}.gl p{margin:0}@media(max-width:600px){.gl{grid-template-columns:1fr}.resp{grid-template-columns:1fr}table{font-size:14px}}
+details{margin:12px 0}summary{cursor:pointer;min-height:44px;padding:9px 0;font-weight:600}
+.ent label{display:block;font-weight:600;margin:0 0 18px}.ent textarea{display:block;margin-top:6px;min-height:92px;font-weight:400}
+.chk{display:flex;gap:12px;align-items:flex-start;margin:0 0 12px}.chk input{width:22px;height:22px;flex:none;margin-top:3px;accent-color:var(--pk)}
+</style>
+<footer><div class="w"><p id="guard" role="status"></p><p>Personas, empresas y sueldos del curso son ficticios. No ingreses datos reales de planilla. Los temas legales son de aprendizaje y deben validarse con tu área legal.</p></div></footer>
+<script>{
+const S=n=>'S/\u00a0'+Math.round(n+1e-6).toLocaleString('en-US'),P=(x,d=1)=>(x*100).toFixed(d)+'%',N=n=>Math.round(n).toLocaleString('en-US');
+const F_EL='https://elperuano.pe/noticia/309806-cuanto-recibiras-de-gratificacion-conoce-como-calcular-el-beneficio-y-la-bonificacion-adicional-de-diciembre',
+F_CTS='https://elperuano.pe/noticia/307575-cts-de-noviembre-quienes-la-reciben-como-se-calcula-hasta-cuando-se-puede-retirar',
+F_DS='https://www.congreso.gob.pe/Docs/DGP/DIDP/files/ds_002-2018-tr.pdf',
+F_WW='https://go.worldatwork.org/TotalRewardsModelGuide.html',
+F_SAL='https://salary.com/blog/compensation-analysis-glossary',
+F_MKT='https://revistadeconsultoria.com/sueldos-2027-en-peru-por-que-algunos-trabajadores-ganaran-mas-que-el-resto/';
+
+const BLOQUES=[
+['Bases',['Total Rewards y filosofía de pago','Costo laboral y norma peruana','Estadística salarial esencial','Finanzas para compensaciones']],
+['Puestos y equidad interna',['Arquitectura de puestos','Valoración de puestos']],
+['Sueldo fijo y mercado',['Mercado y encuestas salariales','Grados, bandas y compa-ratio','Revisión salarial e incrementos']],
+['Compensación variable',['Bonos anuales y de productividad','Incentivos comerciales','Pago ejecutivo y largo plazo']],
+['Beneficios y experiencia',['Beneficios, salud y previsión','Bienestar y reconocimiento','Comunicación y transparencia']],
+['Casos especiales',['Sindicatos, regímenes y ceses','Movilidad, fusiones y habilidades']],
+['Analítica y control',['Presupuesto y proyección','Inferencia y regresión múltiple','Equidad salarial','Predicción, simulación y optimización','Gobierno de datos y tableros','Proyecto integrador']]];
+
+const LECCIONES=[
+{t:'Qué recibe una persona además del sueldo',corto:'Total Rewards',
+preg:'Ana, analista de planillas, dice que en otra empresa le pagan S/ 300 más. ¿De verdad ganaría más?',
+figT:'Lo que Ana ve y lo que no ve',
+con:['<b>Total Rewards</b> (recompensa total) es todo lo que una empresa entrega a cambio del trabajo: dinero, beneficios y experiencia. WorldatWork lo organiza en cinco elementos: compensación, beneficios, bienestar, carrera y reconocimiento.',
+'La mayoría compara ofertas mirando solo el sueldo del mes. Así deja fuera gratificaciones, CTS, bonos y seguro, que en el paquete de Ana suman más de la cuarta parte.',
+'Conviene separar dos familias. La <b>compensación directa</b> llega en dinero: sueldo, bono, comisión. La <b>compensación indirecta</b> llega como protección o servicio: seguro, alimentación, capacitación. La CTS es un beneficio social, por eso aquí va fuera de lo directo.'],
+for:'Paquete anual = sueldos + gratificaciones + bono + CTS + beneficios',
+err:['Comparar dos ofertas solo por el sueldo mensual.','Sumar un bono como si estuviera garantizado.','Decir que un beneficio vale lo que cuesta. Para quien no lo usa, vale cero.'],
+no:['No uses el paquete total para responder si alguien está bajo en su banda. Las bandas suelen trabajar con sueldo base.','No mezcles en una sola cifra lo garantizado y lo probable sin avisarlo.'],
+min:'“El sueldo es solo una parte de lo que recibes. Si sumamos gratificaciones, CTS, bono y seguro, tu paquete anual es bastante mayor que doce sueldos. Para comparar ofertas, miremos el año completo y separemos lo seguro de lo que depende de resultados.”',
+fu:[['WorldatWork, modelo de Total Rewards',F_WW],['El Peruano, gratificaciones (Ley 27735), 26/11/2026',F_EL],['El Peruano, cálculo de CTS, 2026',F_CTS]],
+casos:[
+{t:'El paquete anual de Ana',
+vars:[{n:'Ana',s:4600,b:5,g:3000},{n:'Carla',s:12000,b:15,g:7200},{n:'Sofía',s:2200,b:0,g:2400}],
+q:p=>`${p.n} gana ${S(p.s)} al mes. Trabaja el año completo, tiene un bono meta de ${p.b}% de su fijo anual y beneficios voluntarios por ${S(p.g)}. ¿Cuánto vale su paquete anual?`,
+d:p=>[['Sueldo mensual',S(p.s)],['Bono meta',p.b+'% del fijo'],['Beneficios',S(p.g)]],
+ask:'Paquete anual en soles',ans:p=>p.s*14*(1+p.b/100)+p.s*7/6+p.g,
+trap:p=>[[p.s*12,'Eso son solo los 12 sueldos. Faltan gratificaciones, bono, CTS y beneficios.'],[p.s*14*(1+p.b/100)+p.g,'Te faltó la CTS, que equivale a 1.17 sueldos al año.']],
+st:p=>[['Fijo anual',`12 sueldos y 2 gratificaciones: ${S(p.s)} × 14 = <b>${S(p.s*14)}</b>`],['Bono meta',`${S(p.s*14)} × ${p.b}% = <b>${S(p.s*14*p.b/100)}</b>`],['CTS del año',`La base es el sueldo más un sexto de la gratificación: ${S(p.s)} × 7/6 = <b>${S(p.s*7/6)}</b>`],['Suma final',`${S(p.s*14)} + ${S(p.s*14*p.b/100)} + ${S(p.s*7/6)} + ${S(p.g)} = <b>${S(p.s*14*(1+p.b/100)+p.s*7/6+p.g)}</b>`]],
+bar:p=>[['12 sueldos',p.s*12],['Gratificaciones',p.s*2],['Bono meta',p.s*14*p.b/100],['CTS',p.s*7/6],['Beneficios',p.g]],
+fin:p=>`Los 12 sueldos son solo ${P(p.s*12/(p.s*14*(1+p.b/100)+p.s*7/6+p.g),0)} del paquete. Para simplificar, aquí no sumamos la bonificación extraordinaria de 9% sobre las gratificaciones. La verás en el módulo 2.`},
+{t:'Dos ofertas para Luis',
+vars:[{a:5000,ga:1000,b:4600,bb:10,gb:6000},{a:6500,ga:2000,b:6000,bb:12,gb:5000},{a:3900,ga:800,b:3800,bb:8,gb:3600}],
+q:p=>`Luis compara dos ofertas. La empresa A paga ${S(p.a)} al mes, sin bono, con beneficios de ${S(p.ga)} al año. La empresa B paga ${S(p.b)}, con bono meta de ${p.bb}% del fijo anual y beneficios de ${S(p.gb)}. Sin contar la CTS, ¿cuánto más vale la oferta B si cumple el bono?`,
+d:p=>[['Oferta A',S(p.a)+' al mes'],['Oferta B',S(p.b)+' al mes + '+p.bb+'%']],
+ask:'Diferencia anual a favor de B, en soles',ans:p=>p.b*14*(1+p.bb/100)+p.gb-p.a*14-p.ga,
+trap:p=>[[p.b*14+p.gb-p.a*14-p.ga,'Esa es la diferencia sin el bono. El caso pide cumplir la meta.'],[p.b*14*(1+p.bb/100)-p.a*14,'Te faltaron los beneficios de cada oferta.']],
+st:p=>[['Oferta A',`${S(p.a)} × 14 + ${S(p.ga)} = <b>${S(p.a*14+p.ga)}</b>`],['Fijo anual de B',`${S(p.b)} × 14 = <b>${S(p.b*14)}</b>`],['Bono de B',`${S(p.b*14)} × ${p.bb}% = <b>${S(p.b*14*p.bb/100)}</b>`],['Oferta B',`${S(p.b*14)} + ${S(p.b*14*p.bb/100)} + ${S(p.gb)} = <b>${S(p.b*14*(1+p.bb/100)+p.gb)}</b>`],['Diferencia',`${S(p.b*14*(1+p.bb/100)+p.gb)} − ${S(p.a*14+p.ga)} = <b>${S(p.b*14*(1+p.bb/100)+p.gb-p.a*14-p.ga)}</b>`]],
+bar:p=>[['Oferta A',p.a*14+p.ga],['Oferta B con bono',p.b*14*(1+p.bb/100)+p.gb],['Oferta B sin bono',p.b*14+p.gb]],
+fin:p=>{const x=p.b*14+p.gb-p.a*14-p.ga;return x<0?`Ojo: si no hay bono, B queda ${S(-x)} por debajo de A. La mejor oferta depende de qué tan probable sea ese bono.`:`Incluso sin bono, B gana por ${S(x)}. Los beneficios compensan el menor sueldo.`}},
+{t:'¿Aumento general o seguro de salud?',
+vars:[{m:120000,n:40,f:16.43,u:60,va:4200,vb:500},{m:90000,n:30,f:16.43,u:40,va:4000,vb:300},{m:200000,n:50,f:16.43,u:70,va:5200,vb:600}],
+q:p=>`Tienes ${S(p.m)} al año para ${p.n} analistas. Opción 1: un aumento igual para todos. Finanzas estima que cada sol de aumento mensual cuesta S/ ${p.f} al año. Opción 2: un seguro de ${S(p.m/p.n)} por persona. En una encuesta, ${p.u}% lo valora en ${S(p.va)} y el resto en ${S(p.vb)}. ¿De cuánto sería el aumento mensual por persona en la opción 1?`,
+d:p=>[['Presupuesto',S(p.m)],['Personas',p.n],['Costo por sol mensual','S/ '+p.f]],
+ask:'Aumento mensual en soles',ans:p=>p.m/p.n/p.f,
+trap:p=>[[p.m/p.n/12,'Dividiste entre 12. Un aumento también sube gratificaciones, CTS y EsSalud.'],[p.m/p.n/14,'Contaste 14 sueldos, pero faltan CTS y EsSalud.']],
+st:p=>{const a=p.m/p.n/p.f,v=p.u/100*p.va+(1-p.u/100)*p.vb;return[['Presupuesto por persona',`${S(p.m)} ÷ ${p.n} = <b>${S(p.m/p.n)}</b>`],['Aumento mensual posible',`${S(p.m/p.n)} ÷ ${p.f} = <b>${S(a)}</b>`],['Lo que la persona recibe en dinero',`${S(a)} × 14 = <b>${S(a*14)}</b> al año, más su CTS`],['Valor promedio percibido del seguro',`${p.u}% × ${S(p.va)} + ${100-p.u}% × ${S(p.vb)} = <b>${S(v)}</b>`]]},
+bar:p=>[['Cuesta por persona',p.m/p.n],['Aumento: recibe en dinero',p.m/p.n/p.f*14],['Seguro: valor promedio',p.u/100*p.va+(1-p.u/100)*p.vb],['Seguro: si lo usa',p.va],['Seguro: si no lo usa',p.vb]],
+fin:p=>{const a=p.m/p.n/p.f*14,v=p.u/100*p.va+(1-p.u/100)*p.vb;return`En promedio, ${v>a?'el seguro vale un poco más para la gente que el aumento':'el aumento rinde más que el seguro'}. Pero el promedio engaña: quien no usa el seguro pierde. La salida experta es un beneficio flexible, donde cada persona elige.`}}]},
+
+{t:'Del sueldo al TCC y al TDC',corto:'TCC y TDC',
+preg:'Una encuesta dice que el mercado paga S/ 430,000 por el puesto de Elena, gerente de operaciones. ¿Con qué número suyo lo comparas?',
+figT:'Arma el paquete de Elena, capa por capa',
+con:['Las encuestas no comparan sueldos sueltos: comparan <b>capas</b>. Cada capa incluye a la anterior.',
+'<b>Fijo anual</b>: lo garantizado. En este curso son 14 sueldos. <b>TCC</b> (Total Cash Compensation, efectivo total): fijo anual más incentivos de corto plazo. <b>TDC</b> (Total Direct Compensation, compensación directa total): TCC más incentivos de largo plazo.',
+'Cada capa puede ser <b>meta</b> (si se cumple 100%) o <b>real</b> (lo pagado). Mezclarlas es el error más caro al leer una encuesta.'],
+for:'TCC = fijo anual + bono anual\nTDC = TCC + largo plazo anualizado',
+err:['Comparar tu TCC real con un TCC meta del mercado.','Sumar todo el incentivo de tres años en uno solo.','Olvidar que el fijo peruano suele tener 14 sueldos y otros países tienen 12.'],
+no:['No uses TDC para puestos sin largo plazo: será igual al TCC y no agrega nada.','No compares con una encuesta sin leer su glosario. Cada consultora define qué incluye en el fijo.'],
+min:'“Para comparar a Elena con el mercado, primero igualo las capas. Si la encuesta habla de efectivo total a meta, uso su fijo anual más su bono meta, no lo que cobró este año. Así evito inventar una brecha que no existe.”',
+fu:[['Salary.com, glosario de TCC y TDC',F_SAL],['El Peruano, gratificaciones (Ley 27735), 26/11/2026',F_EL]],
+casos:[
+{t:'El TCC de Ana',
+vars:[{n:'Ana',s:4600,b:5},{n:'Nadia',s:4400,b:5},{n:'Carla',s:12000,b:15}],
+q:p=>`${p.n} gana ${S(p.s)} al mes y su bono meta es ${p.b}% del fijo anual. ¿Cuál es su TCC meta?`,
+d:p=>[['Sueldo mensual',S(p.s)],['Sueldos al año','14'],['Bono meta',p.b+'%']],
+ask:'TCC meta anual en soles',ans:p=>p.s*14*(1+p.b/100),
+trap:p=>[[p.s*12*(1+p.b/100),'Usaste 12 sueldos. Faltan las dos gratificaciones.'],[p.s*14,'Ese es el fijo anual. Falta el bono.']],
+st:p=>[['Fijo anual',`${S(p.s)} × 14 = <b>${S(p.s*14)}</b>`],['Bono meta',`${S(p.s*14)} × ${p.b}% = <b>${S(p.s*14*p.b/100)}</b>`],['TCC meta',`${S(p.s*14)} + ${S(p.s*14*p.b/100)} = <b>${S(p.s*14*(1+p.b/100))}</b>`]],
+bar:p=>[['Fijo anual',p.s*14],['TCC meta',p.s*14*(1+p.b/100)]],
+fin:p=>`Atajo útil: ${S(p.s)} × 14 × ${(1+p.b/100).toFixed(2)}. En una hoja de cálculo es una sola fórmula.`},
+{t:'El TDC de Elena',
+vars:[{n:'Elena',s:24000,b:25,l:120000,y:3},{n:'Marco',s:45000,b:40,l:600000,y:3},{n:'Un gerente nuevo',s:20000,b:20,l:80000,y:4}],
+q:p=>`${p.n} gana ${S(p.s)} al mes, con bono meta de ${p.b}% del fijo anual. Además recibió un incentivo de largo plazo de ${S(p.l)} que se gana en ${p.y} años, en partes iguales. ¿Cuál es el TDC anual a meta?`,
+d:p=>[['Sueldo mensual',S(p.s)],['Bono meta',p.b+'%'],['Largo plazo',S(p.l)+' en '+p.y+' años']],
+ask:'TDC anual en soles',ans:p=>p.s*14*(1+p.b/100)+p.l/p.y,
+trap:p=>[[p.s*14*(1+p.b/100)+p.l,`Sumaste los ${p.y} años del largo plazo en uno solo. Hay que anualizarlo.`],[p.s*14*(1+p.b/100),'Ese es el TCC. Falta el largo plazo.']],
+st:p=>[['Fijo anual',`${S(p.s)} × 14 = <b>${S(p.s*14)}</b>`],['TCC meta',`${S(p.s*14)} × ${(1+p.b/100).toFixed(2)} = <b>${S(p.s*14*(1+p.b/100))}</b>`],['Largo plazo por año',`${S(p.l)} ÷ ${p.y} = <b>${S(p.l/p.y)}</b>`],['TDC',`${S(p.s*14*(1+p.b/100))} + ${S(p.l/p.y)} = <b>${S(p.s*14*(1+p.b/100)+p.l/p.y)}</b>`]],
+bar:p=>[['Fijo anual',p.s*14],['TCC meta',p.s*14*(1+p.b/100)],['TDC',p.s*14*(1+p.b/100)+p.l/p.y]],
+fin:p=>`El largo plazo es ${P(p.l/p.y/(p.s*14*(1+p.b/100)+p.l/p.y))} del TDC. Su función es retener: si la persona se va antes, normalmente pierde la parte que falta. Las condiciones exactas dependen de cada plan.`},
+{t:'La brecha que no existía',
+vars:[{s:24000,b:25,c:60,m:430000},{s:18000,b:20,c:50,m:310000},{s:12000,b:15,c:40,m:200000}],
+q:p=>`Un gerente reclama que está muy por debajo del mercado. Gana ${S(p.s)} al mes y su bono meta es ${p.b}%. Este año cobró solo ${p.c}% del bono. La encuesta muestra un P50 de TCC <b>meta</b> de ${S(p.m)}. ¿Cuál es su brecha correcta frente al mercado? Usa signo negativo si está por debajo.`,
+d:p=>[['Sueldo mensual',S(p.s)],['Bono meta',p.b+'%'],['Bono cobrado',p.c+'% de la meta'],['P50 de TCC meta',S(p.m)]],
+ask:'Brecha en porcentaje',pct:1,ans:p=>(p.s*14*(1+p.b/100)/p.m-1)*100,
+trap:p=>[[(p.s*14*(1+p.b*p.c/10000)/p.m-1)*100,'Comparaste su TCC real con un TCC meta. Son capas distintas.'],[(p.s*14/p.m-1)*100,'Comparaste solo el fijo con el efectivo total del mercado.']],
+st:p=>[['TCC meta de la persona',`${S(p.s)} × 14 × ${(1+p.b/100).toFixed(2)} = <b>${S(p.s*14*(1+p.b/100))}</b>`],['Brecha correcta, meta contra meta',`${S(p.s*14*(1+p.b/100))} ÷ ${S(p.m)} − 1 = <b>${P(p.s*14*(1+p.b/100)/p.m-1)}</b>`],['TCC real, solo para entender el reclamo',`${S(p.s*14)} + ${p.c}% del bono = <b>${S(p.s*14*(1+p.b*p.c/10000))}</b>`],['Brecha equivocada',`${S(p.s*14*(1+p.b*p.c/10000))} ÷ ${S(p.m)} − 1 = <b>${P(p.s*14*(1+p.b*p.c/10000)/p.m-1)}</b>`]],
+bar:p=>[['TCC real',p.s*14*(1+p.b*p.c/10000)],['TCC meta',p.s*14*(1+p.b/100)],['Mercado, TCC meta',p.m]],
+fin:p=>'El reclamo mezcla dos temas. Uno es de mercado, y es pequeño. El otro es de resultados: por qué no se cumplió el bono. Cada uno se conversa por separado.'}]},
+
+{t:'Cuánto fijo y cuánto variable',corto:'Mezcla de pago',
+preg:'Diego, jefe comercial, pide más sueldo fijo. La gerencia quiere más comisión. ¿Qué cambia para cada uno?',
+figT:'Mueve la mezcla y mira quién asume el riesgo',
+con:['La <b>mezcla de pago</b> (pay mix) es el reparto del ingreso meta entre fijo y variable. Una mezcla 70/30 significa 70% seguro y 30% según resultados.',
+'Más variable da más riesgo a la persona y más flexibilidad a la empresa. Tiene sentido cuando el resultado depende de la persona y se puede medir bien, como en ventas.',
+'Más fijo conviene cuando el resultado es de equipo, tarda en verse o premiar volumen sería peligroso, como en seguridad de obra.'],
+for:'Ingreso = meta total × (% fijo + % variable × cumplimiento)',
+err:['Decir “70/30” y que unos entiendan % del total y otros % del fijo.','Subir el variable sin subir la oportunidad de ganar más.','Poner variable alto a quien no controla el resultado.'],
+no:['No uses mezcla agresiva si la meta no se puede medir con datos confiables.','No cambies fijo por variable sin revisión legal. Reducir la remuneración tiene límites en la norma laboral peruana.'],
+min:'“La mezcla decide quién asume el riesgo. Si paso a Diego de 70/30 a 50/50 con el mismo total, en un mal año gana menos. Por eso, si pido más riesgo, debo ofrecer una meta total mayor o un premio claro por superar el 100%.”',
+fu:[],
+casos:[
+{t:'La mezcla de Diego',
+vars:[{n:'Diego',s:10000,v:60000},{n:'Una vendedora',s:2500,v:35000},{n:'Un ejecutivo de cuentas',s:6000,v:21000}],
+q:p=>`${p.n} tiene un fijo de ${S(p.s)} al mes y comisiones meta de ${S(p.v)} al año. ¿Qué porcentaje de su ingreso meta es variable?`,
+d:p=>[['Sueldo mensual',S(p.s)],['Comisiones meta',S(p.v)+' al año']],
+ask:'Porcentaje variable',pct:1,ans:p=>p.v/(p.s*14+p.v)*100,
+trap:p=>[[p.v/(p.s*14)*100,'Dividiste entre el fijo. La mezcla se mide sobre el ingreso total.'],[p.v/(p.s*12+p.v)*100,'Usaste 12 sueldos. Faltan las gratificaciones.']],
+st:p=>[['Fijo anual',`${S(p.s)} × 14 = <b>${S(p.s*14)}</b>`],['Ingreso meta',`${S(p.s*14)} + ${S(p.v)} = <b>${S(p.s*14+p.v)}</b>`],['Parte variable',`${S(p.v)} ÷ ${S(p.s*14+p.v)} = <b>${P(p.v/(p.s*14+p.v))}</b>`]],
+bar:p=>[['Fijo anual',p.s*14],['Variable meta',p.v]],
+fin:p=>`Se escribe ${Math.round(p.s*14/(p.s*14+p.v)*100)}/${Math.round(p.v/(p.s*14+p.v)*100)}. Primero va el fijo. Nota: las comisiones regulares también pueden afectar beneficios sociales, tema del módulo 2.`},
+{t:'Un mal año con dos mezclas',
+vars:[{t:200000,a:70,b:50,c:80},{t:150000,a:80,b:60,c:70},{t:240000,a:75,b:50,c:60}],
+q:p=>`Dos personas tienen el mismo ingreso meta de ${S(p.t)}. Una con mezcla ${p.a}/${100-p.a} y otra con ${p.b}/${100-p.b}. Ambas cumplen ${p.c}% de su meta y el pago es proporcional. ¿Cuánto cae el ingreso de la segunda frente a su meta?`,
+d:p=>[['Ingreso meta',S(p.t)],['Mezclas',`${p.a}/${100-p.a} y ${p.b}/${100-p.b}`],['Cumplimiento',p.c+'%']],
+ask:'Caída en porcentaje',pct:1,ans:p=>(100-p.b)*(100-p.c)/100,
+trap:p=>[[100-p.c,'Esa es la caída de la meta, no del ingreso. El fijo amortigua.'],[(100-p.a)*(100-p.c)/100,'Esa es la caída de la primera persona.']],
+st:p=>[['Fijo de la segunda',`${S(p.t)} × ${p.b}% = <b>${S(p.t*p.b/100)}</b>`],['Variable ganado',`${S(p.t)} × ${100-p.b}% × ${p.c}% = <b>${S(p.t*(100-p.b)*p.c/1e4)}</b>`],['Ingreso real',`<b>${S(p.t*(p.b/100+(100-p.b)*p.c/1e4))}</b>`],['Caída',`1 − ${S(p.t*(p.b/100+(100-p.b)*p.c/1e4))} ÷ ${S(p.t)} = <b>${((100-p.b)*(100-p.c)/100).toFixed(1)}%</b>`]],
+bar:p=>[['Meta de ambas',p.t],[`Real con ${p.a}/${100-p.a}`,p.t*(p.a/100+(100-p.a)*p.c/1e4)],[`Real con ${p.b}/${100-p.b}`,p.t*(p.b/100+(100-p.b)*p.c/1e4)]],
+fin:p=>`Regla rápida: caída del ingreso = % variable × lo que faltó cumplir. La primera persona solo cae ${((100-p.a)*(100-p.c)/100).toFixed(1)}%.`},
+{t:'El precio justo del riesgo',
+vars:[{t:200000,a:70,b:60},{t:260000,a:80,b:60},{t:180000,a:75,b:50}],
+q:p=>`La gerencia quiere pasar a Diego de ${p.a}/${100-p.a} a ${p.b}/${100-p.b}. Su meta total es ${S(p.t)}. La historia muestra tres escenarios: 25% de probabilidad de cumplir 60%, 50% de cumplir 100% y 25% de cumplir 120%. ¿Qué meta total debería tener la nueva mezcla para que su ingreso esperado no baje?`,
+d:p=>[['Meta total actual',S(p.t)],['Mezcla',`de ${p.a}/${100-p.a} a ${p.b}/${100-p.b}`],['Escenarios','60%, 100% y 120%']],
+ask:'Nueva meta total en soles',ans:p=>p.t*(p.a+(100-p.a)*.95)/(p.b+(100-p.b)*.95),
+trap:p=>[[p.t,'Con la misma meta total, su ingreso esperado baja porque el cumplimiento promedio es menor a 100%.']],
+st:p=>{const e=p.t*(p.a+(100-p.a)*.95)/100,k=(p.b+(100-p.b)*.95)/100,T=e/k;return[['Cumplimiento esperado','25% × 60% + 50% × 100% + 25% × 120% = <b>95%</b>'],['Ingreso esperado hoy',`${S(p.t)} × (${p.a}% + ${100-p.a}% × 95%) = <b>${S(e)}</b>`],['Factor de la nueva mezcla',`${p.b}% + ${100-p.b}% × 95% = <b>${k.toFixed(3)}</b>`],['Nueva meta total',`${S(e)} ÷ ${k.toFixed(3)} = <b>${S(T)}</b>`],['Peor escenario',`Hoy: ${S(p.t*(p.a+(100-p.a)*.6)/100)}. Nueva mezcla: ${S(T*(p.b+(100-p.b)*.6)/100)}`]]},
+bar:p=>{const T=p.t*(p.a+(100-p.a)*.95)/(p.b+(100-p.b)*.95);return[['Hoy, esperado',p.t*(p.a+(100-p.a)*.95)/100],['Hoy, peor caso',p.t*(p.a+(100-p.a)*.6)/100],['Nueva, esperado',T*(p.b+(100-p.b)*.95)/100],['Nueva, peor caso',T*(p.b+(100-p.b)*.6)/100]]},
+fin:p=>'Igualar el promedio no basta: el peor caso empeora. Una propuesta seria agrega algo a cambio, como un acelerador sobre 100% o una transición gradual. Y pasa por revisión legal antes de tocar el fijo.'}]},
+
+{t:'Justo adentro y competitivo afuera',corto:'Equidad y mercado',
+preg:'Ana, Luis y Rosa son analistas del mismo nivel y ganan distinto. ¿Es injusto, es el mercado o hay una buena razón?',
+figT:'Mueve el sueldo de Luis y mira las dos balanzas',
+con:['Toda decisión salarial se pesa en dos balanzas. <b>Equidad interna</b>: puestos de valor similar reciben pagos similares. <b>Competitividad externa</b>: lo que pagas frente al mercado.',
+'Pueden chocar. Contratar a alguien al precio del mercado puede dejarlo por encima de quien lleva años en el puesto. Ese choque se llama <b>compresión</b>.',
+'En Perú, pagar distinto dentro de una misma categoría exige una razón objetiva. El reglamento de la Ley 30709 menciona antigüedad, desempeño, experiencia, escasez de mano de obra calificada y lugar de trabajo, entre otras.'],
+for:'Market ratio = sueldo ÷ P50 del mercado',
+err:['Creer que equidad es pagar igual a todos. Es pagar parecido por un valor parecido, y poder explicar las diferencias.','Resolver cada renuncia con una contraoferta y romper la equidad interna.','Comparar a dos personas sin revisar si el puesto es equivalente.'],
+no:['No uses el market ratio con una muestra de tres empresas: un solo dato lo mueve todo.','No concluyas discriminación ni la descartes mirando dos sueldos. Eso se analiza con método en el módulo 20 y con revisión legal.'],
+min:'“Miro dos cosas antes de ajustar un sueldo. Una: cómo está frente a sus pares, y si la diferencia tiene una razón que pueda escribir. Dos: cómo está frente al mercado. Si falla en las dos, es prioridad. Si falla en una, busco la causa primero.”',
+fu:[['DS 002-2018-TR, reglamento de la Ley 30709',F_DS]],
+casos:[
+{t:'Luis frente al mercado',
+vars:[{n:'Luis',s:3700,m:5000},{n:'Rosa',s:5900,m:5000},{n:'Diego',s:10000,m:12500}],
+q:p=>`${p.n} gana ${S(p.s)} al mes. El P50 del mercado para su nivel es ${S(p.m)}. ¿Cuál es su market ratio?`,
+d:p=>[['Sueldo',S(p.s)],['P50 del mercado',S(p.m)]],
+ask:'Market ratio en porcentaje',pct:1,ans:p=>p.s/p.m*100,
+trap:p=>[[(p.m-p.s)/p.m*100,'Eso es la distancia al mercado. El ratio es sueldo entre P50.'],[p.m/p.s*100,'Está invertido: el sueldo va arriba y el mercado abajo.']],
+st:p=>[['División',`${S(p.s)} ÷ ${S(p.m)} = <b>${P(p.s/p.m)}</b>`],['Lectura',p.s<p.m?`Está ${P(1-p.s/p.m)} por debajo del mercado`:`Está ${P(p.s/p.m-1)} por encima del mercado`]],
+bar:p=>[['Sueldo de '+p.n,p.s],['P50 del mercado',p.m]],
+fin:p=>{const r=p.s/p.m;return (r<.8?'Por debajo de 80% suele haber riesgo de salida o un error de nivel.':r>1.1?'Por encima del mercado no es malo por sí solo: puede reflejar experiencia. Pero el próximo aumento debería ser menor.':'Entre 80% y 90% conviene vigilar, sobre todo si el desempeño es alto.')+' Los rangos exactos los fija la política de cada empresa.'}},
+{t:'Rosa y Luis, mismo nivel',
+vars:[{a:'Rosa',sa:5900,ya:9,da:3,b:'Luis',sb:3700,yb:2,db:4},{a:'Ana',sa:4600,ya:5,da:4,b:'Pablo',sb:4200,yb:4,db:3},{a:'Rosa',sa:5900,ya:9,da:3,b:'Nadia',sb:4400,yb:3,db:5}],
+q:p=>`${p.a} gana ${S(p.sa)}, tiene ${p.ya} años en la empresa y desempeño ${p.da} de 5. ${p.b} gana ${S(p.sb)}, tiene ${p.yb} años y desempeño ${p.db} de 5. Ambos son analistas. ¿Qué porcentaje más gana ${p.a}?`,
+d:p=>[[p.a,S(p.sa)],[p.b,S(p.sb)]],
+ask:'Diferencia en porcentaje',pct:1,ans:p=>(p.sa/p.sb-1)*100,
+trap:p=>[[(1-p.sb/p.sa)*100,`Eso es cuánto menos gana ${p.b}. La base debe ser el sueldo de ${p.b}.`]],
+st:p=>[['Diferencia',`${S(p.sa)} − ${S(p.sb)} = <b>${S(p.sa-p.sb)}</b>`],['En porcentaje',`${S(p.sa-p.sb)} ÷ ${S(p.sb)} = <b>${P(p.sa/p.sb-1)}</b>`],['¿Qué razones objetivas hay?',`Antigüedad: ${p.ya} años contra ${p.yb}. Desempeño: ${p.da} contra ${p.db}.`],['¿Alcanzan?',p.da>=p.db?'Ambas apuntan en la misma dirección. Aun así, hay que documentar cuánto pesa cada una.':'La antigüedad apoya la diferencia, pero el desempeño apunta al revés. Hay que revisarla.']],
+bar:p=>[[p.a,p.sa],[p.b,p.sb]],
+fin:p=>`Una causa objetiva no justifica cualquier monto. La pregunta experta no es solo si hay una razón, sino cuánto debería pesar. Eso se mide con regresión en los módulos 19 y 20.`},
+{t:'A quién ajustar primero',
+vars:[{w:[['Luis',3700,4],['Pablo',4200,3],['Nadia',4400,5]],m:5000,r:90,f:16.43,b:15000},{w:[['Luis',3700,4],['Pablo',4200,3],['Nadia',4400,5]],m:5200,r:90,f:16.43,b:20000},{w:[['Luis',3900,4],['Pablo',4100,3],['Nadia',4300,5]],m:5000,r:95,f:16.43,b:25000}],
+q:p=>`La política pide que nadie esté por debajo de ${p.r}% del P50, que es ${S(p.m)}. Tres analistas no llegan: ${p.w.map(x=>`${x[0]} (${S(x[1])}, desempeño ${x[2]})`).join(', ')}. Cada sol mensual cuesta S/ ${p.f} al año. ¿Cuánto cuesta al año llevar a los tres al mínimo?`,
+d:p=>[['Mínimo de la política',p.r+'% del P50'],['P50',S(p.m)],['Presupuesto',S(p.b)]],
+ask:'Costo anual en soles',ans:p=>p.w.reduce((a,x)=>a+p.m*p.r/100-x[1],0)*p.f,
+trap:p=>[[p.w.reduce((a,x)=>a+p.m*p.r/100-x[1],0)*12,'Multiplicaste por 12. El costo real incluye beneficios y EsSalud.'],[p.w.reduce((a,x)=>a+p.m-x[1],0)*p.f,`Los llevaste al P50 completo. La política pide ${p.r}%.`]],
+st:p=>{const k=p.m*p.r/100,t=p.w.reduce((a,x)=>a+k-x[1],0);return[['Mínimo en soles',`${S(p.m)} × ${p.r}% = <b>${S(k)}</b>`],...p.w.map(x=>[`Falta para ${x[0]}`,`${S(k)} − ${S(x[1])} = <b>${S(k-x[1])}</b>, que cuesta ${S((k-x[1])*p.f)} al año`]),['Costo total',`${S(t)} × ${p.f} = <b>${S(t*p.f)}</b>`],['Contra el presupuesto',`${S(t*p.f)} frente a ${S(p.b)}: ${t*p.f>p.b?'faltan <b>'+S(t*p.f-p.b)+'</b>':'alcanza y sobran <b>'+S(p.b-t*p.f)+'</b>'}`]]},
+bar:p=>p.w.map(x=>['Costo de '+x[0],(p.m*p.r/100-x[1])*p.f]),
+fin:p=>'Si no alcanza, ordena por dos criterios: mayor distancia al mínimo y mejor desempeño. Luis suele ir primero por distancia. Nadia es barata de corregir y tiene el mejor desempeño, así que dejarla fuera sería un mal negocio.'}]},
+
+{t:'La filosofía de pago',corto:'Filosofía de pago',
+preg:'¿Queremos pagar igual, por encima o por debajo del mercado? ¿Y para todos?',
+figT:'Elige dónde pagar y mira si alcanza',
+con:['La <b>filosofía de pago</b> es el acuerdo escrito que responde cuatro cosas: contra quién nos comparamos, en qué percentil queremos estar, cuánto será variable y qué premiamos.',
+'El posicionamiento se expresa en percentiles. Pagar al <b>P50</b> es estar en la mitad del mercado. Pagar al <b>P75</b> es ganar más que tres de cada cuatro. No tiene que ser igual para todos: muchas empresas pagan más solo en roles críticos.',
+'El mercado se mueve durante el año. <b>Adelantar</b> (lead) es fijar sueldos pensando en fin de año. <b>Seguir</b> (lag) es usar el valor de inicio de año. <b>Igualar a medio camino</b> (lead-lag) es apuntar a mitad de año.'],
+for:'Dato actualizado = dato × (1 + movimiento anual) ^ años',
+err:['Escribir “pagamos competitivamente” sin decir percentil ni mercado.','Copiar la filosofía de otra empresa con otro negocio y otro margen.','Declarar P75 y presupuestar P50.'],
+no:['No fijes un solo percentil si tienes negocios con mercados distintos.','No prometas una posición de mercado si no actualizas la encuesta cada año.'],
+min:'“Nuestra filosofía dice contra quién nos medimos y dónde queremos estar. Pagamos a la mitad del mercado en general y por encima en los roles críticos, porque ahí perder a alguien nos cuesta más. Así gastamos donde más importa.”',
+fu:[['Revista de Consultoría, incrementos proyectados 2027 en Perú',F_MKT]],
+casos:[
+{t:'¿Carla cumple la política?',
+vars:[{n:'Carla',s:12000,m:12500,r:10},{n:'Diego',s:10000,m:12500,r:10},{n:'Elena',s:24000,m:25000,r:5}],
+q:p=>`La política es pagar al P50 con un margen de ${p.r}% hacia arriba o abajo. ${p.n} gana ${S(p.s)} y el P50 es ${S(p.m)}. ¿En qué porcentaje del P50 está?`,
+d:p=>[['Sueldo',S(p.s)],['P50',S(p.m)],['Margen','± '+p.r+'%']],
+ask:'Porcentaje del P50',pct:1,ans:p=>p.s/p.m*100,trap:p=>[],
+st:p=>[['Posición',`${S(p.s)} ÷ ${S(p.m)} = <b>${P(p.s/p.m)}</b>`],['Rango permitido',`De ${100-p.r}% a ${100+p.r}%: de ${S(p.m*(1-p.r/100))} a ${S(p.m*(1+p.r/100))}`],['Conclusión',Math.abs(p.s/p.m-1)<=p.r/100+1e-9?'<b>Cumple la política</b>':'<b>No cumple</b>: falta un ajuste o una excepción documentada']],
+bar:p=>[['Mínimo permitido',p.m*(1-p.r/100)],['Sueldo de '+p.n,p.s],['Máximo permitido',p.m*(1+p.r/100)]],
+fin:p=>'Una política útil siempre tiene un margen. Sin él, cada sol de diferencia sería un incumplimiento.'},
+{t:'Pagar más solo donde importa',
+vars:[{n:20,c:5,a:5000,b:5800},{n:30,c:8,a:7500,b:8800},{n:12,c:3,a:12500,b:14800}],
+q:p=>`Un equipo tiene ${p.n} personas y ${p.c} ocupan roles críticos. El P50 es ${S(p.a)} y el P75 es ${S(p.b)}. ¿Cuánto ahorra al año, en 14 sueldos, pagar P75 solo a los críticos en lugar de pagarlo a todos?`,
+d:p=>[['Personas',`${p.n}, con ${p.c} críticas`],['P50',S(p.a)],['P75',S(p.b)]],
+ask:'Ahorro anual en soles',ans:p=>(p.n-p.c)*(p.b-p.a)*14,
+trap:p=>[[(p.n-p.c)*(p.b-p.a),'Ese es el ahorro de un mes.'],[(p.n-p.c)*(p.b-p.a)*12,'Faltan las dos gratificaciones.']],
+st:p=>[['Todos al P75',`${p.n} × ${S(p.b)} = <b>${S(p.n*p.b)}</b> al mes`],['Solo críticos al P75',`${p.c} × ${S(p.b)} + ${p.n-p.c} × ${S(p.a)} = <b>${S(p.c*p.b+(p.n-p.c)*p.a)}</b> al mes`],['Ahorro mensual',`<b>${S((p.n-p.c)*(p.b-p.a))}</b>`],['Ahorro anual',`${S((p.n-p.c)*(p.b-p.a))} × 14 = <b>${S((p.n-p.c)*(p.b-p.a)*14)}</b>`]],
+bar:p=>[['Todos al P50',p.n*p.a*14],['Solo críticos al P75',(p.c*p.b+(p.n-p.c)*p.a)*14],['Todos al P75',p.n*p.b*14]],
+fin:p=>'Segmentar funciona si puedes explicar qué hace crítico a un rol: cuesta reemplazarlo, hay pocos en el mercado o frena la operación. Si la respuesta es “porque lo pidió su jefe”, vuelve la inequidad.'},
+{t:'Adelantar o seguir al mercado',
+vars:[{m:5000,g:4.5},{m:12500,g:4.5},{m:7500,g:6}],
+q:p=>`Una encuesta con fecha 1 de julio de 2026 da un P50 de ${S(p.m)}. El mercado se mueve ${p.g}% al año. Vas a fijar sueldos para todo 2027. ¿Cuánto más pagarías al mes por persona si adelantas al 31 de diciembre de 2027 en vez de seguir con el valor al 1 de enero de 2027?`,
+d:p=>[['P50 a julio de 2026',S(p.m)],['Movimiento anual',p.g+'%'],['Adelantar','1.5 años'],['Seguir','0.5 años']],
+ask:'Diferencia mensual en soles',ans:p=>p.m*((1+p.g/100)**1.5-(1+p.g/100)**.5),
+trap:p=>[[p.m*((1+p.g/100)**1.5-1),'Esa es la diferencia contra el dato original. Seguir también actualiza medio año.']],
+st:p=>{const k=1+p.g/100;return[['Seguir, a medio año',`${S(p.m)} × ${k.toFixed(3)}^0.5 = <b>${S(p.m*k**.5)}</b>`],['Igualar a medio camino, a un año',`${S(p.m)} × ${k.toFixed(3)} = <b>${S(p.m*k)}</b>`],['Adelantar, a año y medio',`${S(p.m)} × ${k.toFixed(3)}^1.5 = <b>${S(p.m*k**1.5)}</b>`],['Diferencia',`${S(p.m*k**1.5)} − ${S(p.m*k**.5)} = <b>${S(p.m*(k**1.5-k**.5))}</b>`]]},
+bar:p=>{const k=1+p.g/100;return[['Dato de la encuesta',p.m],['Seguir',p.m*k**.5],['A medio camino',p.m*k],['Adelantar',p.m*k**1.5]]},
+fin:p=>`Parece poco por persona, pero multiplícalo por todo el equipo y por 14 sueldos. ${p.g===4.5?'El 4.5% es la mediana de incremento proyectada para 2027 en una muestra de 75 empresas de Lima.':'El 6% es un supuesto para practicar.'}`}]}];
+
+const Q=(l,q,a,...o)=>({l,q,a,o});
+const QUIZ=[
+Q(1,'¿Qué describe mejor Total Rewards?',2,['Los beneficios que exige la ley','Esos son solo una parte de la recompensa.'],['El sueldo más el bono del año','Eso se acerca al TCC, no a la recompensa total.'],['Todo lo que la empresa entrega a cambio del trabajo, en dinero o no','Correcto. Incluye compensación, beneficios, bienestar, carrera y reconocimiento.'],['El presupuesto de planilla de la empresa','Ese es un costo. Total Rewards mira lo que recibe la persona.']),
+Q(1,'¿Cuál de estos es compensación indirecta?',0,['Un seguro de salud pagado por la empresa','Correcto. Llega como protección y no como dinero.'],['Una comisión por ventas','Llega en dinero según resultados: es directa y variable.'],['El sueldo mensual','Es la base de la compensación directa.'],['Un bono anual','Es dinero ligado a resultados: directa y variable.']),
+Q(1,'Una oferta tiene menor sueldo pero mejor bono y seguro. ¿Qué haces primero?',3,['La descartas, porque el sueldo manda','Ignoras el resto del paquete.'],['La aceptas, porque el total es mayor','Falta ver qué parte está garantizada.'],['Comparas solo los beneficios','Dejas fuera lo más grande: el fijo.'],['Comparas el año completo y separas lo seguro de lo probable','Correcto. Así ves cuánto depende de resultados.']),
+Q(1,'¿Por qué un beneficio puede costar mucho y valer poco?',1,['Porque los proveedores cobran de más','Puede pasar, pero no explica la diferencia de valor.'],['Porque su valor depende de si la persona lo usa o lo necesita','Correcto. Por eso existen los beneficios flexibles.'],['Porque no aparece en la contabilidad','Sí aparece como gasto.'],['Porque la ley fija su valor','La ley fija algunos beneficios, no cuánto los aprecia la gente.']),
+Q(1,'¿Qué elemento de Total Rewards es una ruta de ascenso clara?',2,['Compensación','Un ascenso puede subir el sueldo, pero la ruta en sí no es pago.'],['Beneficios','No es protección ni servicio.'],['Carrera','Correcto. Desarrollo y crecimiento son parte de la recompensa.'],['Bienestar','Bienestar apunta a salud física, mental y financiera.']),
+Q(2,'¿Qué suma el TCC?',1,['Fijo anual y largo plazo','Salta el bono anual, que es parte central del TCC.'],['Fijo anual e incentivos de corto plazo','Correcto. Es todo el efectivo del año.'],['Sueldo mensual y beneficios','Los beneficios no son efectivo directo.'],['Todo el costo para la empresa','El costo incluye EsSalud, CTS y más.']),
+Q(2,'Un gerente recibe S/ 90,000 de largo plazo que se gana en 3 años. ¿Cuánto entra al TDC de un año?',0,['S/ 30,000','Correcto. Se reparte entre los años en que se gana.'],['S/ 90,000','Eso infla un año con el valor de tres.'],['Nada, hasta que lo cobre','El TDC a meta reconoce la parte anual aunque se cobre después.'],['S/ 270,000','Multiplicaste en lugar de dividir.']),
+Q(2,'La encuesta reporta TCC meta. ¿Qué dato interno usas?',3,['El TCC que cobró el año pasado','Es un dato real. Mezclas dos capas distintas.'],['El sueldo mensual por 12','Ni siquiera es el fijo anual completo.'],['El TDC','Incluye largo plazo y quedaría más alto.'],['El TCC si cumple 100% de su bono','Correcto. Meta contra meta.']),
+Q(2,'¿Cuándo TCC y TDC son iguales?',2,['Cuando no se pagó el bono','Eso cambia el TCC real, no iguala ambas capas.'],['Cuando el puesto es gerencial','Suele ser al revés: ahí hay más largo plazo.'],['Cuando el puesto no tiene largo plazo','Correcto. No hay nada que sumar al TCC.'],['Cuando la empresa es peruana','La nacionalidad no define las capas.']),
+Q(2,'¿Por qué hay que leer el glosario de cada encuesta?',1,['Porque está en inglés','El idioma no es el problema de fondo.'],['Porque cada una puede incluir conceptos distintos en el fijo','Correcto. Por ejemplo, gratificaciones o asignaciones.'],['Porque la ley lo exige','No hay una obligación legal de ese tipo.'],['Porque los percentiles cambian de significado','Un percentil significa lo mismo siempre.']),
+Q(3,'¿Qué significa una mezcla 80/20?',0,['80% del ingreso meta es fijo y 20% variable','Correcto. El fijo va primero y se mide sobre el total.'],['El bono es 80% del fijo','Está invertido y sobre otra base.'],['El 80% de la gente cobra bono','La mezcla describe un ingreso, no a un grupo.'],['El bono es 20% del fijo','Sería 25% del fijo: 20 entre 80.']),
+Q(3,'¿En qué puesto tiene más sentido una mezcla con mucho variable?',3,['Contador','Su resultado es exactitud, no volumen.'],['Supervisor de seguridad','Premiar cifras puede llevar a ocultar incidentes.'],['Asistente administrativo','Controla poco el resultado final.'],['Vendedor con cartera propia','Correcto. Influye en el resultado y se puede medir.']),
+Q(3,'Si sube el variable y la meta total queda igual, ¿quién asume más riesgo?',2,['La empresa','Para la empresa baja el costo fijo.'],['Nadie, porque el total es igual','Igual en la meta, pero no en un mal año.'],['La persona','Correcto. Una parte mayor de su ingreso depende de resultados.'],['El cliente','No participa en la mezcla de pago.']),
+Q(3,'Con mezcla 60/40 y cumplimiento de 75%, pago proporcional, ¿cuánto cae el ingreso?',1,['25%','Esa es la caída de la meta.'],['10%','Correcto: 40% variable por 25% que faltó.'],['15%','Usaste 60%, que es la parte fija.'],['40%','Esa es toda la parte variable.']),
+Q(3,'¿Qué debes revisar antes de pasar sueldo fijo a variable?',0,['Que la norma laboral lo permita y que haya acuerdo','Correcto. Reducir la remuneración tiene límites legales.'],['Solo que el total sea igual','El total igual no elimina el problema legal ni el riesgo.'],['Que el sistema de planilla tenga un código libre','Es un detalle operativo posterior.'],['Nada, es decisión de la empresa','La empresa no puede decidirlo sola en cualquier caso.']),
+Q(4,'¿Qué es equidad interna?',1,['Pagar lo mismo a todos','Eso es igualdad, no equidad.'],['Pagar parecido por puestos de valor parecido','Correcto. Y poder explicar las diferencias.'],['Pagar lo mismo que la competencia','Eso es competitividad externa.'],['Dar el mismo aumento cada año','Un aumento igual puede mantener una inequidad.']),
+Q(4,'Un market ratio de 74% significa que la persona…',2,['gana 74% más que el mercado','Sería un ratio de 174%.'],['está en el percentil 74','Ratio y percentil son medidas distintas.'],['gana 74% de lo que paga la mitad del mercado','Correcto. Está 26% por debajo del P50.'],['cumplió 74% de sus objetivos','El ratio no mide desempeño.']),
+Q(4,'¿Qué es compresión salarial?',3,['Reducir sueldos por crisis','Eso es una rebaja.'],['Tener bandas muy angostas','Puede influir, pero no la define.'],['Pagar los bonos en una sola cuota','Es una forma de pago.'],['Que alguien nuevo gane casi lo mismo que alguien con más experiencia','Correcto. Aparece cuando el mercado sube más rápido que los aumentos internos.']),
+Q(4,'¿Cuál puede ser una causa objetiva para pagar distinto en la misma categoría?',0,['Desempeño evaluado con criterios conocidos','Correcto. El reglamento de la Ley 30709 la menciona.'],['Que negoció mejor al entrar','Es frecuente, pero difícil de sostener como criterio objetivo.'],['Que es hombre o mujer','Es discriminación y está prohibido.'],['Que su jefe lo prefiere','No es objetivo ni verificable.']),
+Q(4,'Una contraoferta retiene a alguien con 30% más. ¿Cuál es el riesgo principal?',1,['Que suba su retención de impuestos','Es un efecto menor para la empresa.'],['Que quede muy por encima de sus pares sin una razón escrita','Correcto. Resuelves una salida y abres varios reclamos.'],['Que la encuesta salarial cambie','Un caso no mueve el mercado.'],['Que su bono sea ilegal','La contraoferta no vuelve ilegal el bono.']),
+Q(5,'¿Qué debe decir una filosofía de pago?',2,['El sueldo exacto de cada persona','Eso va en la planilla, no en la filosofía.'],['Que pagamos competitivamente','Es una frase que no guía ninguna decisión.'],['Mercado de comparación, posición objetivo, mezcla y qué se premia','Correcto. Con eso se puede decidir.'],['La fecha de pago de los bonos','Eso va en un procedimiento.']),
+Q(5,'Pagar al P75 significa…',0,['ubicarse donde solo 25% del mercado paga más','Correcto. El 75% paga eso o menos.'],['pagar 75% del promedio','El percentil no es un porcentaje del promedio.'],['pagar 75% más que el P50','La distancia depende de los datos.'],['que 75 empresas pagan igual','El percentil no cuenta empresas.']),
+Q(5,'¿Qué estrategia usa valores proyectados a fin de año desde enero?',3,['Seguir (lag)','Usa el valor de inicio de año y se va quedando atrás.'],['Igualar a medio camino (lead-lag)','Apunta a mitad de año.'],['Congelar','No actualiza nada.'],['Adelantar (lead)','Correcto. Cuesta más, pero no se queda atrás en el año.']),
+Q(5,'¿Cuándo conviene pagar más solo a algunos roles?',1,['Cuando su jefe lo solicita','No es un criterio defendible.'],['Cuando son escasos o frenan la operación y puedes explicarlo','Correcto. La razón debe estar escrita.'],['Cuando llevan más años','La antigüedad es una causa individual, no vuelve crítico al rol.'],['Nunca, porque rompe la equidad','Se puede diferenciar si el criterio es objetivo.']),
+Q(5,'La empresa declara P75, pero su presupuesto alcanza para P50. ¿Qué haces?',2,['Mantener el texto, porque motiva','Una promesa que no se cumple daña la confianza.'],['Quitar el tema de la política','Sin posición, no hay criterio para decidir.'],['Mostrar la brecha y proponer segmentar o cambiar la declaración','Correcto. La filosofía debe poder pagarse.'],['Cambiar de encuesta hasta que cuadre','Eso es manipular el dato.'])];
+
+const E=(q,a,w,...o)=>({q,a,w,o});
+const EXAMEN=[
+E('Pablo gana S/ 4,200 al mes y tiene bono meta de 5% del fijo anual. ¿Cuál es su TCC meta?',1,'4,200 × 14 = 58,800. Con 5% de bono: 61,740.','S/ 52,920','S/ 61,740','S/ 58,800','S/ 50,400'),
+E('El presupuesto es limitado y los empleados tienen necesidades muy distintas. ¿Qué beneficio rinde más?',3,'Si cada persona elige, el mismo costo genera más valor percibido.','El mismo seguro para todos','Un evento anual','Un uniforme nuevo','Un paquete flexible donde cada persona elige'),
+E('Nadia tiene market ratio de 88% y el mejor desempeño del equipo. Rosa tiene 118% y desempeño promedio. ¿A quién priorizas?',0,'Nadia está más abajo y rinde más. Rosa ya está por encima del mercado.','Nadia','Rosa','Las dos por igual','A ninguna'),
+E('Una encuesta muestra TDC de S/ 500,000. Tu gerente tiene TCC meta de S/ 450,000 y largo plazo de S/ 150,000 en 3 años. ¿Cómo está?',2,'Su TDC es 450,000 + 50,000 = 500,000. Está igual al mercado.','10% por debajo','20% por encima','Igual al mercado','No se puede saber'),
+E('Mezcla 70/30, cumplimiento de 120% y pago proporcional. ¿Cuánto sube el ingreso frente a la meta?',1,'30% variable × 20% adicional = 6%.','20%','6%','36%','30%'),
+E('¿Qué dato necesitas para decir que Luis está mal pagado frente al mercado?',3,'Sin un puesto equivalente y un percentil de referencia, no hay comparación válida.','El sueldo de su jefe','Su antigüedad','La inflación','El P50 de un puesto equivalente'),
+E('Una empresa usa P50 en general y P75 en roles críticos. ¿Cómo se llama esa decisión?',0,'Es posicionamiento segmentado: gasta más donde perder a alguien cuesta más.','Posicionamiento segmentado','Compresión salarial','Mezcla de pago','Compensación indirecta'),
+E('Dos personas de la misma categoría ganan distinto. ¿Qué te pide la norma peruana?',2,'El reglamento de la Ley 30709 acepta diferencias basadas en criterios objetivos.','Pagarles igual sin excepción','Nada, si ambas firmaron contrato','Poder sustentar la diferencia con criterios objetivos','Publicar los dos sueldos'),
+E('Un P50 de S/ 10,000 tiene un año de antigüedad y el mercado se mueve 5% al año. ¿Cuál es el dato actualizado?',1,'10,000 × 1.05 = 10,500.','S/ 10,000','S/ 10,500','S/ 15,000','S/ 9,500'),
+E('¿Cuál es el mejor resumen de este módulo?',3,'Primero se mira el paquete completo, luego las dos balanzas y al final se decide con una regla escrita.','Pagar siempre más que el mercado','Subir el variable para ahorrar','Comparar sueldos mensuales entre empresas','Mirar el paquete completo, pesar lo interno y lo externo, y decidir con una filosofía escrita')];
+
+const GLO=[['Total Rewards','Recompensa total','Todo lo que la empresa entrega a cambio del trabajo: compensación, beneficios, bienestar, carrera y reconocimiento.'],
+['Direct compensation','Compensación directa','Pagos en dinero: sueldo, bonos, comisiones y largo plazo.'],
+['Indirect compensation','Compensación indirecta','Lo que se recibe como protección o servicio: seguro, alimentación, capacitación.'],
+['Base salary','Sueldo base','Pago fijo mensual por ocupar el puesto.'],
+['Guaranteed annual pay','Fijo anual','Lo garantizado en el año. En este curso son 14 sueldos: 12 meses y 2 gratificaciones.'],
+['Variable pay','Compensación variable','Pago que depende de resultados individuales, de equipo o de empresa.'],
+['Short-term incentive (STI)','Incentivo de corto plazo','Premio por resultados de un año o menos, como el bono anual.'],
+['Long-term incentive (LTI)','Incentivo de largo plazo','Premio que se gana en más de un año y busca retener.'],
+['Vesting','Consolidación','Momento en que la persona adquiere el derecho a un incentivo de largo plazo.'],
+['Total Cash Compensation (TCC)','Efectivo total','Fijo anual más incentivos de corto plazo.'],
+['Total Direct Compensation (TDC)','Compensación directa total','TCC más incentivos de largo plazo anualizados.'],
+['Target pay','Pago meta','Lo que se recibiría con 100% de cumplimiento.'],
+['Actual pay','Pago real','Lo que efectivamente se pagó en el periodo.'],
+['Pay mix','Mezcla de pago','Reparto del ingreso meta entre fijo y variable, por ejemplo 70/30.'],
+['Internal equity','Equidad interna','Pagar parecido por puestos de valor parecido dentro de la empresa.'],
+['External competitiveness','Competitividad externa','Cómo se compara lo que pagas con lo que paga el mercado.'],
+['Market ratio','Ratio de mercado','Sueldo dividido entre el P50 del mercado.'],
+['Compa-ratio','Compa-ratio','Sueldo dividido entre el punto medio de la banda interna. Se estudia en el módulo 8.'],
+['Percentile','Percentil','Valor que deja por debajo a cierto porcentaje de los datos. Al P50 lo paga o lo supera la mitad del mercado.'],
+['Salary compression','Compresión salarial','Diferencia muy pequeña entre personas con experiencia o nivel distintos.'],
+['Compensation philosophy','Filosofía de pago','Acuerdo escrito sobre mercado, posición, mezcla y qué se premia.'],
+['Lead','Adelantar','Fijar sueldos con el valor proyectado a fin de año.'],
+['Lag','Seguir','Fijar sueldos con el valor de inicio de año.'],
+['Lead-lag','Igualar a medio camino','Fijar sueldos con el valor proyectado a mitad de año.'],
+['Aging','Actualización de datos','Llevar un dato de encuesta a otra fecha con el movimiento del mercado.'],
+['Flexible benefits','Beneficios flexibles','Presupuesto con el que cada persona elige sus beneficios.'],
+['Perceived value','Valor percibido','Cuánto vale un beneficio para quien lo recibe, aparte de lo que cuesta.'],
+['Counteroffer','Contraoferta','Mejora que se ofrece a alguien que ya tiene otra oferta.']];
+const RMV=1230,AF=123,UIT=5500,FC=14.18+7/6+1.08;
+const F_NR='https://lpderecho.pe/ingresos-no-remunerativos-trabajador/',F_GR='https://lpderecho.pe/gratificaciones-laborales-concepto-calculo',F_892='https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=39',F_VAC='https://lpderecho.pe/vacaciones-record-calculo-vacaciones-truncas-fraccionamiento/',F_UIT='https://elperuano.pe/noticia/285318-nueva-uit-2026-conoce-los-montos-que-afectan-sueldos-multas-y-beneficios-laborales',F_AFP='https://www.buk.pe/blog/comision-mixta-afp',F_HE='https://lpderecho.pe/horas-extras-derecho-laboral',F_RMV='https://salaris.pe/remuneracion-minima-vital/',F_Q5='https://contable.app/pe/uit',F_TUO='https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=37',F_UT='https://elperuano.pe/noticia/293600-trabajas-tiempo-parcial-tambien-te-corresponde-pago-de-utilidades';
+const quinta=s=>{let r=Math.max(0,s*14.18-7*UIT),t=0,a=0;for(const[h,k]of[[5,.08],[20,.14],[35,.17],[45,.2],[1e9,.3]]){t+=Math.max(0,Math.min(r,h*UIT)-a)*k;a=h*UIT}return t};
+LECCIONES.push(
+{m:2,t:'Qué suma para los beneficios y qué no',corto:'Conceptos computables',
+preg:'La empresa quiere dar S/ 300 más al mes. ¿Da lo mismo llamarlo sueldo, bono o movilidad?',
+figT:'Arma la boleta y mira qué entra a la base',
+con:['La <b>remuneración computable</b> es la base con la que se calculan gratificaciones, CTS y vacaciones. Entra lo que la persona recibe por su trabajo, de forma regular y con libre disposición: sueldo, asignación familiar, comisiones.',
+'La ley lista pagos que <b>no son remuneración</b>: utilidades, gratificaciones extraordinarias, condiciones de trabajo, movilidad ligada a la asistencia, canasta de Navidad y educación con sustento, entre otros.',
+'El nombre no decide. Si la movilidad se paga aunque la persona no vaya a trabajar, es remuneración, diga lo que diga la boleta.'],
+for:'Base computable = sueldo + asignación familiar + pagos regulares por el trabajo',
+err:['Cambiar el nombre de un pago para ahorrar beneficios. En una inspección vale la realidad, no la etiqueta.','Olvidar la asignación familiar en la base.','Tratar como extraordinario un bono que se paga todos los meses.'],
+no:['No decidas solo con esta lista si un pago es computable. Depende de cómo se otorga, por eso los casos dudosos van a revisión legal.','No uses la base de CTS para todo sin revisar: cada beneficio tiene sus reglas.'],
+min:'“Antes de crear un pago nuevo pregunto tres cosas: si es por el trabajo, si es regular y si la persona lo usa como quiere. Si las tres son sí, suma para gratificaciones, CTS y EsSalud. Y cuesta más de lo que dice la boleta.”',
+fu:[['TUO de la Ley de CTS, DS 001-97-TR, El Peruano',F_TUO],['LP, ingresos no remunerativos (arts. 19 y 20, Ley de CTS)',F_NR],['RMV S/ 1,230, DS 015-2026-TR',F_RMV]],
+casos:[
+{t:'La base computable de Ana',
+vars:[{n:'Ana',s:4600,h:1,v:250},{n:'Pablo',s:4200,h:0,v:200},{n:'Sofía',s:2200,h:1,v:180}],
+q:p=>`${p.n} gana ${S(p.s)} y ${p.h?'recibe':'no recibe'} asignación familiar. También cobra ${S(p.v)} de movilidad: se paga solo por día asistido y cubre su pasaje. ¿Cuál es su remuneración computable mensual?`,
+d:p=>[['Sueldo',S(p.s)],['Asignación familiar',p.h?S(AF):'No tiene'],['Movilidad',S(p.v)]],ask:'Base computable en soles',ans:p=>p.s+p.h*AF,
+trap:p=>[[p.s+p.h*AF+p.v,'Sumaste la movilidad. Está ligada a la asistencia y cubre el traslado, así que no entra.']],
+st:p=>[['Lo que entra',`Sueldo: ${S(p.s)}${p.h?`. Asignación familiar, 10% de la RMV: ${S(RMV)} × 10% = ${S(AF)}`:''}`],['Lo que queda fuera',`Movilidad: ${S(p.v)}, porque depende de la asistencia y es razonable`],['Base',p.h?`${S(p.s)} + ${S(AF)} = <b>${S(p.s+AF)}</b>`:`<b>${S(p.s)}</b>`]],
+bar:p=>[['Lo que recibe',p.s+p.h*AF+p.v],['Base computable',p.s+p.h*AF]],
+fin:p=>'La persona recibe más de lo que suma para beneficios. Por eso boleta y base nunca son el mismo número.'},
+{t:'La movilidad mal diseñada',
+vars:[{v:300,n:20},{v:250,n:45},{v:400,n:12}],
+q:p=>`La empresa paga ${S(p.v)} de “movilidad” fija a ${p.n} personas, aunque estén de vacaciones. Una revisión concluye que es remuneración. ¿Cuánto costo anual no se había presupuestado por gratificaciones, bonificación extraordinaria, CTS y EsSalud?`,
+d:p=>[['Pago mensual',S(p.v)],['Personas',p.n]],ask:'Costo anual oculto en soles',ans:p=>p.v*p.n*(2.18+7/6+1.08),
+trap:p=>[[p.v*p.n*2,'Contaste solo las gratificaciones.'],[p.v*p.n*FC,'Incluiste los 12 pagos mensuales, que ya estaban presupuestados.']],
+st:p=>[['Gratificaciones con 9%',`${S(p.v)} × 2 × 1.09 = <b>S/ ${(p.v*2.18).toFixed(2)}</b>`],['CTS',`${S(p.v)} × 7/6 = <b>S/ ${(p.v*7/6).toFixed(2)}</b>`],['EsSalud',`${S(p.v)} × 12 × 9% = <b>S/ ${(p.v*1.08).toFixed(2)}</b>`],['Por persona',`<b>S/ ${(p.v*(2.18+7/6+1.08)).toFixed(2)}</b>`],['Por todo el grupo',`× ${p.n} = <b>${S(p.v*p.n*(2.18+7/6+1.08))}</b>`]],
+bar:p=>[['Ya presupuestado',p.v*12*p.n],['Costo oculto',p.v*p.n*(2.18+7/6+1.08)]],
+fin:p=>'El costo oculto es 37% de lo presupuestado, y puede venir con intereses y multa. Diseñar bien un concepto cuesta menos que corregirlo.'},
+{t:'El bono que a veces llega',
+vars:[{s:3700,b:[600,0,500,700,0,400]},{s:4400,b:[800,0,0,900,0,0]},{s:4200,b:[300,300,0,450,300,350]}],
+q:p=>`Un analista gana ${S(p.s)} fijos y un bono mensual de productividad que cambia. En el semestre recibió ${p.b.map(N).join(', ')} soles. Un pago variable se considera regular si se recibió al menos 3 de 6 meses, y se suma su promedio de seis meses. ¿Cuál es su base computable?`,
+d:p=>[['Sueldo',S(p.s)],['Meses con bono',p.b.filter(x=>x).length+' de 6']],ask:'Base computable en soles',ans:p=>p.s+(p.b.filter(x=>x).length>2?p.b.reduce((a,x)=>a+x,0)/6:0),
+trap:p=>{const t=p.b.reduce((a,x)=>a+x,0),n=p.b.filter(x=>x).length;return[[p.s+t/n,'Dividiste entre los meses con bono. Se divide entre seis.'],...(n<3?[[p.s+t/6,'Solo lo recibió 2 meses. No cumple la regularidad.']]:[])]},
+st:p=>{const t=p.b.reduce((a,x)=>a+x,0),n=p.b.filter(x=>x).length;return[['¿Es regular?',`Lo recibió ${n} de 6 meses: <b>${n>2?'sí cumple':'no cumple'}</b>`],['Promedio',n>2?`${S(t)} ÷ 6 = <b>S/ ${(t/6).toFixed(2)}</b>`:'No se suma'],['Base',`<b>${S(p.s+(n>2?t/6:0))}</b>`]]},
+bar:p=>[['Solo sueldo',p.s],['Base computable',p.s+(p.b.filter(x=>x).length>2?p.b.reduce((a,x)=>a+x,0)/6:0)]],
+fin:p=>'Esta regla es para pagos complementarios. Si la comisión es el ingreso principal, se promedia lo percibido en el semestre sin ese filtro de tres meses.'}]},
+
+{m:2,t:'Gratificaciones de julio y diciembre',corto:'Gratificaciones',
+preg:'Luis entró el 1 de setiembre. ¿Cuánto le toca en diciembre?',
+figT:'Mueve los meses trabajados y mira la gratificación',
+con:['Son dos al año: <b>julio</b> premia de enero a junio y <b>diciembre</b> de julio a diciembre. Se pagan a más tardar el 15 de cada mes.',
+'Quien trabajó el semestre completo recibe una remuneración. Si trabajó menos, recibe <b>un sexto por cada mes calendario completo</b>.',
+'No pagan AFP, ONP ni EsSalud. Ese 9% que la empresa no aporta se entrega a la persona como <b>bonificación extraordinaria</b>. Con EPS es 6.75%.'],
+for:'Gratificación = base × meses completos ÷ 6\nTotal = gratificación × 1.09 (o 1.0675 con EPS)',
+err:['Contar un mes incompleto. Entrar el 2 de setiembre ya no da setiembre.','Olvidar la bonificación extraordinaria en el presupuesto.','Dividir entre 12 en vez de 6.'],
+no:['No apliques esta regla a micro y pequeñas empresas sin revisar su régimen: ahí cambia.','No la uses para quien tiene Remuneración Integral Anual que ya incluye gratificaciones.'],
+min:'“Cada semestre completo da un sueldo extra, más 9%. Si alguien entra a mitad de semestre, cuento solo los meses completos y divido entre seis.”',
+fu:[['El Peruano, gratificación y bonificación, 26/11/2026',F_EL],['LP, gratificaciones (Ley 27735 y DS 005-2002-TR)',F_GR]],
+casos:[
+{t:'Semestre completo',
+vars:[{n:'Ana',b:4723,k:9},{n:'Carla',b:12000,k:6.75},{n:'Sofía',b:2323,k:9}],
+q:p=>`${p.n} trabajó todo el semestre. Su base computable es ${S(p.b)} y está en ${p.k===9?'EsSalud':'una EPS'}. ¿Cuánto recibe en total?`,
+d:p=>[['Base',S(p.b)],['Bonificación',p.k+'%']],ask:'Total a recibir en soles',ans:p=>p.b*(1+p.k/100),
+trap:p=>[[p.b,'Falta la bonificación extraordinaria.']],
+st:p=>[['Gratificación',`Semestre completo: <b>${S(p.b)}</b>`],['Bonificación extraordinaria',`${S(p.b)} × ${p.k}% = <b>S/ ${(p.b*p.k/100).toFixed(2)}</b>`],['Total',`<b>${S(p.b*(1+p.k/100))}</b>`]],
+bar:p=>[['Gratificación',p.b],['Total con bonificación',p.b*(1+p.k/100)]],
+fin:p=>'La bonificación no es un regalo: es el aporte a EsSalud que la empresa no hace sobre la gratificación.'},
+{t:'Luis entró en setiembre',
+vars:[{n:'Luis',f:'1 de setiembre',b:3700,m:4},{n:'Nadia',f:'15 de agosto',b:4400,m:4},{n:'Pablo',f:'1 de octubre',b:4200,m:3}],
+q:p=>`${p.n} ingresó el ${p.f}. Su base es ${S(p.b)} y está en EsSalud. ¿Cuánto recibe en diciembre, con bonificación?`,
+d:p=>[['Ingreso',p.f],['Base',S(p.b)]],ask:'Total a recibir en soles',ans:p=>p.b*p.m/6*1.09,
+trap:p=>[[p.b*p.m/6,'Falta la bonificación de 9%.'],[p.b*p.m/12*1.09,'Dividiste entre 12. El periodo es de 6 meses.'],[p.b*(p.m+1)/6*1.09,'Contaste un mes incompleto.']],
+st:p=>[['Meses completos',`Desde el ${p.f} hasta diciembre: <b>${p.m}</b>`],['Gratificación',`${S(p.b)} × ${p.m} ÷ 6 = <b>S/ ${(p.b*p.m/6).toFixed(2)}</b>`],['Con 9%',`× 1.09 = <b>${S(p.b*p.m/6*1.09)}</b>`]],
+bar:p=>[['Semestre completo',p.b*1.09],['Lo que le toca',p.b*p.m/6*1.09]],
+fin:p=>p.f.startsWith('15')?'Agosto no cuenta porque no lo trabajó completo. Dos semanas antes habría ganado un sexto más.':'Entrar el primer día del mes hace que ese mes cuente. Un día después, ya no.'},
+{t:'El semestre con faltas',
+vars:[{b:4600,f:4,n:1},{b:3700,f:6,n:1},{b:2200,f:3,n:15}],
+q:p=>`${p.n>1?`${p.n} personas con base de ${S(p.b)} trabajaron los seis meses, pero cada una tuvo ${p.f} faltas injustificadas`:`Una persona con base de ${S(p.b)} trabajó los seis meses, pero tuvo ${p.f} faltas injustificadas`}. Cada falta descuenta un treintavo del sexto de ese mes. ¿Cuánto se paga en total, con 9%?`,
+d:p=>[['Base',S(p.b)],['Faltas',p.f],['Personas',p.n]],ask:'Total a pagar en soles',ans:p=>p.b*(1-p.f/180)*1.09*p.n,
+trap:p=>[[p.b*(1-p.f/30)*1.09*p.n,'Descontaste días de sueldo. Aquí el descuento es sobre el sexto.'],[p.b*1.09*p.n,'Eso es sin faltas.']],
+st:p=>[['Un sexto',`${S(p.b)} ÷ 6 = <b>S/ ${(p.b/6).toFixed(2)}</b>`],['Cada falta',`S/ ${(p.b/6).toFixed(2)} ÷ 30 = <b>S/ ${(p.b/180).toFixed(2)}</b>`],['Descuento',`${p.f} faltas: <b>S/ ${(p.b*p.f/180).toFixed(2)}</b>`],['Gratificación',`${S(p.b)} − descuento = <b>S/ ${(p.b*(1-p.f/180)).toFixed(2)}</b>`],['Total',`× 1.09${p.n>1?' × '+p.n:''} = <b>${S(p.b*(1-p.f/180)*1.09*p.n)}</b>`]],
+bar:p=>[['Sin faltas',p.b*1.09*p.n],['Con faltas',p.b*(1-p.f/180)*1.09*p.n]],
+fin:p=>'El efecto es pequeño por persona. Importa más que el sistema separe faltas justificadas de injustificadas, porque ahí nacen los reclamos.'}]},
+
+{m:2,t:'CTS: el ahorro para cuando termine el trabajo',corto:'CTS',
+preg:'Darás un aumento en octubre. ¿Cuánto cambia la CTS si esperas hasta noviembre?',
+figT:'Mueve sueldo y meses, y mira el depósito',
+con:['La <b>CTS</b> (Compensación por Tiempo de Servicios) protege a la persona cuando termina su trabajo. Se deposita dos veces al año, en <b>mayo</b> y <b>noviembre</b>, dentro de los primeros 15 días.',
+'La base no es solo el sueldo. Se agrega <b>un sexto de la gratificación</b> recibida en el semestre.',
+'Cada mes completo vale un doceavo de la base, y cada día suelto, un treintavo de ese doceavo. El sueldo que cuenta es el de abril u octubre, al cierre del semestre.'],
+for:'Base CTS = remuneración + gratificación ÷ 6\nDepósito = base ÷ 12 × meses + base ÷ 360 × días',
+err:['Usar el sueldo de cada mes. Se usa el vigente al cierre del semestre.','Sumar un sexto de gratificación a quien todavía no la recibió.','Presupuestar un sueldo al año: en realidad es 1.17.'],
+no:['No la apliques a quien tiene Remuneración Integral Anual con CTS incluida.','No la uses para practicantes ni para regímenes especiales sin revisar la norma.'],
+min:'“La CTS cuesta casi 1.2 sueldos al año. Como se calcula con el sueldo del último mes del semestre, un aumento en octubre encarece los seis meses completos.”',
+fu:[['El Peruano, cálculo de CTS de noviembre de 2026',F_CTS]],
+casos:[
+{t:'Depósito de semestre completo',
+vars:[{s:5000},{s:4600},{s:12000}],
+q:p=>`Una persona trabajó de mayo a octubre. Su remuneración es ${S(p.s)} y en julio recibió una gratificación de ${S(p.s)}. ¿Cuánto se deposita en noviembre?`,
+d:p=>[['Remuneración',S(p.s)],['Gratificación',S(p.s)],['Tiempo','6 meses']],ask:'Depósito en soles',ans:p=>p.s*7/12,
+trap:p=>[[p.s/2,'Te faltó sumar un sexto de la gratificación a la base.'],[p.s*7/6,'Ese es el total del año: dos depósitos.']],
+st:p=>[['Un sexto de la gratificación',`${S(p.s)} ÷ 6 = <b>S/ ${(p.s/6).toFixed(2)}</b>`],['Base',`<b>S/ ${(p.s*7/6).toFixed(2)}</b>`],['Seis meses',`÷ 12 × 6 = <b>${S(p.s*7/12)}</b>`]],
+bar:p=>[['Remuneración mensual',p.s],['Base CTS',p.s*7/6],['Depósito',p.s*7/12]],
+fin:p=>'Atajo: cada depósito es 0.583 sueldos. Dos al año son 1.167.'},
+{t:'Ingreso a mitad de semestre',
+vars:[{f:'16 de julio',s:3700,m:3,d:15},{f:'21 de agosto',s:4400,m:2,d:10},{f:'1 de agosto',s:6000,m:3,d:0}],
+q:p=>`Alguien ingresó el ${p.f} con ${S(p.s)} al mes. No recibió gratificación en julio. Al 31 de octubre acumuló ${p.m} meses${p.d?` y ${p.d} días`:''}. ¿Cuánto se deposita en noviembre?`,
+d:p=>[['Remuneración',S(p.s)],['Tiempo',p.m+' meses'+(p.d?` y ${p.d} días`:'')]],ask:'Depósito en soles',ans:p=>p.s/12*p.m+p.s/360*p.d,
+trap:p=>[[(p.s/12*p.m+p.s/360*p.d)*7/6,'Sumaste un sexto de gratificación, pero no recibió ninguna.'],...(p.d?[[p.s/12*p.m,'Faltan los días sueltos.']]:[])],
+st:p=>[['Base',`Sin gratificación recibida: <b>${S(p.s)}</b>`],['Meses',`${S(p.s)} ÷ 12 × ${p.m} = <b>S/ ${(p.s/12*p.m).toFixed(2)}</b>`],['Días',`${S(p.s)} ÷ 360 × ${p.d} = <b>S/ ${(p.s/360*p.d).toFixed(2)}</b>`],['Depósito',`<b>${S(p.s/12*p.m+p.s/360*p.d)}</b>`]],
+bar:p=>[['Semestre completo',p.s*7/12],['Lo que le toca',p.s/12*p.m+p.s/360*p.d]],
+fin:p=>'En el siguiente semestre la base ya incluirá un sexto de la gratificación que reciba en diciembre.'},
+{t:'¿Aumento en octubre o en noviembre?',
+vars:[{a:4600,b:5200,n:25},{a:7500,b:8100,n:40},{a:3700,b:4300,n:60}],
+q:p=>`Subirás el sueldo de ${p.n} personas de ${S(p.a)} a ${S(p.b)}. La gratificación de julio ya se pagó con el sueldo anterior. ¿Cuánto más cuesta el depósito de noviembre si el aumento rige en octubre y no en noviembre?`,
+d:p=>[['Aumento',S(p.b-p.a)+' al mes'],['Personas',p.n]],ask:'Costo adicional de CTS en soles',ans:p=>(p.b-p.a)/2*p.n,
+trap:p=>[[(p.b-p.a)/12*p.n,'Contaste un solo mes. El sueldo de octubre se aplica a los seis.'],[(p.b-p.a)*7/12*p.n,'La gratificación de julio no cambió: ya se pagó con el sueldo anterior.']],
+st:p=>[['Base con sueldo anterior',`${S(p.a)} + ${S(p.a)} ÷ 6 = <b>S/ ${(p.a*7/6).toFixed(2)}</b>`],['Base con aumento en octubre',`${S(p.b)} + ${S(p.a)} ÷ 6 = <b>S/ ${(p.b+p.a/6).toFixed(2)}</b>`],['Diferencia por persona',`${S(p.b-p.a)} ÷ 12 × 6 = <b>${S((p.b-p.a)/2)}</b>`],['Total',`× ${p.n} = <b>${S((p.b-p.a)/2*p.n)}</b>`]],
+bar:p=>[['Un mes de aumento',(p.b-p.a)*p.n],['CTS adicional',(p.b-p.a)/2*p.n]],
+fin:p=>'Mover la fecha un mes ahorra medio aumento por persona, además del sueldo de octubre. Pero también es dinero que la persona deja de recibir. Decide con el costo completo a la vista y comunícalo con honestidad.'}]},
+
+{m:2,t:'Del costo de la empresa al neto de la persona',corto:'Del bruto al neto',
+preg:'Sofía dice: “Me ofrecieron 2,200 y me depositaron 1,914”. ¿Quién se quedó con la diferencia?',
+figT:'Un mismo sueldo, tres números distintos',
+con:['Hay tres números: lo que <b>cuesta</b> a la empresa, el <b>bruto</b> que dice el contrato y el <b>neto</b> que llega al banco.',
+'<b>EsSalud</b>, 9%, lo paga la empresa encima del bruto. No se descuenta a la persona. La pensión sí: <b>ONP</b> descuenta 13%. <b>AFP</b> descuenta 10% para el fondo, 1.37% de seguro y, en comisión por flujo, entre 1.47% y 1.69%.',
+'El <b>impuesto de quinta categoría</b> empieza cuando el ingreso anual supera 7 UIT, S/ 38,500 en 2026. Se paga por tramos: 8% hasta 5 UIT, 14% hasta 20, 17% hasta 35, 20% hasta 45 y 30% sobre eso.'],
+for:'Costo del mes = bruto × 1.09\nNeto = bruto − pensión − quinta',
+err:['Decir que EsSalud se le descuenta al trabajador.','Aplicar 14% a todo el ingreso. Cada tramo paga su propia tasa.','Ofrecer un neto sin saber si la persona está en AFP u ONP.'],
+no:['No prometas un neto exacto en una oferta: depende de la pensión, otros ingresos y deducciones.','No uses las tasas de este año para el próximo. La UIT cambia en enero y el tope del seguro de AFP, cada trimestre.'],
+min:'“Tu sueldo bruto es lo que acordamos. De ahí sale tu pensión y, si pasas cierto monto al año, el impuesto. EsSalud no sale de tu bolsillo: la empresa lo paga aparte.”',
+fu:[['El Peruano, UIT 2026 (DS 301-2025-EF)',F_UIT],['Escala de rentas de trabajo, art. 53 de la Ley del IR',F_Q5],['Tasas de AFP, octubre de 2026, con datos de la SBS',F_AFP]],
+casos:[
+{t:'El neto de Sofía',
+vars:[{n:'Sofía',s:2200},{n:'Un asistente',s:1900},{n:'Una auxiliar',s:2600}],
+q:p=>`${p.n} gana ${S(p.s)} brutos, aporta a la ONP y no paga impuesto de quinta. ¿Cuánto recibe al mes?`,
+d:p=>[['Bruto',S(p.s)],['ONP','13%'],['EsSalud','9%, lo paga la empresa']],ask:'Neto mensual en soles',ans:p=>p.s*.87,
+trap:p=>[[p.s*.78,'Descontaste EsSalud. Ese aporte lo paga la empresa.']],
+st:p=>[['ONP',`${S(p.s)} × 13% = <b>${S(p.s*.13)}</b>`],['Neto',`${S(p.s)} − ${S(p.s*.13)} = <b>${S(p.s*.87)}</b>`],['Costo para la empresa este mes',`${S(p.s)} × 1.09 = <b>${S(p.s*1.09)}</b>`]],
+bar:p=>[['Costo de la empresa',p.s*1.09],['Bruto',p.s],['Neto',p.s*.87]],
+fin:p=>`Entre lo que paga la empresa y lo que recibe la persona hay ${S(p.s*.22)}. No se pierde: financia su pensión y su salud.`},
+{t:'Pablo está en una AFP',
+vars:[{n:'Pablo',s:4200,c:1.55,a:'Integra'},{n:'Ana',s:4600,c:1.47,a:'Habitat'},{n:'Carla',s:12000,c:1.6,a:'Prima'}],
+q:p=>`${p.n} gana ${S(p.s)} brutos. Está en ${p.a} con comisión por flujo de ${p.c}%. El aporte es 10% y el seguro 1.37%. ¿Cuánto se le descuenta por pensión?`,
+d:p=>[['Bruto',S(p.s)],['Aporte','10%'],['Seguro','1.37%'],['Comisión',p.c+'%']],ask:'Descuento mensual en soles',ans:p=>p.s*(11.37+p.c)/100,
+trap:p=>[[p.s*.1,'Falta el seguro y la comisión.'],[p.s*.13,'Eso es ONP.']],
+st:p=>[['Tasa total',`10% + 1.37% + ${p.c}% = <b>${(11.37+p.c).toFixed(2)}%</b>`],['Descuento',`${S(p.s)} × ${(11.37+p.c).toFixed(2)}% = <b>S/ ${(p.s*(11.37+p.c)/100).toFixed(2)}</b>`],['Comparado con ONP',`${S(p.s)} × 13% = ${S(p.s*.13)}`]],
+bar:p=>[['Aporte al fondo',p.s*.1],['Seguro',p.s*.0137],['Comisión',p.s*p.c/100]],
+fin:p=>'El descuento se parece al de la ONP, pero la lógica es otra: en la AFP el aporte va a una cuenta propia. Las tasas son de octubre de 2026. El seguro tiene un tope de S/ 12,732.70 de remuneración hasta diciembre de 2026.'},
+{t:'El impuesto de quinta, por tramos',
+vars:[{s:5000},{s:8000},{s:12000}],
+q:p=>`Alguien gana ${S(p.s)} al mes todo el año, con dos gratificaciones y su bonificación de 9%. No tiene otros ingresos ni deducciones. ¿Cuánto paga de impuesto a la renta en el año, con la UIT de ${S(UIT)}?`,
+d:p=>[['Sueldo',S(p.s)],['Sueldos al año','14.18'],['Deducción','7 UIT']],ask:'Impuesto anual en soles',ans:p=>quinta(p.s),
+trap:p=>{const r=p.s*14.18-38500;return[[r*(r>110000?.17:.14),'Aplicaste una sola tasa a todo. Cada tramo paga la suya.'],[(p.s*14.18)*.08,'Faltó restar las 7 UIT.']]},
+st:p=>{const r=p.s*14.18-38500;return[['Ingreso anual',`${S(p.s)} × 14.18 = <b>${S(p.s*14.18)}</b>`],['Menos 7 UIT',`− ${S(38500)} = <b>${S(r)}</b>`],['Primer tramo',`Hasta ${S(27500)} × 8% = <b>${S(Math.min(r,27500)*.08)}</b>`],['Segundo tramo',`${S(Math.min(r,110000)-27500)} × 14% = <b>${S((Math.min(r,110000)-27500)*.14)}</b>`],...(r>110000?[['Tercer tramo',`${S(r-110000)} × 17% = <b>${S((r-110000)*.17)}</b>`]]:[]),['Impuesto del año',`<b>${S(quinta(p.s))}</b>, cerca de ${S(quinta(p.s)/12)} al mes`]]},
+bar:p=>[['Ingreso anual',p.s*14.18],['Parte que paga impuesto',p.s*14.18-38500],['Impuesto',quinta(p.s)]],
+fin:p=>`La tasa efectiva es ${P(quinta(p.s)/(p.s*14.18))} del ingreso, mucho menor que la del último tramo. Nadie gana menos por “saltar” de tramo.`}]},
+
+{m:2,t:'Horas extras y vacaciones',corto:'Horas extras y vacaciones',
+preg:'¿Sale más barato pagar horas extras o contratar a alguien más?',
+figT:'Suma horas extras y mira el costo del mes',
+con:['El <b>valor hora</b> sale de dividir la remuneración entre 30 días y entre 8 horas. Las dos primeras horas extras del día llevan 25% más. Desde la tercera, 35%.',
+'Son voluntarias, salvo emergencias. La regla se aplica <b>por día</b>, no por mes: tres horas en un día cuestan más que una hora en tres días.',
+'Cada año completo da <b>30 días de vacaciones</b>, si se cumple el récord: 260 días trabajados con jornada de seis días, o 210 con jornada de cinco. Quien no descansa dentro del año siguiente puede tener derecho a una <b>indemnización</b>: es la llamada triple vacacional.'],
+for:'Valor hora = remuneración ÷ 240\nHora extra = valor hora × 1.25 (dos primeras) o × 1.35 (siguientes)',
+err:['Sumar las horas del mes y aplicar 25% a las dos primeras.','Dejar vacaciones acumuladas “porque hay mucho trabajo”. La deuda crece con cada aumento.','Olvidar que las horas extras frecuentes pueden entrar a la base de beneficios.'],
+no:['No uses este cálculo para descansos semanales o feriados: tienen otra sobretasa.','No lo apliques sin revisar a personal de dirección o no sujeto a horario.'],
+min:'“Pagar unas horas extras en un pico es razonable. Pagarlas todos los meses es una vacante escondida. Y las vacaciones que no se toman son una deuda que crece con cada aumento.”',
+fu:[['LP, horas extras (DS 007-2002-TR)',F_HE],['LP, vacaciones (D. Leg. 713 y 1405)',F_VAC]],
+casos:[
+{t:'Dos horas extras',
+vars:[{s:3600},{s:4800},{s:2400}],
+q:p=>`Alguien con remuneración de ${S(p.s)} se queda dos horas más un martes. ¿Cuánto se le paga por esas dos horas?`,
+d:p=>[['Remuneración',S(p.s)],['Horas extras','2 en un día']],ask:'Pago en soles',ans:p=>p.s/240*2.5,
+trap:p=>[[p.s/240*2,'Faltó la sobretasa de 25%.'],[p.s/240*.5,'Eso es solo la sobretasa.']],
+st:p=>[['Valor hora',`${S(p.s)} ÷ 240 = <b>S/ ${(p.s/240).toFixed(2)}</b>`],['Hora con 25%',`× 1.25 = <b>S/ ${(p.s/240*1.25).toFixed(2)}</b>`],['Dos horas',`<b>${S(p.s/240*2.5)}</b>, exactamente S/ ${(p.s/240*2.5).toFixed(2)}`]],
+bar:p=>[['Dos horas normales',p.s/240*2],['Dos horas extras',p.s/240*2.5]],fin:p=>'240 es 30 días por 8 horas. Si la jornada diaria es distinta, cambia el divisor.'},
+{t:'Cierre de mes en Finanzas',
+vars:[{s:3600,h:3,d:4,n:1},{s:4800,h:4,d:5,n:3},{s:6000,h:3,d:6,n:2}],
+q:p=>`En el cierre, ${p.n>1?`${p.n} analistas hacen`:'un analista hace'} ${p.h} horas extras por día durante ${p.d} días. La remuneración es ${S(p.s)}. ¿Cuánto cuesta?`,
+d:p=>[['Remuneración',S(p.s)],['Horas por día',p.h],['Días',p.d],['Personas',p.n]],ask:'Costo en soles',ans:p=>p.s/240*(2.5+(p.h-2)*1.35)*p.d*p.n,
+trap:p=>[[p.s/240*p.h*1.25*p.d*p.n,'Usaste 25% para todas. Desde la tercera hora del día es 35%.'],[p.s/240*(2.5+(p.h*p.d-2)*1.35)*p.n,'Aplicaste la regla al total. Se aplica cada día.']],
+st:p=>[['Valor hora',`${S(p.s)} ÷ 240 = <b>S/ ${(p.s/240).toFixed(2)}</b>`],['Horas equivalentes por día',`2 × 1.25 + ${p.h-2} × 1.35 = <b>${(2.5+(p.h-2)*1.35).toFixed(2)}</b>`],['Costo por día',`<b>S/ ${(p.s/240*(2.5+(p.h-2)*1.35)).toFixed(2)}</b>`],['Total',`× ${p.d} días${p.n>1?` × ${p.n} personas`:''} = <b>${S(p.s/240*(2.5+(p.h-2)*1.35)*p.d*p.n)}</b>`]],
+bar:p=>[['A valor normal',p.s/240*p.h*p.d*p.n],['Con sobretasas',p.s/240*(2.5+(p.h-2)*1.35)*p.d*p.n]],fin:p=>'A esto se suma 9% de EsSalud. Si el cierre se repite cada mes, conviene revisar el proceso antes que el presupuesto de horas.'},
+{t:'La deuda de vacaciones',
+vars:[{n:6,s:4600,g:5},{n:10,s:7500,g:6},{n:4,s:12000,g:4}],
+q:p=>`${p.n} personas cumplieron su récord y no descansaron dentro del año siguiente. Ganaban ${S(p.s)}, y este año recibieron un aumento de ${p.g}%. El sueldo del mes trabajado ya se pagó. Si se paga con la remuneración actual, ¿cuánto falta pagar por el descanso no gozado y la indemnización?`,
+d:p=>[['Personas',p.n],['Remuneración anterior',S(p.s)],['Aumento',p.g+'%']],ask:'Deuda en soles',ans:p=>p.s*(1+p.g/100)*2*p.n,
+trap:p=>[[p.s*(1+p.g/100)*3*p.n,'Contaste tres. El mes trabajado ya se pagó.'],[p.s*2*p.n,'Usaste la remuneración anterior al aumento.']],
+st:p=>[['Remuneración actual',`${S(p.s)} × ${(1+p.g/100).toFixed(2)} = <b>${S(p.s*(1+p.g/100))}</b>`],['Descanso no gozado',`1 remuneración por persona`],['Indemnización',`1 remuneración por persona`],['Deuda total',`2 × ${S(p.s*(1+p.g/100))} × ${p.n} = <b>${S(p.s*(1+p.g/100)*2*p.n)}</b>`]],
+bar:p=>[['Si hubieran descansado',0],['Deuda por persona',p.s*(1+p.g/100)*2],['Deuda total',p.s*(1+p.g/100)*2*p.n]],fin:p=>'Un tablero de vacaciones por vencer evita este gasto. Hay excepciones, como gerentes que decidieron no descansar, y criterios judiciales recientes: confirma cada caso con el área legal.'}]},
+
+{m:2,t:'Utilidades: repartir una parte de la ganancia',corto:'Utilidades',
+preg:'Ana y Elena trabajan en la misma empresa y reciben utilidades muy distintas. ¿Por qué?',
+figT:'Reparte el fondo: mitad por días, mitad por sueldo',
+con:['Las empresas con más de 20 trabajadores y renta de tercera categoría reparten un porcentaje de su <b>renta anual antes de impuestos</b>: 10% en pesca, industria y telecomunicaciones, 8% en minería, comercio y restaurantes, y 5% en otras actividades.',
+'El fondo se divide en dos mitades. Una se reparte por <b>días trabajados</b> y la otra en proporción a las <b>remuneraciones</b> del año.',
+'Nadie puede recibir más de <b>18 remuneraciones mensuales</b>. Lo que sobra por ese tope es el remanente y va a fondos públicos, no a los demás trabajadores.'],
+for:'Utilidad = fondo ÷ 2 × (mis días ÷ días totales)\n        + fondo ÷ 2 × (mi remuneración ÷ remuneración total)',
+err:['Repartir todo en partes iguales.','Presupuestar utilidades como si fueran un sueldo fijo. Dependen de la renta.','Incluirlas en la base de CTS o gratificaciones. No son remuneración.'],
+no:['No uses el mismo porcentaje para todas las empresas de un grupo. Depende de la actividad de cada una.','No las cuentes como parte del TCC meta: no dependen de una meta individual.'],
+min:'“El fondo es un porcentaje de la ganancia antes de impuestos. La mitad premia haber estado y la otra mitad sigue al sueldo. Por eso dos personas con los mismos días reciben montos distintos.”',
+fu:[['D. Leg. 892 y reglamento, El Peruano',F_892],['El Peruano, porcentajes y empresas obligadas, 15/04/2026',F_UT]],
+casos:[
+{t:'El tamaño del fondo',
+vars:[{r:40,k:5,a:'construcción'},{r:25,k:8,a:'comercio'},{r:18,k:10,a:'industria'}],
+q:p=>`Una empresa de ${p.a} tuvo una renta antes de impuestos de ${S(p.r*1e6)}, sin pérdidas de años anteriores. Le corresponde ${p.k}%. ¿Cuánto reparte?`,
+d:p=>[['Renta',S(p.r*1e6)],['Porcentaje',p.k+'%']],ask:'Fondo en soles',ans:p=>p.r*1e4*p.k,trap:p=>[[p.r*1e4*p.k*.705,'Restaste impuestos. Se calcula antes de impuestos.']],
+st:p=>[['Porcentaje por actividad',`${p.a}: <b>${p.k}%</b>`],['Fondo',`${S(p.r*1e6)} × ${p.k}% = <b>${S(p.r*1e4*p.k)}</b>`],['Dos mitades',`${S(p.r*5e3*p.k)} por días y ${S(p.r*5e3*p.k)} por remuneraciones`]],
+bar:p=>[['Por días',p.r*5e3*p.k],['Por remuneraciones',p.r*5e3*p.k]],fin:p=>'Si hay pérdidas de años anteriores, primero se compensan. Una empresa puede ganar este año y aun así no repartir.'},
+{t:'Lo que recibe Ana',
+vars:[{n:'Ana',f:2e6,d:240,D:120000,w:64400,W:30e6},{n:'Elena',f:2e6,d:240,D:120000,w:336000,W:30e6},{n:'Sofía',f:1.2e6,d:180,D:60000,w:23100,W:14e6}],
+q:p=>`El fondo es ${S(p.f)}. ${p.n} trabajó ${p.d} días y sus remuneraciones del año fueron ${S(p.w)}. Entre todos suman ${N(p.D)} días y ${S(p.W)}. ¿Cuánto recibe?`,
+d:p=>[['Mitad del fondo',S(p.f/2)],['Días',`${p.d} de ${N(p.D)}`],['Remuneraciones',`${S(p.w)} de ${S(p.W)}`]],ask:'Utilidades en soles',ans:p=>p.f/2*(p.d/p.D+p.w/p.W),
+trap:p=>[[p.f*(p.d/p.D+p.w/p.W),'Usaste el fondo completo en ambas partes. Es la mitad en cada una.'],[p.f/2*p.d/p.D,'Falta la parte por remuneraciones.']],
+st:p=>[['Por días',`${S(p.f/2)} ÷ ${N(p.D)} × ${p.d} = <b>${S(p.f/2*p.d/p.D)}</b>`],['Por remuneraciones',`${S(p.f/2)} ÷ ${S(p.W)} × ${S(p.w)} = <b>${S(p.f/2*p.w/p.W)}</b>`],['Total',`<b>${S(p.f/2*(p.d/p.D+p.w/p.W))}</b>`]],
+bar:p=>[['Por días',p.f/2*p.d/p.D],['Por remuneraciones',p.f/2*p.w/p.W]],fin:p=>'La parte por días iguala. La parte por remuneraciones separa. Quien gana más recibe más, pero no en la misma proporción que su sueldo.'},
+{t:'Cuando se llega al tope',
+vars:[{f:3e6,d:250,D:10000,s:24000,w:336000,W:1.12e6},{f:4e6,d:240,D:9600,s:12000,w:168000,W:1.2e6},{f:2.4e6,d:250,D:12500,s:20000,w:280000,W:1.4e6}],
+q:p=>`Una empresa pequeña y muy rentable reparte ${S(p.f)}. Un gerente gana ${S(p.s)} al mes, trabajó ${p.d} de ${N(p.D)} días y recibió ${S(p.w)} de ${S(p.W)} en remuneraciones. ¿Cuánto recibe después del tope de 18 remuneraciones?`,
+d:p=>[['Mitad del fondo',S(p.f/2)],['Tope',`18 × ${S(p.s)}`]],ask:'Utilidades en soles',ans:p=>Math.min(p.s*18,p.f/2*(p.d/p.D+p.w/p.W)),
+trap:p=>{const c=p.f/2*(p.d/p.D+p.w/p.W);return c>p.s*18?[[c,'Ese es el cálculo sin tope. Compara con 18 remuneraciones.']]:[[p.s*18,'Ese es el tope, pero el cálculo queda por debajo.']]},
+st:p=>{const a=p.f/2*p.d/p.D,b=p.f/2*p.w/p.W,t=p.s*18;return[['Por días',`<b>${S(a)}</b>`],['Por remuneraciones',`<b>${S(b)}</b>`],['Cálculo sin tope',`<b>${S(a+b)}</b>`],['Tope',`${S(p.s)} × 18 = <b>${S(t)}</b>`],['Recibe',`El menor: <b>${S(Math.min(t,a+b))}</b>${a+b>t?`. Remanente: ${S(a+b-t)}`:'. No hay remanente por esta persona'}`]]},
+bar:p=>[['Sin tope',p.f/2*(p.d/p.D+p.w/p.W)],['Tope de 18 sueldos',p.s*18]],fin:p=>'El remanente no se redistribuye entre compañeros. Se destina a capacitación, empleo e inversión pública, según el D. Leg. 892.'}]},
+
+{m:2,t:'El costo completo: caja, provisión y RIA',corto:'Costo total',
+preg:'Si el sueldo es S/ 5,000, ¿por qué Finanzas presupuesta S/ 82,133 al año?',
+figT:'Lo que sale de caja frente a lo que se registra',
+con:['Juntemos todo. En régimen general, con EsSalud y año completo, un sueldo cuesta <b>16.43 sueldos al año</b>: 12 de sueldo, 2 de gratificación, 0.18 de bonificación, 1.17 de CTS y 1.08 de EsSalud.',
+'La <b>caja</b> es cuando sale el dinero: hay picos en mayo, julio, noviembre y diciembre. El <b>devengo</b> es cuando se genera el gasto: un poco cada mes. La <b>provisión</b> es la reserva contable que une ambos.',
+'La <b>RIA</b> (Remuneración Integral Anual) junta los beneficios en un solo monto, normalmente en doce cuotas. Requiere acuerdo escrito y una remuneración de al menos 2 UIT, S/ 11,000 en 2026. No incluye las utilidades legales.'],
+for:'Costo anual = sueldo × (12 + 2 + 0.18 + 1.1667 + 1.08)\nCosto anual = sueldo × 16.43',
+err:['Multiplicar por 12 y llamarlo presupuesto.','Sumar un mes por vacaciones. Ya está dentro de los 12, salvo que contrates un reemplazo.','Explicar un exceso en julio como sobrecosto, cuando es un pico de caja.'],
+no:['No uses 16.43 para EPS, RIA, MYPE o construcción civil. Cada uno tiene su propio factor.','No lo presentes como costo total definitivo. Faltan utilidades, seguros, bonos y capacitación.'],
+min:'“Cada sol de sueldo mensual cuesta 16.43 soles al año. En julio y diciembre sale más dinero, pero el gasto se genera de a pocos cada mes. Por eso comparo presupuesto y real en la misma base.”',
+fu:[['El Peruano, gratificaciones',F_EL],['El Peruano, CTS',F_CTS],['El Peruano, UIT y tope para RIA',F_UIT]],
+casos:[
+{t:'De sueldo a costo anual',
+vars:[{s:5000},{s:4600},{s:12000}],
+q:p=>`¿Cuánto cuesta al año una persona con sueldo de ${S(p.s)}, en régimen general, con EsSalud, sin asignación familiar ni bonos?`,
+d:p=>[['Sueldo',S(p.s)],['Régimen','General'],['Salud','EsSalud']],ask:'Costo anual en soles',ans:p=>p.s*FC,
+trap:p=>[[p.s*12,'Solo los 12 sueldos. Faltan 4.43 sueldos más.'],[p.s*14,'Faltan CTS, EsSalud y la bonificación extraordinaria.'],[p.s*(FC+1),'Sumaste un mes por vacaciones. Ya está en los 12.']],
+st:p=>[['12 sueldos',`<b>${S(p.s*12)}</b>`],['2 gratificaciones',`<b>${S(p.s*2)}</b>`],['Bonificación extraordinaria',`${S(p.s*2)} × 9% = <b>${S(p.s*.18)}</b>`],['CTS',`${S(p.s)} × 7/6 = <b>${S(p.s*7/6)}</b>`],['EsSalud',`${S(p.s*12)} × 9% = <b>${S(p.s*1.08)}</b>`],['Costo anual',`<b>${S(p.s*FC)}</b>`]],
+bar:p=>[['12 sueldos',p.s*12],['Costo anual',p.s*FC]],fin:p=>'De aquí sale el factor 16.43 que usaste en el módulo 1. Sobre los 12 sueldos, el recargo es 37%.'},
+{t:'El susto de julio',
+vars:[{n:'Carla',s:12000},{n:'un equipo de 10 analistas',s:46000},{n:'Elena',s:24000}],
+q:p=>`En julio, la caja de ${p.n} incluye sueldo, gratificación, bonificación de 9% y EsSalud. La suma de sueldos mensuales es ${S(p.s)}. ¿Cuánto más sale de caja en julio que el costo devengado de un mes promedio?`,
+d:p=>[['Sueldos del mes',S(p.s)],['Costo anual','16.43 sueldos']],ask:'Diferencia en soles',ans:p=>p.s*(2.18-FC/12),
+trap:p=>[[p.s*1.09,'Esa es la gratificación completa. Una parte ya se venía provisionando cada mes.']],
+st:p=>[['Caja de julio',`${S(p.s)} × (1 + 1.09 + 0.09) = <b>${S(p.s*2.18)}</b>`],['Costo devengado por mes',`${S(p.s)} × 16.43 ÷ 12 = <b>${S(p.s*FC/12)}</b>`],['Diferencia',`<b>${S(p.s*(2.18-FC/12))}</b>`]],
+bar:p=>[['Mes normal, caja',p.s*1.09],['Devengado por mes',p.s*FC/12],['Julio, caja',p.s*2.18]],fin:p=>'No es un sobregasto. Si comparas caja con devengo, julio siempre parecerá un problema y febrero un ahorro.'},
+{t:'Convertir a RIA sin perder ni ganar',
+vars:[{n:'Elena',s:24000},{n:'Carla',s:12000},{n:'Marco',s:45000}],
+q:p=>`${p.n} gana ${S(p.s)} al mes, más gratificaciones, bonificación de 9% y CTS. Quiere pasar a RIA en 12 cuotas, sin cambiar lo que recibe en el año. ¿De cuánto sería cada cuota?`,
+d:p=>[['Remuneración',S(p.s)],['Mínimo para RIA',S(11000)]],ask:'Cuota mensual en soles',ans:p=>p.s*(14.18+7/6)/12,
+trap:p=>[[p.s*14/12,'Faltan la bonificación extraordinaria y la CTS.'],[p.s*FC/12,'Incluiste EsSalud. Es costo de la empresa, no ingreso de la persona.']],
+st:p=>[['¿Puede pactar RIA?',`${S(p.s)} supera S/ 11,000: <b>sí</b>`],['Sueldos y gratificaciones',`${S(p.s)} × 14 = <b>${S(p.s*14)}</b>`],['Bonificación',`<b>${S(p.s*.18)}</b>`],['CTS',`<b>${S(p.s*7/6)}</b>`],['Cuota',`${S(p.s*(14.18+7/6))} ÷ 12 = <b>${S(p.s*(14.18+7/6)/12)}</b>`]],
+bar:p=>[['Sueldo actual',p.s],['Cuota RIA',p.s*(14.18+7/6)/12]],fin:p=>'La cuota parece un aumento de 28%, pero es el mismo dinero en otro calendario. Explícalo así, y deja en el acuerdo el detalle de qué incluye.'}]});
+
+QUIZ.push(
+Q(6,'¿Qué es la remuneración computable?',1,['Todo lo que aparece en la boleta','La boleta también trae pagos que no suman.'],['La base para calcular beneficios','Correcto. Con ella salen gratificaciones, CTS y vacaciones.'],['El neto que llega al banco','El neto sale después de descuentos.'],['El costo total de la persona','El costo incluye EsSalud y provisiones.']),
+Q(6,'¿Cuál de estos pagos sí suma para beneficios?',3,['Utilidades','La ley las excluye.'],['Canasta de Navidad','Está en la lista de no remunerativos.'],['Uniforme de trabajo','Es una condición de trabajo.'],['Asignación familiar','Correcto. Es remunerativa y equivale a 10% de la RMV.']),
+Q(6,'¿Cuándo la movilidad no es remuneración?',0,['Si depende de la asistencia y cubre razonablemente el traslado','Correcto. Deben cumplirse ambas condiciones.'],['Siempre que se llame movilidad','El nombre no decide.'],['Cuando es menor a S/ 500','No hay un monto fijo así.'],['Cuando se paga a fin de mes','La fecha no cambia su naturaleza.']),
+Q(6,'La asignación familiar vigente en diciembre de 2026 es…',2,['S/ 113','Era el monto con la RMV anterior.'],['10% del sueldo','Se calcula sobre la RMV, no sobre el sueldo.'],['S/ 123','Correcto: 10% de S/ 1,230.'],['S/ 1,230','Esa es la RMV.']),
+Q(6,'Un bono variable se pagó 2 de 6 meses. ¿Entra a la base?',1,['Sí, por su promedio','Necesita al menos 3 de 6 meses.'],['No, porque no cumple la regularidad','Correcto. Faltó un mes.'],['Sí, completo','Nunca entra el total.'],['Solo si la persona lo pide','No depende de un pedido.']),
+Q(7,'¿Qué periodo premia la gratificación de diciembre?',2,['Todo el año','Cada gratificación cubre un semestre.'],['De enero a junio','Esa es la de julio.'],['De julio a diciembre','Correcto.'],['De mayo a octubre','Ese es un semestre de CTS.']),
+Q(7,'¿Qué es la bonificación extraordinaria?',0,['El aporte a EsSalud que se entrega a la persona','Correcto: 9%, o 6.75% con EPS.'],['Un premio por desempeño','No depende del desempeño.'],['Un adelanto de utilidades','Son conceptos distintos.'],['Un descuento de la AFP','La gratificación no paga AFP.']),
+Q(7,'Alguien ingresó el 10 de octubre. ¿Cuántos sextos recibe en diciembre?',1,['Tres','Octubre no está completo.'],['Dos','Correcto: noviembre y diciembre.'],['Seis','No trabajó todo el semestre.'],['Ninguno','Tiene al menos un mes completo.']),
+Q(7,'¿Qué se descuenta de la gratificación?',3,['ONP o AFP','Está libre de aportes.'],['EsSalud','Tampoco.'],['CTS','La CTS no es un descuento.'],['Impuesto a la renta, si supera el límite anual','Correcto. Se suma al ingreso del año.']),
+Q(7,'¿Para cuándo se paga la gratificación de julio?',2,['El 28 de julio','Es feriado, no el plazo.'],['El 31 de julio','Sería tarde.'],['El 15 de julio','Correcto. Pagarla después genera multa e intereses.'],['Cuando haya caja','El plazo es legal.']),
+Q(8,'¿Cuándo se deposita la CTS?',0,['Mayo y noviembre','Correcto, en los primeros 15 días.'],['Julio y diciembre','Esas son las gratificaciones.'],['Cada mes','En el régimen general es semestral.'],['Solo al cese','Al cese se paga lo que quedó pendiente.']),
+Q(8,'¿Qué se suma a la remuneración para la base de CTS?',3,['Una gratificación completa','Solo una parte.'],['El 9% de EsSalud','Es un aporte de la empresa.'],['Las utilidades','No son remuneración.'],['Un sexto de la gratificación','Correcto.']),
+Q(8,'¿Cuántos sueldos al año cuesta la CTS?',1,['Uno','Falta el efecto de las gratificaciones.'],['Cerca de 1.17','Correcto: 7/6.'],['Dos','Son dos depósitos, pero de medio sueldo cada uno.'],['0.5','Ese es casi un solo depósito.']),
+Q(8,'Para el depósito de noviembre, ¿qué sueldo cuenta?',2,['El promedio de los seis meses','Vale para ingresos variables.'],['El de mayo','Es el inicio del semestre.'],['El de octubre','Correcto. Es el vigente al cierre.'],['El de noviembre','Ya es otro semestre.']),
+Q(8,'Alguien ingresó en agosto. ¿Suma un sexto de gratificación en noviembre?',0,['No, porque aún no recibió ninguna','Correcto.'],['Sí, del sueldo completo','No la ha recibido.'],['Sí, pero la mitad','No hay una regla así.'],['Solo si tiene hijos','Eso se relaciona con la asignación familiar.']),
+Q(9,'¿Quién paga EsSalud?',2,['La persona, con un descuento','Es la confusión más común.'],['Mitad y mitad','No se comparte.'],['La empresa, encima del bruto','Correcto: 9%.'],['El Estado','Lo recauda SUNAT, pero lo paga la empresa.']),
+Q(9,'¿Qué diferencia a la AFP de la ONP?',1,['La AFP no descuenta nada','Descuenta aporte, seguro y, según el caso, comisión.'],['En la AFP el aporte va a una cuenta propia','Correcto. La ONP es un fondo común.'],['La ONP la paga la empresa','También la paga la persona.'],['No hay diferencia','Cambian tasas, reglas y beneficios.']),
+Q(9,'¿Desde qué ingreso anual se paga quinta categoría en 2026?',3,['Desde el primer sol','Hay una parte libre.'],['Más de 5 UIT','Ese es el fin del primer tramo.'],['Más de una RMV','No se mide con la RMV.'],['Más de 7 UIT','Correcto: S/ 38,500.']),
+Q(9,'Alguien pasa del tramo de 8% al de 14%. ¿Qué ocurre?',0,['Solo el exceso paga 14%','Correcto. Lo anterior sigue pagando 8%.'],['Todo su ingreso paga 14%','Es un mito frecuente.'],['Conviene rechazar el aumento','El neto siempre sube.'],['Deja de pagar AFP','No tienen relación.']),
+Q(9,'En una oferta, ¿qué monto conviene acordar?',1,['El neto','Cambia según pensión e impuestos.'],['El bruto','Correcto. Es el que no depende de la situación personal.'],['El costo de la empresa','Puede confundir a la persona.'],['El que sea más alto','Infla la expectativa.']),
+Q(10,'¿Cómo se calcula el valor hora?',0,['Remuneración entre 30 y entre 8','Correcto, para jornada de 8 horas.'],['Remuneración entre 22 y entre 8','Se usan 30 días.'],['Remuneración entre 48','Esas son horas semanales.'],['Sueldo anual entre 365','No es la regla.']),
+Q(10,'¿Cuánto lleva la tercera hora extra del día?',2,['25%','Vale para las dos primeras.'],['100%','Se usa en otros supuestos.'],['35%','Correcto.'],['Nada extra','Siempre hay sobretasa.']),
+Q(10,'Tres horas extras un lunes o una hora en tres días. ¿Qué cuesta más?',1,['Cuestan igual','La regla es diaria.'],['Tres horas el mismo día','Correcto: la tercera lleva 35%.'],['Una hora en tres días','Todas irían al 25%.'],['Depende del mes','No influye.']),
+Q(10,'¿Qué es el récord vacacional?',3,['Las vacaciones acumuladas','Eso es saldo.'],['El máximo de días que puedes tomar','No es un tope.'],['Un premio por asistencia','No es un premio.'],['El mínimo de días trabajados para ganar el descanso','Correcto: 260 o 210, según la jornada.']),
+Q(10,'¿Por qué crece la deuda de vacaciones?',0,['Porque se paga con la remuneración más reciente','Correcto. Cada aumento la encarece.'],['Porque genera 25% al mes','Esa es una sobretasa de horas extras.'],['Porque suma utilidades','No se relacionan.'],['No crece','Crece con cada aumento.']),
+Q(11,'¿Sobre qué se calcula el fondo de utilidades?',2,['Las ventas','Se puede vender mucho y perder.'],['La planilla','La planilla sirve para repartir, no para formar el fondo.'],['La renta anual antes de impuestos','Correcto.'],['La caja disponible','La renta y la caja son distintas.']),
+Q(11,'¿Cómo se reparte el fondo?',1,['En partes iguales','Solo los días igualan un poco.'],['Mitad por días y mitad por remuneraciones','Correcto.'],['Todo según el sueldo','Eso es solo la mitad.'],['Según desempeño','La regla legal no lo usa.']),
+Q(11,'¿Cuál es el tope por persona?',3,['2 UIT','Ese es el mínimo para RIA.'],['Un sueldo','Es mucho más alto.'],['7 UIT','Es la parte libre de impuesto.'],['18 remuneraciones mensuales','Correcto.']),
+Q(11,'Un grupo tiene una empresa industrial y otra de servicios. ¿Reparten igual?',0,['No, depende de la actividad de cada una','Correcto: por ejemplo, 10% y 5%.'],['Sí, por ser del mismo grupo','Cada empresa calcula por separado.'],['Sí, siempre 8%','Ese porcentaje es de ciertas actividades.'],['Solo reparte la más grande','Cada una que cumpla las condiciones.']),
+Q(11,'¿Qué pasa con lo que excede el tope?',2,['Se reparte entre los demás','Es un error frecuente.'],['Vuelve a la empresa','Tampoco.'],['Va a fondos de empleo, capacitación e inversión pública','Correcto.'],['Se paga al año siguiente','No se acumula.']),
+Q(12,'¿Cuántos sueldos al año cuesta una persona en régimen general con EsSalud?',3,['12','Solo los sueldos.'],['14','Faltan CTS, EsSalud y bonificación.'],['18','Es el tope de utilidades.'],['16.43','Correcto, sin bonos ni seguros.']),
+Q(12,'¿Qué es una provisión?',1,['Un pago adelantado','No sale dinero todavía.'],['Un gasto que se registra antes de pagarse','Correcto. Por ejemplo, la gratificación mes a mes.'],['Un ahorro de la persona','Es un registro de la empresa.'],['Una multa','No es una sanción.']),
+Q(12,'La caja de julio duplica la de junio. ¿Qué revisas primero?',0,['Si el pico es la gratificación ya provisionada','Correcto. Suele ser calendario y no sobrecosto.'],['Si contrataron gente sin permiso','Puede pasar, pero no es lo primero.'],['Si hay fraude','Empieza por lo esperable.'],['Nada, siempre es normal','Conviene confirmarlo con números.']),
+Q(12,'¿Qué no puede incluir la RIA?',2,['Gratificaciones','Sí puede.'],['CTS','Sí puede.'],['La participación legal en las utilidades','Correcto. Queda fuera.'],['El sueldo','Es su componente principal.']),
+Q(12,'¿Por qué no se suma un mes más por vacaciones?',1,['Porque son gratis','La persona cobra ese mes.'],['Porque ese mes ya está en los 12','Correcto, salvo que se contrate un reemplazo.'],['Porque las paga EsSalud','Las paga la empresa.'],['Porque son optativas','Son un derecho.']));
+
+const EXAMEN2=[
+E('Nadia gana S/ 4,400, tiene asignación familiar y movilidad de S/ 200 ligada a la asistencia. ¿Cuál es su base computable?',1,'4,400 + 123 = 4,523. La movilidad queda fuera.','S/ 4,400','S/ 4,523','S/ 4,600','S/ 4,723'),
+E('Base de S/ 6,000, ingreso el 1 de octubre, EsSalud. ¿Cuánto recibe en diciembre?',2,'6,000 × 3 ÷ 6 = 3,000. Con 9%: 3,270.','S/ 6,540','S/ 3,000','S/ 3,270','S/ 1,635'),
+E('Remuneración de S/ 6,000 y gratificación de S/ 6,000. ¿Depósito semestral de CTS?',0,'(6,000 + 1,000) ÷ 12 × 6 = 3,500.','S/ 3,500','S/ 3,000','S/ 6,000','S/ 7,000'),
+E('Bruto de S/ 2,000 con ONP y sin quinta. ¿Costo de la empresa y neto de ese mes?',3,'Costo: 2,000 × 1.09 = 2,180. Neto: 2,000 × 0.87 = 1,740.','2,000 y 1,560','2,260 y 1,740','2,180 y 1,560','2,180 y 1,740'),
+E('Remuneración de S/ 4,800 y 3 horas extras en un día. ¿Cuánto se paga?',1,'Valor hora: 20. Horas equivalentes: 2.5 + 1.35 = 3.85. Pago: 77.','S/ 75','S/ 77','S/ 81','S/ 60'),
+E('Una empresa de servicios gana S/ 10 millones antes de impuestos y reparte 5%. ¿Cuánto se reparte por días?',2,'El fondo es 500,000. La mitad va por días: 250,000.','S/ 500,000','S/ 1,000,000','S/ 250,000','S/ 352,500'),
+E('Presupuestaste 10 personas de S/ 5,000 con factor 14. ¿Cuánto faltó al año?',0,'(16.4267 − 14) × 5,000 × 10 = 121,333.','Cerca de S/ 121,333','Nada','Cerca de S/ 50,000','Cerca de S/ 821,333'),
+E('Alguien gana S/ 9,000 y pide RIA. ¿Qué respondes en 2026?',3,'El mínimo es 2 UIT: S/ 11,000.','Que sí, con acuerdo verbal','Que sí, con acuerdo escrito','Que sí, sin CTS','Que no alcanza el mínimo de 2 UIT'),
+E('¿Qué combinación de meses tiene picos de caja por beneficios?',1,'CTS en mayo y noviembre. Gratificaciones en julio y diciembre.','Enero, abril, julio y octubre','Mayo, julio, noviembre y diciembre','Marzo y setiembre','Solo julio y diciembre'),
+E('Un pago fijo mensual de “refrigerio” en efectivo se entrega a todos, sin rendir cuentas. ¿Qué haces?',2,'Es regular y de libre disposición: hay riesgo de que sea remuneración.','Lo dejas, porque dice refrigerio','Lo pasas a utilidades','Lo tratas como posible remuneración y lo revisas con legal','Lo pagas fuera de planilla')];
+
+GLO.push(['Computable remuneration','Remuneración computable','Base con la que se calculan gratificaciones, CTS y vacaciones.'],
+['Non-remunerative payment','Concepto no remunerativo','Pago que la ley excluye de la base, como utilidades o condiciones de trabajo.'],
+['Family allowance','Asignación familiar','10% de la RMV para quien cumple los requisitos. Desde octubre de 2026: S/ 123.'],
+['Minimum wage','RMV','Remuneración Mínima Vital. S/ 1,230 desde el 1 de octubre de 2026.'],
+['Legal bonus','Gratificación','Pago de julio y de diciembre. Un sexto de la base por cada mes completo del semestre.'],
+['Extraordinary bonus','Bonificación extraordinaria','9% de la gratificación, o 6.75% con EPS.'],
+['Severance savings','CTS','Compensación por Tiempo de Servicios. Se deposita en mayo y noviembre.'],
+['Employer health contribution','EsSalud','Aporte de 9% que paga la empresa encima del bruto.'],
+['Private health provider','EPS','Entidad Prestadora de Salud, complementa la atención de EsSalud.'],
+['Public pension system','ONP','Sistema Nacional de Pensiones. Descuenta 13% a la persona.'],
+['Private pension fund','AFP','Administradora de fondos de pensiones. Descuenta aporte, seguro y, según el esquema, comisión.'],
+['Tax unit','UIT','Unidad Impositiva Tributaria. S/ 5,500 en 2026. Cambia cada enero.'],
+['Employment income tax','Renta de quinta categoría','Impuesto por tramos sobre lo que supera 7 UIT al año.'],
+['Overtime','Sobretiempo','Horas extras: 25% más en las dos primeras del día y 35% desde la tercera.'],
+['Vacation record','Récord vacacional','Días mínimos trabajados para ganar el descanso: 260 o 210.'],
+['Profit sharing','Utilidades','Porcentaje de la renta antes de impuestos que se reparte por días y remuneraciones.'],
+['Accrual','Devengo','Registro del gasto cuando se genera, aunque se pague después.'],
+['Provision','Provisión','Monto reservado para una obligación futura, como la CTS.'],
+['Cash flow','Flujo de caja','Entradas y salidas reales de dinero.'],
+['Integral annual pay','RIA','Remuneración Integral Anual. Junta beneficios en cuotas. Mínimo: 2 UIT al mes.'],
+['Cost factor','Factor de costo','Sueldos que cuesta una persona al año. En régimen general con EsSalud: 16.43.']);
+
+const $=(q,r=document)=>r.querySelector(q),$$=(q,r=document)=>[...r.querySelectorAll(q)],esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const BASE=[[1,"Sofía Huamán","Inmobiliaria","Administración",1,"Asistente","F","2024-03-04",3,2200,0,0,2400],[2,"Ana Quispe","Infraestructura","Recursos Humanos",2,"Analista","F","2021-06-01",4,4600,5,0,3000],[3,"Luis Rojas","Energía","Finanzas",2,"Analista","M","2024-02-12",4,3700,5,0,3000],[4,"Rosa Medina","Inmobiliaria","Finanzas",2,"Analista","F","2017-08-21",3,5900,5,0,3000],[5,"Pablo Cárdenas","Infraestructura","Operaciones",2,"Analista","M","2022-01-10",3,4200,5,0,3000],[6,"Nadia Flores","Energía","Operaciones",2,"Analista","F","2023-05-15",5,4400,5,0,3000],[7,"Carla Benites","Infraestructura","Operaciones",4,"Jefe","F","2016-04-11",5,12000,15,0,7200],[8,"Diego Salas","Inmobiliaria","Comercial",4,"Jefe","M","2019-09-02",4,10000,15,0,7200],[9,"Elena Paredes","Energía","Operaciones",5,"Gerente","F","2014-07-07",4,24000,25,40000,14400],[10,"Marco Villar","Infraestructura","Dirección",6,"Gerente general","M","2012-01-16",4,45000,40,200000,30000],[11,"Silvia Paz","Infraestructura","Administración",1,"Asistente","F","2019-09-12",3,2600,0,0,2400],[12,"Valeria Cruz","Infraestructura","Operaciones",1,"Asistente","F","2013-04-20",3,2250,0,0,2400],[13,"Julia Poma","Energía","Administración",1,"Asistente","F","2013-09-21",4,2750,0,0,2400],[14,"Bruno Ramos","Energía","Administración",1,"Asistente","M","2025-01-19",3,2150,0,0,2400],[15,"Óscar Mendoza","Inmobiliaria","Operaciones",1,"Asistente","M","2022-05-22",5,1650,0,0,2400],[16,"Daniela Castillo","Infraestructura","Operaciones",1,"Asistente","F","2015-12-16",4,1900,0,0,2400],[17,"Gloria Torres","Infraestructura","Administración",1,"Asistente","F","2023-09-07",4,2400,0,0,2400],[18,"Milagros Poma","Energía","Operaciones",1,"Asistente","F","2013-10-09",5,1700,0,0,2400],[19,"Lucero Chávez","Energía","Administración",1,"Asistente","F","2017-08-18",3,2000,0,0,2400],[20,"Patricia Poma","Inmobiliaria","Administración",1,"Asistente","F","2024-08-08",3,2500,0,0,2400],[21,"Karina Torres","Infraestructura","Operaciones",1,"Asistente","F","2019-07-01",3,2400,0,0,2400],[22,"Hugo Vega","Infraestructura","Operaciones",2,"Analista","M","2025-12-02",4,4800,5,0,3000],[23,"Gloria Castillo","Energía","Comercial",2,"Analista","F","2020-04-02",2,6300,5,0,3000],[24,"Gloria Mendoza","Energía","Recursos Humanos",2,"Analista","F","2017-04-03",3,5000,5,0,3000],[25,"Noelia Torres","Inmobiliaria","Operaciones",2,"Analista","F","2013-08-25",3,4850,5,0,3000],[26,"Martín Torres","Infraestructura","Recursos Humanos",2,"Analista","M","2014-12-27",5,5700,5,0,3000],[27,"Joel Salinas","Infraestructura","Comercial",2,"Analista","M","2021-10-18",2,4250,5,0,3000],[28,"Iván Poma","Energía","Finanzas",2,"Analista","M","2023-03-11",5,5150,5,0,3000],[29,"Joel Ibarra","Energía","Operaciones",2,"Analista","M","2018-09-23",4,5450,5,0,3000],[30,"Hugo Soto","Inmobiliaria","Recursos Humanos",2,"Analista","M","2024-05-01",3,5900,5,0,3000],[31,"Julia Aguilar","Infraestructura","Recursos Humanos",2,"Analista","F","2015-11-15",4,5200,5,0,3000],[32,"Milagros Ibarra","Infraestructura","Comercial",2,"Analista","F","2020-10-23",5,6050,5,0,3000],[33,"Joel Torres","Energía","Comercial",2,"Analista","M","2016-01-28",5,4600,5,0,3000],[34,"Karina Vega","Energía","Recursos Humanos",2,"Analista","F","2022-07-10",4,6400,5,0,3000],[35,"Martín Ríos","Inmobiliaria","Comercial",2,"Analista","M","2015-07-02",3,4550,5,0,3000],[36,"Fabián Soto","Infraestructura","Comercial",2,"Analista","M","2021-05-23",3,6400,5,0,3000],[37,"Patricia Ríos","Infraestructura","Finanzas",2,"Analista","F","2017-10-25",3,3600,5,0,3000],[38,"Andrés Cruz","Energía","Finanzas",2,"Analista","M","2016-10-21",3,3600,5,0,3000],[39,"Martín Castillo","Energía","Comercial",3,"Especialista","M","2022-02-06",4,7800,10,0,4200],[40,"Karina Ríos","Inmobiliaria","Comercial",3,"Especialista","F","2014-10-23",4,8900,10,0,4200],[41,"Óscar Ramos","Infraestructura","Finanzas",3,"Especialista","M","2013-03-20",4,8000,10,0,4200],[42,"Joel Paz","Infraestructura","Recursos Humanos",3,"Especialista","M","2024-05-19",4,6850,10,0,4200],[43,"Andrés Ramos","Energía","Finanzas",3,"Especialista","M","2014-03-28",3,6950,10,0,4200],[44,"Martín Chávez","Energía","Operaciones",3,"Especialista","M","2021-10-28",5,7900,10,0,4200],[45,"Fabián Ríos","Inmobiliaria","Operaciones",3,"Especialista","M","2017-08-22",5,7200,10,0,4200],[46,"Inés Aguilar","Infraestructura","Comercial",3,"Especialista","F","2019-05-27",5,5400,10,0,4200],[47,"Esteban Lozano","Infraestructura","Comercial",3,"Especialista","M","2021-03-07",3,6900,10,0,4200],[48,"Martín Ramos","Energía","Finanzas",3,"Especialista","M","2018-12-14",3,5400,10,0,4200],[49,"Óscar Ibarra","Energía","Comercial",3,"Especialista","M","2023-05-15",4,7300,10,0,4200],[50,"Daniela Soto","Inmobiliaria","Finanzas",3,"Especialista","F","2021-10-21",3,8400,10,0,4200],[51,"Raúl Torres","Infraestructura","Operaciones",4,"Jefe","M","2019-02-15",5,15600,15,0,7200],[52,"Karina Lozano","Infraestructura","Operaciones",4,"Jefe","F","2013-12-02",3,11700,15,0,7200],[53,"Bruno Cruz","Energía","Comercial",4,"Jefe","M","2014-10-26",4,13700,15,0,7200],[54,"César Poma","Energía","Finanzas",4,"Jefe","M","2019-08-22",3,14950,15,0,7200],[55,"Inés Paz","Inmobiliaria","Finanzas",4,"Jefe","F","2022-04-18",4,9250,15,0,7200],[56,"Bruno Paz","Infraestructura","Operaciones",4,"Jefe","M","2024-05-14",3,9400,15,0,7200],[57,"César Paz","Infraestructura","Comercial",5,"Gerente","M","2025-11-19",4,25250,25,35000,14400],[58,"César Aguilar","Energía","Finanzas",5,"Gerente","M","2024-03-22",5,24000,25,35000,14400],[59,"Miriam Paz","Energía","Comercial",5,"Gerente","F","2014-02-26",2,31350,25,35000,14400],[60,"Esteban Ramos","Inmobiliaria","Operaciones",5,"Gerente","M","2017-05-18",4,30200,25,35000,14400]],LAB={"neg": [["Infraestructura", 24, 8435, 5550], ["Energía", 23, 8546, 5450], ["Inmobiliaria", 13, 7808, 5900]], "tcc": [["Asistente", 12, 371000, 371000], ["Analista", 22, 1548400, 1625820], ["Especialista", 12, 1218000, 1339800], ["Jefe", 8, 1352400, 1555260], ["Gerente", 5, 1887200, 2359000], ["Gerente general", 1, 630000, 882000]], "low": [["Óscar Mendoza", "Asistente", 1650, 2300, 71.7], ["Patricia Ríos", "Analista", 3600, 5000, 72.0], ["Andrés Cruz", "Analista", 3600, 5000, 72.0], ["Inés Aguilar", "Especialista", 5400, 7500, 72.0], ["Martín Ramos", "Especialista", 5400, 7500, 72.0], ["Milagros Poma", "Asistente", 1700, 2300, 73.9], ["Luis Rojas", "Analista", 3700, 5000, 74.0], ["Inés Paz", "Jefe", 9250, 12500, 74.0], ["Bruno Paz", "Jefe", 9400, 12500, 75.2]], "costo": 139160, "costoNeg": [["Infraestructura", 2429400, 441341, 236191, 218646, 3325578], ["Energía", 2358600, 428479, 229308, 212274, 3228661], ["Inmobiliaria", 1218000, 221270, 118416, 109620, 1667306]], "costoPue": [["Asistente", 12, 435307, "5.3"], ["Analista", 22, 1816789, "22.1"], ["Especialista", 12, 1429120, "17.4"], ["Jefe", 8, 1586816, "19.3"], ["Gerente", 5, 2214315, "26.9"], ["Gerente general", 1, 739200, "9.0"]], "caja": [["Ene", 545545, 685129, -139584], ["Feb", 545545, 685129, -139584], ["Mar", 545545, 685129, -139584], ["Abr", 545545, 685129, -139584], ["May", 837503, 685129, 152374], ["Jun", 545545, 685129, -139584], ["Jul", 1091090, 685129, 405961], ["Ago", 545545, 685129, -139584], ["Set", 545545, 685129, -139584], ["Oct", 545545, 685129, -139584], ["Nov", 837503, 685129, 152374], ["Dic", 1091090, 685129, 405961]]},MK={1:2300,2:5000,3:7500,4:12500,5:25000,6:46000};
+const LL='curso-compensaciones-v1',V=$('#vista');
+const nuevo=()=>({v:1,gen:0,upd:0,ok:{},res:{},quiz:{},fail:{},cards:{},ent:{},rub:{},exp:{},exam:0,last:''});
+const uni=(a,b)=>{const o={...a};for(const k in b)o[k]=Math.max(+o[k]||0,+b[k]||0);return o};
+const limpia=x=>{const n=nuevo();if(!x||typeof x!=='object')return n;for(const k in n)if(typeof x[k]===typeof n[k]&&x[k]!==null)n[k]=JSON.parse(JSON.stringify(x[k]));return n};
+function une(a,b){a=limpia(a);b=limpia(b);if(a.gen!==b.gen)return a.gen>b.gen?a:b;const r=a.upd>=b.upd?a:b,o=r===a?b:a,c={...o.cards};for(const k in r.cards)if(!c[k]||r.cards[k].t>=c[k].t)c[k]=r.cards[k];
+return{...r,ok:uni(a.ok,b.ok),res:uni(a.res,b.res),quiz:uni(a.quiz,b.quiz),exam:Math.max(a.exam,b.exam),cards:c,ent:{...o.ent,...r.ent}}}
+let st=nuevo(),nube=null,tw=0,ocupado=0,tmp={},vari={},pas={},qz={},fig={},desc=null;
+try{st=limpia(JSON.parse(localStorage.getItem(LL)))}catch{}
+const local=()=>{try{localStorage.setItem(LL,JSON.stringify(st));return 1}catch{return 0}};
+const aviso=t=>$('#guard').textContent=t;
+function guarda(){st.upd=Date.now();const l=local();aviso(nube?'Guardando…':l?'Avance guardado en este equipo':'Copia tu código de avance');clearTimeout(tw);if(nube)tw=setTimeout(sube,1200)}
+async function sube(){if(ocupado){tw=setTimeout(sube,800);return}ocupado=1;try{const s=await nube.get();if(s.exists&&!s.metadata?.fromCache){let r;try{r=JSON.parse(s.data().j)}catch{}if(r)st=une(st,r)}await nube.set({j:JSON.stringify(st)});local();aviso('Avance guardado en tu cuenta')}catch{aviso('Avance guardado en este equipo')}ocupado=0}
+async function conecta(){const c=window.claude;if(!c?.use)return;
+c.use('downloads').then(d=>{desc=d;const b=$('#bajar');if(d&&b)b.hidden=false}).catch(()=>{});
+try{const[db,u]=await Promise.all([c.use('db'),c.use('user')]);if(!db||!u)return;const id=await u.id();if(!id)return;const ref=db.doc('data/users/'+id+'/avance');
+const s=await ref.get();if(s.metadata?.fromCache&&!s.exists)return;nube=ref;let r=null;if(s.exists)try{r=JSON.parse(s.data().j)}catch{}
+if(r){const antes=JSON.stringify(st);st=une(st,r);local();if(JSON.stringify(st)!==antes&&!document.activeElement?.matches('input,textarea'))pinta(false)}
+aviso('Avance guardado en tu cuenta');if(st.upd&&(!r||(r.upd||0)<st.upd))sube()}catch{}}
+const copia=async(t,b)=>{const a=b.textContent;try{await navigator.clipboard.writeText(t);b.textContent='Copiado'}catch{const x=document.createElement('textarea');x.value=t;x.readOnly=true;x.style.minHeight='120px';b.after(x);x.focus();x.select();b.textContent='Selecciona y copia'}setTimeout(()=>b.textContent=a,2200)};
+
+const MODS=[{n:1,L:[1,2,3,4,5],t:'Total Rewards y filosofía de pago',d:'Al terminar podrás comparar dos paquetes completos, leer una encuesta sin mezclar capas y escribir una filosofía de pago de una página.',c:'cierre',ct:'tu filosofía de pago',ex:'ex',r:['r0','r1','r2','r3'],e:['e0','e1','e2']},
+{n:2,L:[6,7,8,9,10,11,12],t:'Costo laboral y norma peruana',d:'Al terminar podrás calcular cada beneficio, pasar del costo de la empresa al neto y explicar por qué julio se lleva más caja. Las cifras corresponden a diciembre de 2026.',c:'cierre-2',ct:'tu calculadora de costo',ex:'ex2',r:['s0','s1','s2','s3'],e:['f0','f1','f2']}];
+const modL=l=>MODS.find(m=>m.L.includes(l)),pos=l=>modL(l).L.indexOf(l)+1,sep=k=>{const m=/^c(\d+)(\d)$/.exec(k);return[+m[1],+m[2]]},exN=m=>m.n===1?st.exam:(st.quiz[m.ex]||0);
+const cid=(l,c)=>'c'+l+c,qOK=l=>(st.quiz['q'+l]||0)>=80,cRev=l=>[0,1,2].filter(c=>st.ok[cid(l,c)]||st.res[cid(l,c)]).length,lecOK=l=>qOK(l)&&cRev(l)===3;
+function nota(m){const ent=m.r.reduce((a,k)=>a+(+st.rub[k]||0),0),cas=m.L.reduce((a,l)=>a+[0,1,2].filter(c=>st.ok[cid(l,c)]).length,0)/(m.L.length*3)*100,teo=(m.L.reduce((a,l)=>a+(st.quiz['q'+l]||0),0)+exN(m))/(m.L.length+1),ex=m.e.filter(k=>st.exp[k]).length/3*100;return{ent,cas,teo,ex,t:ent*.4+cas*.3+teo*.15+ex*.15}}
+const avM=m=>Math.round((m.L.reduce((a,l)=>a+cRev(l)/3*.5+(qOK(l)?.5:0),0)+(nota(m).t>=80?1:0))/(m.L.length+1)*100);
+const barras=(f,o={})=>{const m=o.max||Math.max(...f.map(x=>x[1]),1);return`<div class="wf">${f.map((x,i)=>`<div><span>${x[0]}</span><u style="--w:${Math.max(0,x[1]/m*100)}%;--x:${(x[2]||0)/m*100}%;--c:${x[3]||'var(--ink)'}"></u><strong>${S(x[1])}</strong></div>`).join('')}</div>`};
+
+const NAV=[['inicio','Inicio'],['modulo-1','Módulo 1'],['modulo-2','Módulo 2'],['casos','Casos resueltos'],['cuestionarios','Cuestionarios'],['tarjetas','Tarjetas'],['laboratorio','Laboratorio'],['calculadora','Calculadora'],['glosario','Glosario'],['avance','Mi avance']];
+const R={};
+let selM=0;
+R.inicio=()=>{let n=0;const pisos=BLOQUES.map((b,i)=>{const m=b[1].map((t,j)=>({n:++n,t}));return{b,i,m}});const emp=st.last&&st.last!=='inicio';
+return`<div class="hero"><div><h1>Compensaciones, de cero a experto</h1><p>Un curso para aprender viendo: primero el gráfico, después el caso resuelto y al final la teoría con cuestionarios. Son 7 pisos y 23 módulos. Los dos primeros ya están abiertos.</p><p class="row"><a class="p" href="#${emp?st.last:'leccion-1'}">${emp?'Continuar donde me quedé':'Empezar la lección 1'}</a><a href="#modulo-2">Ir al módulo 2</a></p><div id="minfo" aria-live="polite"></div></div>
+<div class="obra" role="group" aria-label="Mapa del curso: edificio en construcción de siete pisos"><svg viewBox="0 0 600 120" aria-hidden="true"><g fill="none" stroke="var(--ink)" stroke-width="4"><path d="M452 120V22M476 120V22M452 22h24M452 46l24-24M476 46l-24-24M452 70l24-24M476 70l-24-24M452 94l24-24M476 94l-24-24M452 118l24-24"/><path d="M150 22H560M464 4L230 22M464 4l84 18M464 4v18"/></g><rect x="528" y="22" width="30" height="24" fill="var(--ink)"/><path d="M216 22v44" stroke="var(--ink)" stroke-width="2.5"/><rect x="176" y="66" width="80" height="26" fill="var(--pk)"/><path d="M216 56l-34 10h68z" fill="none" stroke="var(--ink)" stroke-width="2.5"/></svg>
+${[...pisos].reverse().map(p=>`<div class="piso ${p.i?'':'on'}"><span>${p.i+1}. ${p.b[0]}</span><div class="ven">${p.m.map(m=>`<button data-mod="${m.n}" class="${MODS[m.n-1]?(nota(MODS[m.n-1]).t>=80?'fin':'abre'):''}" aria-pressed="false" aria-label="Módulo ${m.n}: ${m.t}">${m.n}</button>`).join('')}</div></div>`).join('')}</div></div>
+<section style="margin-top:56px">${(m=>`<h2>Módulo ${m.n}, lección por lección</h2><div class="lec">${listaL(m)}</div>`)(/^leccion-(6|7|8|9|1\d)|-2$/.test(st.last)?MODS[1]:MODS[0])}</section>`};
+const listaL=m=>m.L.map((l,i)=>`<a href="#leccion-${l}"><b>${i+1}</b><span>${LECCIONES[l-1].t}<small>${cRev(l)} de 3 casos · cuestionario ${st.quiz['q'+l]!=null?st.quiz['q'+l]+' de 100':'pendiente'}</small></span><i>${lecOK(l)?'Completa':'20 a 30 min'}</i></a>`).join('')+`<a href="#${m.c}"><b>✓</b><span>Cierre: ${m.ct}<small>Entregable, rúbrica y nota del módulo</small></span><i>${nota(m).t>=80?'Aprobado':'1 a 2 horas'}</i></a>`;
+function infoM(n){selM=n;let k=0;for(const[b,m]of BLOQUES)for(const t of m)if(++k===n)$('#minfo').innerHTML=`<h3>Módulo ${n}. ${t}</h3><p>${MODS[n-1]?`Llevas ${avM(MODS[n-1])}%. ${MODS[n-1].L.length} lecciones, ${MODS[n-1].L.length*3} casos resueltos y un entregable. <a href="#modulo-${n}">Entrar</a>`:`Bloque ${BLOQUES.findIndex(x=>x[0]===b)+1}, ${b}. Próximamente.`}</p>`;$$('[data-mod]').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.mod===n))}
+const chips=(m,a)=>`<nav class="chips scroll" aria-label="Lecciones del módulo ${m.n}">${m.L.map((l,i)=>`<a href="#leccion-${l}" ${a===l?'aria-current="page"':''}>${i+1}. ${LECCIONES[l-1].corto}</a>`).join('')}<a href="#${m.c}" ${a===0?'aria-current="page"':''}>Cierre</a></nav>`;
+for(const m of MODS)R['modulo-'+m.n]=()=>`<h1>${m.t}</h1><p>Módulo ${m.n}. ${m.d}</p><div class="med" style="--w:${avM(m)}%;max-width:520px" role="img" aria-label="Avance del módulo"></div><p class="sm" style="margin-top:8px">Avance: ${avM(m)}%</p><div class="lec">${listaL(m)}</div>`;
+
+function caso(l,c){const k=cid(l,c),C=LECCIONES[l-1].casos[c],p=C.vars[vari[k]||0],n=pas[k]||0,s=C.st(p),NV=['Básico','Intermedio','Avanzado'];
+return`<article class="caso" id="${k}"><p class="niv">${NV[c]}${st.ok[k]?' · resuelto por ti':st.res[k]?' · resolución vista':''}</p><h3>${C.t}</h3><p>${C.q(p)}</p><dl class="datos">${C.d(p).map(x=>`<div><dt>${x[0]}</dt><dd>${x[1]}</dd></div>`).join('')}</dl>
+<form class="resp" data-caso="${k}"><label for="i-${k}">${C.ask}<input type="text" inputmode="decimal" id="i-${k}" autocomplete="off" value="${esc(tmp[k]||'')}"></label><button class="p">Comprobar</button></form><p class="msg" role="status"></p>
+<div class="row"><button data-ver="${k}">${n?'Ocultar resolución':'Ver resolución paso a paso'}</button><button class="l" data-otro="${k}">Practicar con otros números</button></div>
+${n?`<div class="res"><ol>${s.slice(0,n).map(x=>`<li><b>${x[0]}</b><span>${x[1]}</span></li>`).join('')}</ol>${n<s.length?`<div class="row"><button class="p" data-paso="${k}">Siguiente paso</button><button class="l" data-todo="${k}">Mostrar todo</button></div>`:barras(C.bar(p))+`<p style="margin:0"><b>Qué aprendes.</b> ${C.fin(p)}</p>`}</div>`:''}</article>`}
+const lee=t=>{t=String(t).replace(/s\/|%|\s/gi,'').replace('−','-');if(/^-?\d+,\d{1,2}$/.test(t))t=t.replace(',','.');t=t.replace(/,/g,'');return/^-?\d*\.?\d+$/.test(t)?+t:NaN};
+function recaso(k,foco){const[l,c]=sep(k),e=$('#'+k);if(!e)return;e.outerHTML=caso(l,c);if(foco)$(`#${k} ${foco}`)?.focus({preventScroll:true})}
+function comprueba(f){const k=f.dataset.caso,[l,c]=sep(k),C=LECCIONES[l-1].casos[c],p=C.vars[vari[k]||0],x=lee($('input',f).value),m=$('.msg',f.parentNode),a=C.ans(p),cerca=(u,v)=>Math.abs(u-v)<=(C.pct?.11:Math.max(1.01,Math.abs(v)*.002));
+if(isNaN(x)){m.className='msg no';m.textContent='Escribe un número, por ejemplo '+(C.pct?'12.5':'45,000')+'.';return}
+if(cerca(x,a)){st.ok[k]=1;guarda();m.className='msg si';m.textContent='Correcto: '+(C.pct?a.toFixed(1)+'%':S(a))+'. Mira la resolución para ver qué significa.';$('.niv',$('#'+k)).textContent=['Básico','Intermedio','Avanzado'][c]+' · resuelto por ti';return}
+const t=C.trap(p).find(t=>cerca(x,t[0]));m.className='msg no';m.textContent=t?t[1]:C.pct&&cerca(-x,a)?'El número es correcto, pero revisa el signo.':'Todavía no. Revisa los datos o abre la resolución paso a paso.'}
+
+function quiz(key,qs,ex){const z=qz[key]||(qz[key]={a:{},fin:0}),n=Object.keys(z.a).length,ver=ex?z.fin:1;
+const ac=qs.filter((q,i)=>z.a[i]===q.a).length,pt=qs.length?Math.round(ac/qs.length*100):0;
+return`<div data-quiz="${key}">${qs.map((q,i)=>{const r=z.a[i],h=r!=null&&ver;return`<div class="qq"><p>${i+1}. ${q.q}</p><div class="op">${q.o.map((o,j)=>{const[t,w]=Array.isArray(o)?o:[o,''];return`<button data-op="${i}-${j}" ${h?'disabled':''} class="${h?(j===q.a?'si':j===r?'mal':''):(r===j?'sel':'')}">${t}${h&&w?`<small>${w}</small>`:''}</button>`}).join('')}</div>${h&&q.w?`<p class="sm" style="margin:10px 0 0">${q.w}</p>`:''}</div>`}).join('')}
+${ex&&!z.fin?`<button class="p" data-calif="${key}">Calificar el examen</button><p class="msg" role="status"></p>`:n===qs.length&&n?`<p class="saca">${ac} de ${qs.length}: ${pt} de 100. ${pt>=80?'Aprobado.':'Repasa las explicaciones y vuelve a intentarlo.'}</p><p><button data-re="${key}">Repetir</button></p>`:''}</div>`}
+const preguntas=k=>k==='ex'?EXAMEN:k==='ex2'?EXAMEN2:k==='falla'?(qz.falla?.qs||[]):QUIZ.filter(q=>q.l===+k.slice(1));
+function fin(key){const z=qz[key],qs=preguntas(key),ac=qs.filter((q,i)=>z.a[i]===q.a).length,pt=Math.round(ac/qs.length*100);if(key==='ex')st.exam=Math.max(st.exam,pt);else if(key!=='falla')st.quiz[key]=Math.max(st.quiz[key]||0,pt)}
+
+for(let l=1;l<=LECCIONES.length;l++)R['leccion-'+l]=()=>{const L=LECCIONES[l-1],M=modL(l),u=M.L.at(-1);return chips(M,l)+`<h1>${L.t}</h1><div class="preg"><p>${L.preg}</p></div>
+<section class="pane"><h2>${L.figT}</h2><div id="fig"></div></section>
+<section class="pane"><h2>La idea en simple</h2>${L.con.map(p=>`<p>${p}</p>`).join('')}<div class="form">${L.for}</div></section>
+<section class="pane"><h2>Casos resueltos, de básico a avanzado</h2><p>Intenta primero y luego abre la resolución. Si algo no queda claro, practica el mismo caso con otros números.</p>${[0,1,2].map(c=>caso(l,c)).join('')}</section>
+<section class="pane dos"><div><h3>Errores frecuentes</h3><ul>${L.err.map(x=>`<li>${x}</li>`).join('')}</ul></div><div><h3>Cuándo no usarlo</h3><ul>${L.no.map(x=>`<li>${x}</li>`).join('')}</ul></div></section>
+<section class="pane"><h2>Cuestionario de teoría</h2><p>Cinco preguntas. Al responder verás por qué cada opción es correcta o no. Se aprueba con 80.</p><div id="quiz">${quiz('q'+l,preguntas('q'+l))}</div></section>
+<section class="min"><h2>Dilo en un minuto</h2><p>${L.min}</p></section>
+${L.fu.length?`<p class="sm">Fuentes: ${L.fu.map(f=>`<a href="${f[1]}" target="_blank" rel="noopener">${f[0]}</a>`).join(' · ')}. Consultadas en diciembre de 2026.</p>`:''}
+<p class="row">${l>M.L[0]?`<a href="#leccion-${l-1}">Lección anterior</a>`:''}<a class="p" href="#${l<u?'leccion-'+(l+1):M.c}">${l<u?'Siguiente: '+LECCIONES[l].corto:'Ir al cierre del módulo'}</a></p>`};
+
+const FIG={
+1(){const g=fig[1]??='Ana Quispe',d=BASE.find(x=>x[1]===g),s=d[9],f=[['12 sueldos',s*12],['Gratificaciones',s*2],['Bono meta',s*14*d[10]/100],['CTS',s*7/6],['Beneficios',d[12]]];let x=0;const t=f.reduce((a,b)=>a+b[1],0)+d[11];if(d[11])f.splice(3,0,['Largo plazo',d[11]]);
+const r=f.map((q,i)=>{const o=[q[0],q[1],x,i?'var(--pk)':'var(--ink)'];x+=q[1];return o});
+return`<div class="row" role="group" aria-label="Elige a la persona">${[['Ana Quispe','analista'],['Carla Benites','jefa'],['Elena Paredes','gerente']].map(([n,c])=>`<button data-f1="${n}" aria-pressed="${n===g}">${n.split(' ')[0]}, ${c}</button>`).join('')}</div>${barras([...r,['Paquete anual',t,0,'var(--ink)']],{max:t})}<p class="saca">${g.split(' ')[0]} compara ${S(s)} al mes, pero ${P(1-s*12/t,0)} de su paquete no aparece en ese número.</p>`},
+2(){const g=fig[2]??={s:24000,b:25,l:120},f=g.s*14,t=f*(1+g.b/100),d=t+g.l*1000/3;return`<div class="ctl">${rng('2s','Sueldo mensual',4000,45000,500,g.s,S(g.s))}${rng('2b','Bono meta, % del fijo',0,60,1,g.b,g.b+'%')}${rng('2l','Largo plazo a 3 años',0,600,10,g.l,S(g.l*1000))}</div>${barras([['Fijo anual',f],['TCC: + bono',t,0,'#2b7f9e'],['TDC: + largo plazo',d,0,'var(--pk)']],{max:Math.max(d,900000)})}<p class="saca">${Math.abs(t/430000-1)<.005?'A meta, está justo en el mercado de S/ 430,000.':`Frente a un TCC meta de mercado de S/ 430,000, está ${P(Math.abs(t/430000-1))} ${t<430000?'por debajo':'por encima'}.`}</p>`},
+3(){const g=fig[3]??={m:70,c:80};const T=200000,y=(m,c)=>T*(m+(100-m)*c/100)/100;return`<div class="ctl">${rng('3m','Parte fija de la mezcla',40,100,5,g.m,g.m+'/'+(100-g.m))}${rng('3c','Cumplimiento de la meta',0,150,5,g.c,g.c+'%')}</div><svg class="g" id="g3" role="img" aria-label="Ingreso anual según cumplimiento"></svg><p class="saca">Con ${g.c}% de cumplimiento, Diego gana ${S(y(g.m,g.c))}: ${g.c===100?'su meta exacta':P(Math.abs(y(g.m,g.c)/T-1),1)+(g.c<100?' menos':' más')+' que su meta'}.</p>`},
+4(){const g=fig[4]??={s:3700},r=g.s/5000,a=g.s/4600;return`<div class="ctl">${rng('4s','Sueldo mensual de Luis',3000,7000,50,g.s,S(g.s))}</div><svg class="g" id="g4" style="height:230px" role="img" aria-label="Luis frente al mercado y sus pares"></svg><p class="saca">${r<.9?`Balanza externa: ${P(r,0)} del mercado, queda corto.`:r>1.16?`Balanza externa: ${P(r,0)} del mercado, por encima del P75.`:`Balanza externa: ${P(r,0)} del mercado, en rango.`} ${a<.95?`Balanza interna: ${P(1-a,0)} menos que Ana.`:a>1.05?`Balanza interna: ${P(a-1,0)} más que Ana, que tiene más años.`:'Balanza interna: casi igual que Ana.'}</p>`},
+5(){const g=fig[5]??={c:'P50',r:'P50'},v={P25:4300,P50:5000,P75:5800},t=(5*v[g.c]+15*v[g.r])*14,B=1500000,bt=(k,n)=>`<div><p style="margin:0 0 6px">${n}</p><div class="row" role="group" aria-label="${n}">${['P25','P50','P75'].map(x=>`<button data-f5="${k}${x}" aria-pressed="${g[k]===x}">${x}</button>`).join('')}</div></div>`;return`<div class="ctl">${bt('c','5 analistas en roles críticos')}${bt('r','15 analistas del resto')}</div>${barras([['Costo anual',t,0,t>B?'var(--pk)':'var(--ink)'],['Presupuesto',B,0,'#2b7f9e']],{max:1700000})}<p class="saca">${t>B?`No alcanza: faltan ${S(t-B)}.`:`Alcanza y sobran ${S(B-t)}.`} ${g.c==='P75'&&g.r==='P50'?'Pagas más justo donde perder a alguien cuesta más.':g.c===g.r?`Tratas igual a todos, al ${g.c}.`:g.c<g.r?'Pagas menos a los críticos que al resto: difícil de defender.':'Diferencias a los críticos, pero el resto queda debajo de la mitad del mercado.'}</p>`},
+6(){const g=fig[6]??={af:1,mo:1,bo:1,ut:0},C=[['Sueldo',4600,1,0],['Asignación familiar',123,1,'af'],['Movilidad por día asistido',250,0,'mo'],['Bono mensual fijo',300,1,'bo'],['Canasta de Navidad, por mes',40,0,'ut']],on=C.filter(x=>!x[3]||g[x[3]]),rec=on.reduce((a,x)=>a+x[1],0),b=on.reduce((a,x)=>a+x[1]*x[2],0);return`<div class="row" role="group" aria-label="Agrega o quita conceptos">${C.slice(1).map(x=>`<button data-t="6-${x[3]}" aria-pressed="${!!g[x[3]]}">${x[0]}</button>`).join('')}</div>${barras(on.map(x=>[x[0]+(x[2]?'':' (fuera)'),x[1],0,x[2]?'var(--ink)':'var(--sub)']).concat([['Base computable',b,0,'var(--pk)']]),{max:5200})}<p class="saca">Recibe ${S(rec)} al mes, pero sus beneficios se calculan sobre ${S(b)}.</p>`},
+7(){const g=fig[7]??={s:3700,m:4,e:0},k=g.e?6.75:9,t=g.s*g.m/6;return`<div class="ctl">${rng('7s','Base computable',1230,15000,10,g.s,S(g.s))}${rng('7m','Meses completos',0,6,1,g.m,g.m+' de 6')}</div><div class="row" role="group" aria-label="Seguro de salud"><button data-t="7-e" aria-pressed="${!!g.e}">Tiene EPS</button></div>${barras([['Semestre completo',g.s],['Gratificación',t],['Bonificación de '+k+'%',t*k/100,t,'var(--pk)'],['Total a recibir',t*(1+k/100)]],{max:g.s*1.09})}<p class="saca">${g.m?`Cada mes completo vale ${S(g.s/6)}. Con ${g.m}, recibe ${S(t*(1+k/100))}.`:'Sin un mes completo, no hay gratificación.'}</p>`},
+8(){const g=fig[8]??={s:5000,m:6},r=g.s*7/6;return`<div class="ctl">${rng('8s','Remuneración del último mes',1230,20000,10,g.s,S(g.s))}${rng('8m','Meses trabajados en el semestre',1,6,1,g.m,g.m)}</div>${barras([['Remuneración',g.s],['Un sexto de gratificación',g.s/6,g.s,'var(--pk)'],['Base CTS',r],['Depósito',r/12*g.m,0,'#2b7f9e']],{max:r})}<p class="saca">El depósito es ${S(r/12*g.m)}. En un año completo son ${(7/6).toFixed(2)} sueldos. El ejemplo supone una gratificación completa.</p>`},
+9(){const g=fig[9]??={s:2200,o:1},p=g.o?g.s*.13:g.s*.1+Math.min(g.s,12732.7)*.0137+g.s*.0155,q=quinta(g.s)/12;return`<div class="ctl">${rng('9s','Sueldo bruto',1230,15000,10,g.s,S(g.s))}</div><div class="row" role="group" aria-label="Sistema de pensiones"><button data-t="9-o" data-v="1" aria-pressed="${!!g.o}">ONP</button><button data-t="9-o" data-v="0" aria-pressed="${!g.o}">AFP, comisión 1.55%</button></div>${barras([['Costo de la empresa',g.s*1.09],['Bruto',g.s],['Pensión',p,g.s-p,'var(--pk)'],['Impuesto, promedio mensual',q,g.s-p-q,'#2b7f9e'],['Neto',g.s-p-q]],{max:g.s*1.09})}<p class="saca">De cada S/ 100 que paga la empresa este mes, llegan al banco S/ ${((g.s-p-q)/g.s/1.09*100).toFixed(0)}.</p>`},
+10(){const g=fig[10]??={s:3600,h:3,d:4},v=g.s/240,e=Math.min(g.h,2)*1.25+Math.max(0,g.h-2)*1.35,t=v*e*g.d,n=g.s*FC/12;return`<div class="ctl">${rng('10s','Remuneración',1230,10000,30,g.s,S(g.s))}${rng('10h','Horas extras por día',0,4,1,g.h,g.h)}${rng('10d','Días al mes',0,22,1,g.d,g.d)}</div>${barras([['Horas extras del mes',t*1.09,0,'var(--pk)'],['Contratar a alguien, por mes',n]],{max:Math.max(n,t*1.09)})}<p class="saca">${t*1.09>n?'Ya cuesta más que contratar a alguien con el mismo sueldo.':`Equivale a ${P(t*1.09/n,0)} de una contratación.`} ${g.h*g.d>40?'Son más de 40 horas al mes: revisa si falta una persona.':'Sirve para un pico, no como costumbre.'}</p>`},
+11(){const g=fig[11]??={r:40,k:5,d:240},F=g.r*1e4*g.k,f=(w)=>[F/2*g.d/120000,F/2*w/30e6],a=f(64400),e=f(336000);return`<div class="ctl">${rng('11r','Renta antes de impuestos, en millones',0,100,1,g.r,S(g.r*1e6))}${rng('11d','Días trabajados por ambas',0,260,5,g.d,g.d)}</div><div class="row" role="group" aria-label="Porcentaje por actividad">${[[5,'Otras, 5%'],[8,'Comercio, 8%'],[10,'Industria, 10%']].map(x=>`<button data-t="11-k" data-v="${x[0]}" aria-pressed="${g.k===x[0]}">${x[1]}</button>`).join('')}</div>${barras([['Ana, por días',a[0]],['Ana, por sueldo',a[1],a[0],'var(--pk)'],['Elena, por días',e[0]],['Elena, por sueldo',e[1],e[0],'var(--pk)']],{max:Math.max(e[0]+e[1],1)})}<p class="saca">Ana recibe ${S(a[0]+a[1])} y Elena ${S(e[0]+e[1])}. Elena gana 5.2 veces el sueldo de Ana, pero recibe ${a[0]+a[1]?((e[0]+e[1])/(a[0]+a[1])).toFixed(1):'0'} veces en utilidades.</p>`},
+12(){const g=fig[12]??={s:5000};return`<div class="ctl">${rng('12s','Sueldo mensual',1230,20000,10,g.s,S(g.s))}</div><svg class="g" id="g12" role="img" aria-label="Caja de cada mes comparada con el costo devengado promedio"></svg><p class="saca">Costo anual: ${S(g.s*FC)}. La línea marca ${S(g.s*FC/12)} al mes. Julio y diciembre salen ${S(g.s*2.18)}.</p>`}};
+const rng=(k,n,a,b,s,v,o)=>`<label>${n}<output>${o}</output><input type="range" data-r="${k}" min="${a}" max="${b}" step="${s}" value="${v}"></label>`;
+function dib(l){const s=$('#g'+l);if(!s)return;const W=s.clientWidth||600;s.setAttribute('viewBox',`0 0 ${W} ${s.clientHeight}`);
+if(l===3){const g=fig[3],T=200,X=c=>54+c/150*(W-70),Y=v=>230-(v-0)/300*210,y=(m,c)=>T*(m+(100-m)*c/100)/100,ln=(m,c,w)=>`<path d="M${X(0)} ${Y(y(m,0))}L${X(150)} ${Y(y(m,150))}" stroke="${c}" stroke-width="${w}" fill="none"/>`;
+s.innerHTML=[0,100,200,300].map(v=>`<path d="M54 ${Y(v)}H${W-16}" stroke="var(--mid)"/><text class="q" x="46" y="${Y(v)+5}" text-anchor="end">${v}</text>`).join('')+`<text class="q" x="54" y="12">Miles de soles al año</text>`+[0,50,100,150].map(c=>`<text class="q" x="${X(c)}" y="254" text-anchor="${c===150?'end':'middle'}">${c}%</text>`).join('')+ln(100,'var(--sub)',2)+ln(g.m,'var(--pk)',4)+`<path d="M${X(g.c)} ${Y(0)}V${Y(y(g.m,g.c))}" stroke="var(--ink)" stroke-dasharray="4 4"/><circle cx="${X(g.c)}" cy="${Y(y(g.m,g.c))}" r="8" fill="var(--ink)"/>`+(g.m<100?`<text class="q" x="${X(4)}" y="${Y(200)-8}">Todo fijo</text>`:'')}
+if(l===12){const v=fig[12].s,M='EFMAMJJASOND',m=[...M].map((x,i)=>v*1.09+([6,11].includes(i)?v*1.09:0)+([4,10].includes(i)?v*7/12:0)),mx=v*2.3,w=(W-10)/12,Y=x=>230-x/mx*200,y=Y(v*FC/12);
+s.innerHTML=`<text class="q" x="5" y="14">Salida de caja por mes</text>`+m.map((x,i)=>`<rect x="${5+i*w+w*.14}" y="${Y(v*1.09)}" width="${w*.72}" height="${230-Y(v*1.09)}" fill="var(--mid)"/>${x>v*1.1?`<rect x="${5+i*w+w*.14}" y="${Y(x)}" width="${w*.72}" height="${Y(v*1.09)-Y(x)}" fill="var(--pk)"/>`:''}<text class="q" x="${5+i*w+w/2}" y="252" text-anchor="middle">${M[i]}</text>`).join('')+`<path d="M5 ${y}H${W-5}" stroke="var(--ink)" stroke-width="2.5" stroke-dasharray="7 5"/><text x="8" y="${y-8}" style="font-weight:600">Devengado</text>`}
+if(l===4){const X=v=>16+(v-3000)/4000*(W-32),p=(n,v,y,c,r)=>`<circle cx="${X(v)}" cy="112" r="${r}" fill="${c}"/><path d="M${X(v)} ${y<112?y+6:118}V${y<112?112-r:y-16}" stroke="var(--sub)"/><text x="${Math.min(W-40,Math.max(40,X(v)))}" y="${y}" text-anchor="middle" style="font-weight:600">${n}</text>`,v=fig[4].s;
+s.innerHTML=`<rect x="${X(4300)}" y="92" width="${X(5800)-X(4300)}" height="40" fill="var(--mid)"/><path d="M${X(5000)} 92V132" stroke="var(--ink)" stroke-width="3"/><path d="M${X(3000)} 132H${X(7000)}" stroke="var(--sub)"/>`+[[4300,'P25'],[5000,'P50'],[5800,'P75']].map(x=>`<text class="q" x="${X(x[0])}" y="204" text-anchor="middle">${x[1]}</text><text class="q" x="${X(x[0])}" y="222" text-anchor="middle">${N(x[0])}</text>`).join('')+p('Ana',4600,168,'var(--ink)',7)+p('Rosa',5900,168,'var(--ink)',7)+p('Luis',v,62,'var(--pk)',10)+`<text class="q" x="16" y="20">La franja es el mercado</text>`}}
+function figura(l){const f=$('#fig');f.innerHTML=FIG[l]();dib(l)}
+
+const mA=()=>MODS[(fig.mod||(ultM()))-1],ultM=()=>/^leccion-(6|7|8|9|1\d)|-2$/.test(st.last)?2:1,selMod=()=>`<div class="row" role="group" aria-label="Módulo" style="margin-bottom:14px">${MODS.map(m=>`<button data-mo="${m.n}" aria-pressed="${mA()===m}">Módulo ${m.n}</button>`).join('')}</div>`;
+R.casos=()=>`<h1>Casos resueltos</h1><p>Cada caso trae su resolución paso a paso y tres juegos de números para practicar.</p>${selMod()}
+<div class="row" role="group" aria-label="Filtrar por nivel" style="margin-bottom:22px">${['Todos','Básico','Intermedio','Avanzado'].map((x,i)=>`<button data-niv="${i}" aria-pressed="${(fig.niv||0)===i}">${x}</button>`).join('')}</div>
+${mA().L.map(l=>`<section class="pane"><h2>${LECCIONES[l-1].corto}</h2>${[0,1,2].filter(c=>!fig.niv||fig.niv===c+1).map(c=>caso(l,c)).join('')}</section>`).join('')}<p><a class="p" href="#laboratorio">Ir a los casos con datos</a></p>`;
+R.cuestionarios=()=>{const f=Object.keys(st.fail).filter(k=>st.fail[k]).length,k=fig.q,m=mA();return`<h1>Cuestionarios de teoría</h1><p>Uno por lección, un examen por módulo y un repaso con las preguntas que fallaste.</p>${selMod()}<div class="row" role="group" aria-label="Elige un cuestionario" style="margin-bottom:24px">${m.L.map(l=>`<button data-q="q${l}" aria-pressed="${k==='q'+l}">${LECCIONES[l-1].corto}${st.quiz['q'+l]!=null?' · '+st.quiz['q'+l]:''}</button>`).join('')}<button data-q="${m.ex}" aria-pressed="${k===m.ex}">Examen del módulo ${m.n}${exN(m)?' · '+exN(m):''}</button><button data-q="falla" aria-pressed="${k==='falla'}">Repasar falladas · ${f}</button></div>
+${k?`<section class="pane"><h2>${/^ex/.test(k)?'Examen del módulo '+(k==='ex'?1:2):k==='falla'?'Las que fallaste':LECCIONES[k.slice(1)-1].corto}</h2>${k==='falla'&&!preguntas('falla').length?'<p>No tienes preguntas pendientes. Responde un cuestionario y aquí aparecerán las que falles.</p>':`<div id="quiz">${quiz(k,preguntas(k),/^ex/.test(k))}</div>`}</section>`:''}`};
+const DIAS=[0,0,1,3,7,14],debe=()=>GLO.map((g,i)=>i).filter(i=>{const c=st.cards[i];return!c||Date.now()>=c.t+DIAS[c.b]*864e5}).sort((a,b)=>(st.cards[a]?.b||0)-(st.cards[b]?.b||0)||(st.cards[a]?.t||0)-(st.cards[b]?.t||0));
+R.tarjetas=()=>{const d=debe(),i=d[0];return`<h1>Tarjetas de repaso</h1><p>Las que no sepas vuelven hoy mismo. Las que sepas regresan en 1, 3, 7 y 14 días.</p>${i==null?'<section class="pane"><h2>Terminaste por hoy</h2><p>Vuelve mañana para repasar las que toquen.</p></section>':`<p class="sm">Quedan ${d.length} por repasar hoy</p><button class="carta" data-voltea>${fig.vuelta?`<span>${esc(GLO[i][2])}</span>`:`<b>${GLO[i][0]}</b><span>${GLO[i][1]}</span><span class="sm" style="color:#a9cad6">Toca para ver la definición</span>`}</button>${fig.vuelta?`<div class="row" style="margin-top:16px"><button data-carta="${i}-0">No la sabía</button><button class="p" data-carta="${i}-1">La sabía</button></div>`:''}`}`};
+R.glosario=()=>`<h1>Glosario</h1><label for="busca">Busca en español o inglés<input type="text" id="busca" autocomplete="off"></label><div id="glo" style="margin-top:14px">${GLO.map(g=>`<div class="gl"><div><b>${g[1]}</b><span class="sm">${g[0]}</span></div><p>${g[2]}</p></div>`).join('')}</div><p id="nada" hidden>No hay términos con ese texto.</p>`;
+const CAL={s:4600,n:14,b:5,l:0,g:3000,c:1};
+R.calculadora=()=>{const c=fig.cal??={...CAL},i=(k,n,s)=>`<label for="k-${k}">${n}<input type="number" min="0" step="${s}" id="k-${k}" data-cal="${k}" value="${c[k]}"></label>`;return`<h1>Calculadora de compensación total</h1><p>Compara paquetes completos. Usa datos ficticios o de ofertas públicas, nunca planilla real.</p><section class="pane"><div class="ctl">${i('s','Sueldo mensual, en soles',100)}${i('n','Sueldos al año',1)}${i('b','Bono meta, % del fijo anual',1)}${i('l','Largo plazo por año, en soles',500)}${i('g','Beneficios por año, en soles',100)}</div><label class="chk"><input type="checkbox" id="k-c" data-cal="c" ${c.c?'checked':''}><span>Sumar CTS del régimen general</span></label><div id="cal"></div><p><button data-copcal>Copiar resumen</button></p></section>${calCosto()}`};
+const C2=()=>fig.c2??={s:4600,af:0,eps:0,pen:'onp'};
+const calCosto=()=>{const c=C2();return`<section class="pane"><h2>Costo laboral y neto</h2><p>Régimen general, año completo, sin bonos ni horas extras. Cifras de diciembre de 2026.</p><div class="ctl"><label for="z-s">Sueldo mensual, en soles<input type="number" min="0" step="100" id="z-s" data-c2="s" value="${c.s}"></label><label for="z-pen">Pensión<select id="z-pen" data-c2="pen">${[['onp','ONP, 13%'],['1.47','AFP, comisión 1.47%'],['1.55','AFP, comisión 1.55%'],['1.6','AFP, comisión 1.60%'],['1.69','AFP, comisión 1.69%'],['0','AFP, comisión sobre saldo']].map(o=>`<option value="${o[0]}" ${c.pen===o[0]?'selected':''}>${o[1]}</option>`).join('')}</select></label></div><label class="chk"><input type="checkbox" id="z-af" data-c2="af" ${c.af?'checked':''}><span>Recibe asignación familiar</span></label><label class="chk"><input type="checkbox" id="z-eps" data-c2="eps" ${c.eps?'checked':''}><span>Tiene EPS</span></label><div id="cal2"></div></section>`};
+const costo=c=>{const b=Math.max(0,+c.s||0)+(c.af?AF:0),k=c.eps?.0675:.09,pe=c.pen==='onp'?b*.13:b*.1+Math.min(b,12732.7)*.0137+b*c.pen/100,r=(14+2*k);let t=0,a=0,x=Math.max(0,b*r-7*UIT);for(const[h,q]of[[5,.08],[20,.14],[35,.17],[45,.2],[1e9,.3]]){t+=Math.max(0,Math.min(x,h*UIT)-a)*q;a=h*UIT}return{b,su:b*12,gr:b*2,be:b*2*k,cts:b*7/6,es:b*1.08,pe,iq:t/12,tot:b*(14+2*k+7/6+1.08)}};
+const pintaC2=()=>{const r=costo(C2());let x=0;$('#cal2').innerHTML=barras([['12 sueldos',r.su],['Gratificaciones',r.gr],['Bonificación extraordinaria',r.be],['CTS',r.cts],['EsSalud',r.es]].map((q,i)=>{const o=[q[0],q[1],x,i?'var(--pk)':'var(--ink)'];x+=q[1];return o}).concat([['Costo anual',r.tot]]),{max:r.tot||1})+`<p class="saca">Cuesta ${S(r.tot)} al año, ${r.b?(r.tot/r.b).toFixed(2):'0'} veces la remuneración mensual. Neto de un mes normal: cerca de ${S(r.b-r.pe-r.iq)}.</p><p class="sm">El impuesto es un promedio mensual estimado. Con EPS, la empresa paga 6.75% a EsSalud y hasta 2.25% se usa como crédito para la EPS.</p>`};
+const calc=()=>{const c=fig.cal,v=k=>Math.max(0,+c[k]||0),f=v('s')*v('n'),b=f*v('b')/100,t=f+b,d=t+v('l'),cts=c.c?v('s')*7/6:0,tot=d+cts+v('g');return{f,t,d,cts,g:v('g'),tot}};
+const pintaCal=()=>{const r=calc();$('#cal').innerHTML=barras([['Fijo anual',r.f],['TCC',r.t,0,'#2b7f9e'],['TDC',r.d,0,'#2b7f9e'],['Paquete total',r.tot,0,'var(--pk)']])+`<p class="saca">${r.tot?`El fijo es ${P(r.f/r.tot,0)} del paquete. El total equivale a ${S(r.tot/12)} por mes.`:'Escribe un sueldo para empezar.'}</p>`};
+
+const COL=['id','nombre','negocio','familia','nivel','puesto','genero','ingreso','desempeno','sueldo','bono_pct','largo_plazo_anual','beneficios_anual'];
+const csv=()=>[COL.join(','),...BASE.map(r=>r.join(','))].join('\n');
+const sqlT=()=>`CREATE TABLE empleados (\n  id INT PRIMARY KEY, nombre NVARCHAR(60), negocio NVARCHAR(30), familia NVARCHAR(30),\n  nivel INT, puesto NVARCHAR(30), genero CHAR(1), ingreso DATE, desempeno INT,\n  sueldo DECIMAL(10,2), bono_pct DECIMAL(5,2), largo_plazo_anual DECIMAL(12,2), beneficios_anual DECIMAL(12,2)\n);\nINSERT INTO empleados VALUES\n`+BASE.map(r=>'('+r.map(x=>typeof x==='number'?x:/^\d{4}-/.test(x)||x.length===1?`'${x}'`:`N'${x}'`).join(',')+')').join(',\n')+';';
+const COD={sql2:`SELECT negocio,
+  CAST(SUM(sueldo * 12) AS INT)            AS sueldos,
+  CAST(SUM(sueldo * 2 * 1.09) AS INT)      AS gratificaciones,
+  CAST(SUM(sueldo * 7.0 / 6) AS INT)       AS cts,
+  CAST(SUM(sueldo * 12 * 0.09) AS INT)     AS essalud,
+  CAST(SUM(sueldo * (12 + 2.18 + 7.0 / 6 + 1.08)) AS INT) AS costo_anual
+FROM empleados
+GROUP BY negocio
+ORDER BY costo_anual DESC;`,
+dax2:`Costo laboral anual =
+SUMX(
+    empleados,
+    empleados[sueldo] * (12 + 2.18 + DIVIDE(7, 6) + 1.08)
+)
+
+% del costo =
+DIVIDE(
+    [Costo laboral anual],
+    CALCULATE([Costo laboral anual], REMOVEFILTERS(empleados[puesto], empleados[nivel]))
+)`,
+py2:`import pandas as pd
+df = pd.read_csv("empleados.csv")
+s = df["sueldo"].sum()
+
+meses = ["Ene","Feb","Mar","Abr","May","Jun","Jul","Ago","Set","Oct","Nov","Dic"]
+p = pd.DataFrame({"mes": meses})
+p["caja"] = s * 1.09                                  # sueldo + EsSalud
+p.loc[p["mes"].isin(["Jul", "Dic"]), "caja"] += s * 1.09   # gratificacion + 9%
+p.loc[p["mes"].isin(["May", "Nov"]), "caja"] += s * 7 / 12 # CTS
+p["devengado"] = s * (12 + 2.18 + 7 / 6 + 1.08) / 12
+p["diferencia"] = p["caja"] - p["devengado"]
+
+print(p.round(0).to_string(index=False))
+print("Caja anual:", round(p["caja"].sum()), " Devengado:", round(p["devengado"].sum()))
+ax = p.plot.bar(x="mes", y="caja", legend=False, title="Caja frente a devengado")
+ax.axhline(p["devengado"].iloc[0], linestyle="--")`,
+sql:`SELECT DISTINCT negocio,
+  COUNT(*) OVER (PARTITION BY negocio) AS personas,
+  CAST(AVG(sueldo) OVER (PARTITION BY negocio) AS INT) AS promedio,
+  PERCENTILE_CONT(0.5) WITHIN GROUP (ORDER BY sueldo)
+    OVER (PARTITION BY negocio) AS mediana
+FROM empleados;`,
+dax:`Fijo anual = SUMX(empleados, empleados[sueldo] * 14)
+
+TCC meta =
+SUMX(
+    empleados,
+    empleados[sueldo] * 14 * (1 + empleados[bono_pct] / 100)
+)
+
+% variable = DIVIDE([TCC meta] - [Fijo anual], [TCC meta])`,
+py:`import pandas as pd
+# 1. Sube el archivo a Colab o pega el CSV en empleados.csv
+df = pd.read_csv("empleados.csv")
+
+p50 = {1: 2300, 2: 5000, 3: 7500, 4: 12500, 5: 25000, 6: 46000}
+df["p50"] = df["nivel"].map(p50)
+df["market_ratio"] = df["sueldo"] / df["p50"]
+
+bajos = df[df["market_ratio"] < 0.80].sort_values("market_ratio")
+print(bajos[["nombre", "puesto", "sueldo", "p50", "market_ratio"]])
+
+costo = ((bajos["p50"] * 0.90) - bajos["sueldo"]).sum() * 14
+print(f"Personas: {len(bajos)}  Costo anual: S/ {costo:,.0f}")
+
+bajos.plot.barh(x="nombre", y="market_ratio", legend=False,
+                title="Debajo de 80% del mercado")`};
+const tabla=(h,f)=>`<div class="scroll"><table><thead><tr>${h.map((x,i)=>`<th class="${i?'num':''}">${x}</th>`).join('')}</tr></thead><tbody>${f.map(r=>`<tr>${r.map((x,i)=>`<td class="${i?'num':''}">${x}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
+R.laboratorio=()=>{const f=fig.neg||'Todos',d=BASE.filter(r=>f==='Todos'||r[2]===f),v=fig.todas?d:d.slice(0,8),lc=(n,t,q,h,c,r,fin)=>`<article class="caso"><p class="niv">${n}</p><h3>${t}</h3><p>${q}</p><details><summary>Pista</summary><p>${h}</p></details><details><summary>Ver resolución</summary><pre><code>${esc(COD[c])}</code></pre><p><button data-cod="${c}">Copiar código</button></p><h3>Resultado que debes obtener</h3>${r}<p style="margin-top:14px"><b>Qué aprendes.</b> ${fin}</p></details></article>`;
+return`<h1>Laboratorio de datos</h1><p>El Grupo Illariq es ficticio. Tiene 60 personas en infraestructura, energía e inmobiliaria. Es la misma base para todo el curso.</p>
+<section class="pane"><div class="row" role="group" aria-label="Negocio">${['Todos','Infraestructura','Energía','Inmobiliaria'].map(x=>`<button data-neg="${x}" aria-pressed="${x===f}">${x}</button>`).join('')}</div>
+<div class="scroll" style="margin:16px 0"><table><thead><tr><th>Nombre</th><th>Negocio</th><th>Puesto</th><th class="num">Desempeño</th><th class="num">Sueldo</th><th class="num">Bono</th></tr></thead><tbody>${v.map(r=>`<tr><td>${r[1]}</td><td>${r[2]}</td><td>${r[5]}</td><td class="num">${r[8]}</td><td class="num">${N(r[9])}</td><td class="num">${r[10]}%</td></tr>`).join('')}</tbody></table></div>
+<div class="row">${d.length>8?`<button data-todas>${fig.todas?'Ver menos':`Ver las ${d.length} personas`}</button>`:''}<button class="p" data-csv>Copiar datos en CSV</button><button data-sqlt>Copiar tabla en SQL</button><button id="bajar" data-bajar ${desc?'':'hidden'}>Descargar CSV</button></div></section>
+${selMod()}${mA().n===1?lab1(lc):lab2(lc)}`};
+const lab1=lc=>`<section class="pane"><h2>Casos con datos del módulo 1</h2>
+${lc('Básico · SQL Server','¿Qué negocio paga más?','Compara el promedio y la mediana de sueldo por negocio. ¿Los dos cuentan la misma historia?','En SQL Server la mediana sale con PERCENTILE_CONT. En Excel o Google Sheets puedes combinar MEDIANA con FILTRAR.','sql',tabla(['Negocio','Personas','Promedio','Mediana'],LAB.neg.map(r=>[r[0],r[1],N(r[2]),N(r[3])])),'No. Inmobiliaria tiene el promedio más bajo y la mediana más alta. Los sueldos de gerentes inflan el promedio de los otros dos. Por eso en compensaciones se mira la mediana.')}
+${lc('Intermedio · Power BI','¿Cuánto del pago es variable en cada puesto?','Crea las medidas de fijo anual, TCC meta y porcentaje variable. Muéstralas por puesto.','SUMX recorre persona por persona. Si multiplicas sumas ya agregadas, el bono sale mal.','dax',tabla(['Puesto','Fijo anual','TCC meta','Variable'],LAB.tcc.map(r=>[r[0],N(r[2]),N(r[3]),P((r[3]-r[2])/r[3])])),'El variable crece con el nivel, porque crece la influencia en los resultados. Un bono de 25% del fijo equivale a 20% del total: 25 entre 125.')}
+${lc('Avanzado · Python','¿Quién está lejos del mercado y cuánto cuesta corregirlo?','Encuentra a quienes ganan menos de 80% del P50 de su nivel. Calcula el costo anual, en 14 sueldos, de llevarlos a 90%. Usa estos P50 ficticios por nivel: 2,300, 5,000, 7,500, 12,500, 25,000 y 46,000.','Crea un diccionario de nivel a P50 y usa map para traerlo a cada fila.','py',tabla(['Persona','Puesto','Sueldo','P50','Ratio'],LAB.low.map(r=>[r[0],r[1],N(r[2]),N(r[3]),r[4]+'%']))+`<p class="saca">${LAB.low.length} personas y ${S(LAB.costo)} al año.</p>`,'Con 14 sueldos obtienes un costo parcial: faltan CTS, EsSalud y la bonificación extraordinaria. En el módulo 2 calcularás el factor completo.')}</section>`;
+const lab2=lc=>`<section class="pane"><h2>Casos con datos del módulo 2</h2><p>Supuesto para los tres casos: régimen general, EsSalud, sin asignación familiar y año completo.</p>
+${lc('Básico · SQL Server','¿Cuánto cuesta la planilla de cada negocio?','Calcula por negocio el costo anual separado en sueldos, gratificaciones con bonificación, CTS y EsSalud.','Son cuatro columnas con SUM. Usa 7.0/6 y no 7/6, porque SQL Server divide enteros y perderías los decimales.','sql2',tabla(['Negocio','Sueldos','Gratif. y 9%','CTS','EsSalud','Costo anual'],LAB.costoNeg.map(r=>[r[0],...r.slice(1).map(N)])),'El costo anual es siempre 1.37 veces los 12 sueldos. Si un negocio se aleja de ese número, tiene otro régimen, EPS, RIA o un error en la planilla.')}
+${lc('Intermedio · Power BI','¿Qué puesto concentra el costo?','Crea la medida de costo laboral anual y el porcentaje que representa cada puesto sobre el total.','Para el total sin filtro de puesto, usa CALCULATE con REMOVEFILTERS.','dax2',tabla(['Puesto','Personas','Costo anual','% del total'],LAB.costoPue.map(r=>[r[0],r[1],N(r[2]),r[3]+'%'])),'Pocas personas pueden concentrar mucho costo. Por eso un aumento igual en porcentaje para todos no reparte el dinero por igual.')}
+${lc('Avanzado · Python','¿Cuándo sale el dinero?','Proyecta la caja de los 12 meses de 2027 para las 60 personas. Compárala con el costo devengado y encuentra el mes con mayor diferencia.','La caja normal es sueldo más 9%. En julio y diciembre se suma otro tanto. En mayo y noviembre, siete doceavos del sueldo.','py2',tabla(['Mes','Caja','Devengado','Diferencia'],LAB.caja.map(r=>[r[0],N(r[1]),N(r[2]),N(r[3])])),'Julio y diciembre tienen la mayor diferencia. Si Finanzas provisiona cada mes, esos picos ya están cubiertos. Si no, aparecen como sorpresa.')}</section>`;
+
+
+const ENT=[['mercado','¿Contra quién nos comparamos?','Empresas de infraestructura y energía en Lima con más de 500 personas. Para ventas inmobiliarias, usamos el mercado inmobiliario.'],['posicion','¿En qué percentil queremos estar, y para quiénes?','P50 para la mayoría, con un margen de 10%. P75 para roles críticos: residentes de obra y especialistas en energía.'],['mezcla','¿Cuánto es fijo y cuánto variable?','Hasta especialista, 90/10. Jefes, 85/15. Comercial, 70/30. Seguridad de obra no tiene bono por volumen.'],['premia','¿Qué premiamos con aumentos y bonos?','Los aumentos dependen de desempeño y posición frente al mercado. El bono depende de resultados del negocio y del equipo.'],['excepcion','¿Quién aprueba una excepción y cómo se documenta?','Compensaciones la propone con una razón objetiva por escrito. La aprueban Recursos Humanos y el gerente del negocio. Se revisa a los 12 meses.']],
+RUB=[['Claridad','Una persona ajena al área la entiende sin explicación.'],['Decisión','Dice percentil, mercado y mezcla. No usa frases vacías.'],['Justicia','Las diferencias tienen criterios objetivos y escritos.'],['Realismo','Se puede pagar y revisar cada año.']],EXP=['La expliqué en voz alta en menos de un minuto','Usé un ejemplo en soles','No usé términos en inglés sin explicarlos'];
+const tNota=m=>{const n=nota(m),f=(a,p,v)=>`<tr><td>${a}</td><td class="num">${p}%</td><td class="num">${Math.round(v)}</td></tr>`;return`<table><thead><tr><th>Componente</th><th class="num">Peso</th><th class="num">Tu nota</th></tr></thead><tbody>${f('Entregable, según tu rúbrica',40,n.ent)}${f('Casos resueltos por ti',30,n.cas)}${f('Cuestionarios y examen',15,n.teo)}${f('Explicación en simple',15,n.ex)}</tbody></table><p class="saca">Nota del módulo: ${Math.round(n.t)} de 100. ${n.t>=80?m.n===1?'Aprobado. Sigue con el módulo 2.':'Aprobado. Ya puedes pedir el módulo 3.':'Se aprueba con 80.'}</p>`};
+R.cierre=()=>chips(MODS[0],0)+`<h1>Cierre: escribe una filosofía de pago</h1><div class="preg"><p>El Grupo Illariq te pide una página que guíe todas sus decisiones de sueldo. ¿Qué escribirías?</p></div>
+<section class="pane ent"><h2>Tu entregable</h2><p>Responde con frases que se puedan cumplir o incumplir. Se guarda mientras escribes.</p>${ENT.map(e=>`<label for="t-${e[0]}">${e[1]}<textarea id="t-${e[0]}" data-ent="${e[0]}">${esc(st.ent[e[0]]||'')}</textarea></label>`).join('')}<div class="row"><button class="p" data-copent>Copiar mi filosofía</button><button data-ejem>Comparar con un ejemplo resuelto</button></div><p class="msg" role="status"></p><div id="ejem" class="res" hidden>${ENT.map(e=>`<h3>${e[1]}</h3><p>${e[2]}</p>`).join('')}</div></section>
+<section class="pane"><h2>Rúbrica</h2><p>Califícate con honestidad después de comparar.</p><div class="ctl">${RUB.map((r,i)=>`<label for="r${i}"><b>${r[0]}</b><br>${r[1]}<select id="r${i}" data-rub="r${i}">${[[0,'Sin calificar'],[10,'Falta bastante'],[18,'Casi listo'],[25,'Logrado']].map(o=>`<option value="${o[0]}" ${(st.rub['r'+i]||0)===o[0]?'selected':''}>${o[1]}</option>`).join('')}</select></label>`).join('')}</div></section>
+<section class="pane"><h2>Explícala en simple</h2>${EXP.map((e,i)=>`<label class="chk"><input type="checkbox" id="e${i}" data-exp="e${i}" ${st.exp['e'+i]?'checked':''}><span>${e}</span></label>`).join('')}</section>
+<section class="pane"><h2>Tu nota</h2><div id="nota">${tNota(MODS[0])}</div><p class="row"><a href="#casos">Practicar casos</a><a href="#cuestionarios">Dar el examen</a></p></section>`;
+const ENT2=[['b_sup','¿Qué supuestos usa tu calculadora?','Régimen general, EsSalud, año completo, dos gratificaciones de un sueldo. RMV de S/ 1,230 y UIT de S/ 5,500. Fecha: diciembre de 2026.'],['b_conc','¿Qué conceptos entran a la base y cuáles no?','Entran sueldo, asignación familiar y bono mensual fijo. No entran movilidad por asistencia, utilidades ni canasta de Navidad.'],['b_form','Pega tus fórmulas principales','Si B2 es la base: gratificaciones =B2*2, bonificación =B2*2*9%, CTS =B2*7/6, EsSalud =B2*12*9%, costo anual =B2*12 más las cuatro anteriores.'],['b_lim','¿Qué no cubre y cuándo hay que actualizarla?','No cubre EPS, RIA, MYPE, construcción civil, seguros ni utilidades. Se actualiza en enero por la UIT y cada vez que cambie la RMV.']],PRB=[[2200,0],[4600,1],[12000,0]],RUB2=[['Exactitud','Las tres pruebas coinciden.'],['Parámetros','Las tasas están en celdas aparte, no escritas dentro de las fórmulas.'],['Claridad','Otra persona puede usarla sin preguntarte.'],['Límites','Dice qué regímenes y conceptos no cubre.']],EXP2=['Expliqué el costo de un sueldo en menos de un minuto','Usé un ejemplo en soles','Distinguí caja, devengo y provisión sin leer'];
+R['cierre-2']=()=>chips(MODS[1],0)+`<h1>Cierre: tu calculadora de costo laboral</h1><div class="preg"><p>El Grupo Illariq necesita saber cuánto cuesta cada contratación antes de aprobarla. Construye la herramienta en Google Sheets o Excel.</p></div>
+<section class="pane"><h2>Arma la hoja en cinco pasos</h2><ol><li>Pon los parámetros en celdas aparte: RMV, UIT, EsSalud, bonificación y sueldos al año.</li><li>Crea las entradas: sueldo, asignación familiar y bono mensual fijo.</li><li>Calcula la base computable y cada beneficio en su propia fila.</li><li>Suma el costo anual y divide entre 12 para la provisión mensual.</li><li>Agrega un gráfico de cascada de sueldo a costo.</li></ol></section>
+<section class="pane"><h2>Prueba tu calculadora</h2><p>Escribe el costo anual que te da para estos tres casos.</p>${PRB.map((p,i)=>`<form class="resp" data-prb="${i}" style="margin-bottom:6px"><label for="p-${i}">${S(p[0])}${p[1]?', con asignación familiar':''}<input type="text" inputmode="decimal" id="p-${i}" autocomplete="off" value="${esc(st.ent['b_p'+i]||'')}"></label><button>Comprobar</button></form><p class="msg" id="pm-${i}" role="status"></p>`).join('')}</section>
+<section class="pane ent"><h2>Documenta tu herramienta</h2>${ENT2.map(e=>`<label for="t-${e[0]}">${e[1]}<textarea id="t-${e[0]}" data-ent="${e[0]}">${esc(st.ent[e[0]]||'')}</textarea></label>`).join('')}<div class="row"><button class="p" data-copent="2">Copiar mi documentación</button><button data-ejem="2">Comparar con un ejemplo resuelto</button></div><p class="msg" role="status"></p><div id="ejem" class="res" hidden>${ENT2.map(e=>`<h3>${e[1]}</h3><p>${e[2]}</p>`).join('')}</div></section>
+<section class="pane"><h2>Rúbrica</h2><div class="ctl">${RUB2.map((r,i)=>`<label for="s${i}"><b>${r[0]}</b><br>${r[1]}<select id="s${i}" data-rub="s${i}">${[[0,'Sin calificar'],[10,'Falta bastante'],[18,'Casi listo'],[25,'Logrado']].map(o=>`<option value="${o[0]}" ${(st.rub['s'+i]||0)===o[0]?'selected':''}>${o[1]}</option>`).join('')}</select></label>`).join('')}</div></section>
+<section class="pane"><h2>Explícala en simple</h2>${EXP2.map((e,i)=>`<label class="chk"><input type="checkbox" id="f${i}" data-exp="f${i}" ${st.exp['f'+i]?'checked':''}><span>${e}</span></label>`).join('')}</section>
+<section class="pane"><h2>Tu nota</h2><div id="nota">${tNota(MODS[1])}</div><p class="row"><a href="#casos">Practicar casos</a><a href="#cuestionarios">Dar el examen</a></p></section>`;
+const codigo=()=>'COMP1.'+btoa(unescape(encodeURIComponent(JSON.stringify(st))));
+R.avance=()=>`<h1>Mi avance</h1>${MODS.map(m=>`<section class="pane"><h2>Módulo ${m.n}: ${avM(m)}%</h2><div class="med" style="--w:${avM(m)}%"></div><div style="margin-top:20px">${tNota(m)}</div></section>`).join('')}
+<section class="pane"><h2>Pasar mi avance a otro equipo</h2><p>${nube?'Tu avance ya se guarda en tu cuenta y aparece en tus otros equipos. El código sirve como respaldo.':'Copia este código en un equipo y pégalo en el otro. Se suman ambos avances.'}</p><p><button class="p" data-copav>Copiar código de avance</button></p><label for="pega">Pega un código<textarea id="pega" style="min-height:80px"></textarea></label><p style="margin-top:10px"><button data-pega>Sumar ese avance</button></p><p class="msg" role="status"></p></section>
+<section class="pane"><h2>Empezar de nuevo</h2><p>Borra tus respuestas, notas y entregable en este curso.</p><button data-borra>${fig.borra?'Sí, borrar todo mi avance':'Borrar mi avance'}</button></section>`;
+
+const ruta=()=>{const h=location.hash.slice(1);return R[h]?h:'inicio'};
+function pinta(sube=true){const r=ruta();V.innerHTML=R[r]().replace(/S\/ (?=\d)/g,'S/\u00a0');const ch=$('.chips [aria-current]');if(ch)ch.parentNode.scrollLeft=ch.offsetLeft-ch.parentNode.offsetLeft-30;const lr=/^leccion-(\d+)/.exec(r),n=lr?'modulo-'+modL(+lr[1]).n:r==='cierre'?'modulo-1':r==='cierre-2'?'modulo-2':r;$('#nav').innerHTML=NAV.map(x=>`<a href="#${x[0]}" ${x[0]===n?'aria-current="page"':''}>${x[1]}</a>`).join('');const cur=$('#nav [aria-current]');if(cur)$('#nav').scrollLeft=cur.offsetLeft-$('#nav').offsetLeft-30;
+if(r==='inicio')infoM(selM||ultM());if(lr)figura(+lr[1]);if(r==='calculadora'){pintaCal();pintaC2()}
+if(sube){scrollTo(0,0);if(/^leccion|^cierre/.test(r)&&st.last!==r){st.last=r;guarda()}}}
+const requiz=k=>{const q=$('#quiz');if(q)q.innerHTML=quiz(k,preguntas(k),/^ex/.test(k))};
+addEventListener('hashchange',()=>{fig.borra=0;fig.vuelta=0;pinta()});
+V.addEventListener('submit',e=>{e.preventDefault();const pb=e.target.dataset.prb;if(pb){const p=PRB[pb],x=lee($('input',e.target).value),a=(p[0]+(p[1]?AF:0))*FC,m=$('#pm-'+pb),si=Math.abs(x-a)<=2;st.ent['b_p'+pb]=$('input',e.target).value;guarda();m.className='msg '+(si?'si':'no');m.textContent=si?'Correcto.':isNaN(x)?'Escribe un número.':`Tu hoja da ${S(x)}. ${Math.abs(x-p[0]*FC)<=2&&p[1]?'Falta la asignación familiar en la base.':x<a?'Falta algún concepto: revisa los cinco.':'Hay algo de más: revisa si sumaste un mes de vacaciones.'}`;return}if(e.target.dataset.caso)comprueba(e.target)});
+V.addEventListener('input',e=>{const t=e.target,d=t.dataset;
+if(t.id?.startsWith('i-c')){tmp[t.id.slice(2)]=t.value;const m=$('.msg',t.closest('.caso'));m.textContent=''}
+else if(d.r){const l=parseInt(d.r),k=d.r.slice(-1);fig[l][k]=+t.value;const f=$('#fig'),tx=document.createElement('div');tx.innerHTML=FIG[l]();const n=$$('output',tx);$$('output',f).forEach((o,i)=>o.textContent=n[i].textContent);const w=$('.wf',f);if(w){const nw=$$('.wf div',tx);$$('.wf div',f).forEach((x,i)=>{$('u',x).style.cssText=$('u',nw[i]).style.cssText;$('strong',x).textContent=$('strong',nw[i]).textContent})}$('.saca',f).textContent=$('.saca',tx).textContent;dib(l)}
+else if(d.c2){fig.c2[d.c2]=t.type==='checkbox'?(t.checked?1:0):t.value;pintaC2()}
+else if(d.cal){fig.cal[d.cal]=t.type==='checkbox'?t.checked:t.value;pintaCal()}
+else if(d.ent){st.ent[d.ent]=t.value;guarda()}
+else if(t.id==='busca'){const q=t.value.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');let n=0;$$('.gl').forEach(g=>{g.hidden=!g.textContent.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').includes(q);n+=!g.hidden});$('#nada').hidden=n>0}});
+V.addEventListener('change',e=>{const d=e.target.dataset;if(d.rub)st.rub[d.rub]=+e.target.value;else if(d.exp)st.exp[d.exp]=e.target.checked?1:0;else return;guarda();$('#nota').innerHTML=tNota(MODS[ruta()==='cierre-2'?1:0])});
+V.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const d=b.dataset,k=d.ver||d.paso||d.todo||d.otro;
+if(d.mod){const n=+d.mod;if(MODS[n-1]&&selM===n)location.hash='modulo-'+n;else infoM(n)}
+else if(d.ver){pas[k]=pas[k]?0:1;if(pas[k]&&!st.res[k]){st.res[k]=1;guarda()}recaso(k,'[data-ver]')}
+else if(d.paso){pas[k]++;recaso(k,'[data-paso]')}
+else if(d.todo){pas[k]=99;recaso(k,'[data-ver]')}
+else if(d.otro){vari[k]=((vari[k]||0)+1)%3;pas[k]=0;tmp[k]='';recaso(k,'input')}
+else if(d.f1){fig[1]=d.f1;figura(1)}
+else if(d.t){const[l,k]=d.t.split('-');fig[l][k]=d.v!=null?+d.v:fig[l][k]?0:1;figura(+l);$(`[data-t="${d.t}"]${d.v!=null?`[data-v="${d.v}"]`:''}`).focus()}
+else if(d.mo){fig.mod=+d.mo;fig.q=null;const y=scrollY;pinta(false);scrollTo(0,y);$(`[data-mo="${d.mo}"]`).focus({preventScroll:true})}
+else if(d.f5){fig[5][d.f5[0]]=d.f5.slice(1);figura(5);$(`[data-f5="${d.f5}"]`).focus()}
+else if(d.op){const key=b.closest('[data-quiz]').dataset.quiz,[i,j]=d.op.split('-').map(Number),z=qz[key],qs=preguntas(key);if(/^ex/.test(key)){z.a[i]=j;requiz(key)}else if(z.a[i]==null){z.a[i]=j;const id=key==='falla'?z.ids[i]:QUIZ.indexOf(qs[i]);st.fail[id]=j===qs[i].a?0:1;if(Object.keys(z.a).length===qs.length)fin(key);guarda();requiz(key)}$(`[data-op="${d.op}"]`)?.focus({preventScroll:true})}
+else if(d.calif){const z=qz[d.calif],f=preguntas(d.calif).length-Object.keys(z.a).length;if(f){const m=$('.msg',b.parentNode);m.className='msg no';m.textContent=`Te faltan ${f} preguntas.`}else{z.fin=1;fin(d.calif);guarda();requiz(d.calif);$('[data-re]').scrollIntoView({block:'center'})}}
+else if(d.re){const ids=qz[d.re].ids,qs=qz[d.re].qs;qz[d.re]={a:{},fin:0,ids,qs};if(d.re==='falla')return b.dataset.q='falla',abreQ('falla');requiz(d.re);$('#quiz').scrollIntoView()}
+else if(d.q)abreQ(d.q)
+else if(d.niv){fig.niv=+d.niv;pinta(false)}
+else if('voltea'in d){fig.vuelta=!fig.vuelta;pinta(false);$('.carta').focus()}
+else if(d.carta){const[i,s]=d.carta.split('-').map(Number),c=st.cards[i]||{b:1};st.cards[i]={b:s?Math.min(5,c.b+1):1,t:Date.now()};fig.vuelta=0;guarda();pinta(false);$('.carta')?.focus()}
+else if('copcal'in d){const r=calc();copia(`Fijo anual: ${S(r.f)}\nTCC: ${S(r.t)}\nTDC: ${S(r.d)}\nCTS: ${S(r.cts)}\nBeneficios: ${S(r.g)}\nPaquete total: ${S(r.tot)}`,b)}
+else if(d.neg){fig.neg=d.neg;pinta(false)}else if('todas'in d){fig.todas=!fig.todas;pinta(false)}
+else if('csv'in d)copia(csv(),b);else if('sqlt'in d)copia(sqlT(),b);else if(d.cod)copia(COD[d.cod],b)
+else if('bajar'in d)desc?.save({filename:'empleados.csv',data:'\ufeff'+csv()}).catch(()=>{})
+else if('copent'in d)copia((d.copent?'Calculadora de costo laboral':'Filosofía de pago')+'\n\n'+(d.copent?ENT2:ENT).map(x=>x[1]+'\n'+(st.ent[x[0]]||'Pendiente')).join('\n\n'),b)
+else if('ejem'in d){const f=(d.ejem?ENT2:ENT).filter(x=>(st.ent[x[0]]||'').trim().length<15).length,m=$('.ent .msg');if(f){m.className='msg no';m.textContent=`Primero escribe tu versión. Te ${f===1?'falta 1 respuesta':'faltan '+f+' respuestas'}.`}else{m.textContent='';$('#ejem').hidden=false}}
+else if('copav'in d)copia(codigo(),b)
+else if('pega'in d){const m=$('#pega').closest('section').querySelector('.msg');try{const t=$('#pega').value.trim();if(!t.startsWith('COMP1.'))throw 0;const r=JSON.parse(decodeURIComponent(escape(atob(t.slice(6)))));if(r.v!==1)throw 0;const g=st.gen;r.gen=g;st=une(st,r);guarda();pinta(false);const n=$('#pega').closest('section').querySelector('.msg');n.className='msg si';n.textContent='Listo, sumamos ese avance.'}catch{m.className='msg no';m.textContent='Ese código no es válido. Cópialo completo, desde COMP1.'}}
+else if('borra'in d){if(fig.borra){const g=st.gen+1;st=nuevo();st.gen=g;qz={};pas={};tmp={};fig.borra=0;guarda();pinta(false)}else{fig.borra=1;pinta(false);$('[data-borra]').focus()}}});
+function abreQ(k){fig.q=k;if(k==='falla'){const ids=Object.keys(st.fail).filter(i=>st.fail[i]).map(Number).filter(i=>QUIZ[i]);qz.falla={a:{},fin:0,ids,qs:ids.map(i=>QUIZ[i])}}pinta(false);$(`[data-q="${k}"]`)?.focus({preventScroll:true})}
+const tam=new ResizeObserver(()=>{const r=/^leccion-(\d+)/.exec(ruta());if(r)dib(+r[1])});tam.observe(V);
+const arranca=d=>{if(d?.st){st=une(st,d.st);tmp=d.tmp||{}}pinta(false);aviso(st.upd?'Avance guardado en este equipo':'');conecta()};
+const hot=window.claude?.hot;hot?.snapshot?.(()=>({st,tmp}));
+hot?.ready?hot.ready(arranca):arranca(hot?.data);
+
+}</script></body></html>
