@@ -13,7 +13,8 @@ Las personas, empresas y sueldos son ficticios. No subas datos reales de planill
 | 2. Costo laboral y norma peruana | Listo: 7 lecciones, 21 casos |
 | 3. Estadística salarial esencial | Listo: 5 lecciones, 15 casos |
 | 4. Finanzas para compensaciones | Listo: 4 lecciones, 12 casos |
-| 5 a 23 | En construcción |
+| 5. Arquitectura de puestos | Listo: 4 lecciones, 12 casos |
+| 6 a 23 | En construcción |
 
 ## Verlo en tu computadora
 

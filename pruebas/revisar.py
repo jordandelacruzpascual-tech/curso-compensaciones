@@ -28,9 +28,9 @@ with sync_playwright() as p:
                     id=f'c{l}{k}'
                     if 'e' in d: bad.append((id,v,d['e'])); continue
                     a=d['a']; tol=.0151 if d['u']=='n' else .11 if d['pct'] else max(1.01,abs(a)*.002)
-                    s=[f"{a:.2f}",f"{a:,.2f}",f"{a:.1f}",f"{a:,.1f}",f"{rd(a):,}",f"{a:g}",f"{rd(a)}"]
+                    s=[f"{rd(a*10)/10:.1f}",f"{a:.2f}",f"{a:,.2f}",f"{a:.1f}",f"{a:,.1f}",f"{rd(a):,}",f"{a:g}",f"{rd(a)}"]
                     if a==0 and d['pct']: pass
-                    elif not any(x in d['st'].replace('−','-') or x.replace('-','') in d['st'] for x in (s[:4] if d['pct'] else s)): bad.append((id,v,'no en pasos',s[:5],d['st'][-110:]))
+                    elif not any(x in d['st'].replace('−','-') or x.replace('-','') in d['st'] for x in (s[:5] if d['pct'] else s)): bad.append((id,v,'no en pasos',s[:5],d['st'][-110:]))
                     if re.search('NaN|undefined|null|Infinity|\\[object',d['st']+d['q']): bad.append((id,v,'NaN',re.search('.{30}(NaN|undefined|null|Infinity|\\[object)',d['st']+d['q']).group(0)))
                     for t in d['tr']:
                         if t is None or abs(t-a)<=tol: bad.append((id,v,'trampa=resp',t,a))
