@@ -18,3 +18,7 @@ html = (lee("src/pagina.html")
         .replace("/*APP*/", app))
 (RAIZ / "index.html").write_text(html, encoding="utf-8")
 print(f"index.html listo: {len(html):,} caracteres")
+# Revisión rápida: nombres repetidos entre módulos detienen la página
+import shutil, subprocess
+if shutil.which("node"):
+    subprocess.run(["node", "-e", "const h=require('fs').readFileSync(process.argv[1],'utf8');new Function(h.match(/<script>\\{([\\s\\S]*)\\}<\\/script>/)[1])", str(RAIZ / "index.html")], check=True)
