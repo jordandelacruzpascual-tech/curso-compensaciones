@@ -30,7 +30,8 @@ Las personas, empresas y sueldos son ficticios. No subas datos reales de planill
 | 19. Inferencia y regresión múltiple | Listo: 4 lecciones, 12 casos |
 | 20. Equidad salarial | Listo: 4 lecciones, 12 casos |
 | 21. Predicción, simulación y optimización | Listo: 3 lecciones, 9 casos |
-| 22 a 23 | En construcción |
+| 22. Gobierno de datos y tableros | Listo: 3 lecciones, 9 casos |
+| 23 a 23 | En construcción |
 
 ## Verlo en tu computadora
 
