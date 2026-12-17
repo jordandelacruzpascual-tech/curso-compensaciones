@@ -26,7 +26,8 @@ Las personas, empresas y sueldos son ficticios. No subas datos reales de planill
 | 15. Comunicación y transparencia | Listo: 3 lecciones, 9 casos |
 | 16. Sindicatos, regímenes y ceses | Listo: 5 lecciones, 15 casos |
 | 17. Movilidad, fusiones y habilidades | Listo: 3 lecciones, 9 casos |
-| 18 a 23 | En construcción |
+| 18. Presupuesto y proyección | Listo: 4 lecciones, 12 casos |
+| 19 a 23 | En construcción |
 
 ## Verlo en tu computadora
 
