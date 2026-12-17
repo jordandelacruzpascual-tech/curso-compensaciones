@@ -17,7 +17,8 @@ Las personas, empresas y sueldos son ficticios. No subas datos reales de planill
 | 6. Valoración de puestos | Listo: 4 lecciones, 12 casos |
 | 7. Mercado y encuestas salariales | Listo: 5 lecciones, 15 casos |
 | 8. Grados, bandas y compa-ratio | Listo: 4 lecciones, 12 casos |
-| 9 a 23 | En construcción |
+| 9. Revisión salarial e incrementos | Listo: 4 lecciones, 12 casos |
+| 10 a 23 | En construcción |
 
 ## Verlo en tu computadora
 
