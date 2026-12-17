@@ -22,7 +22,8 @@ Las personas, empresas y sueldos son ficticios. No subas datos reales de planill
 | 11. Incentivos comerciales | Listo: 4 lecciones, 12 casos |
 | 12. Pago ejecutivo y largo plazo | Listo: 4 lecciones, 12 casos |
 | 13. Beneficios, salud y previsión | Listo: 4 lecciones, 12 casos |
-| 14 a 23 | En construcción |
+| 14. Bienestar y reconocimiento | Listo: 3 lecciones, 9 casos |
+| 15 a 23 | En construcción |
 
 ## Verlo en tu computadora
 
